@@ -1,14 +1,13 @@
 import { useState } from "react";
-import { useNavigate, useParams, useOutletContext } from "react-router";
+import { useNavigate, useOutletContext } from "react-router";
 import type { AppLoaderData } from "~/features/app/components/layouts/AppLayout";
-
-import { SONG_LIST_STORAGE_PREFIX } from "~/features/app/components/ui/List";
 
 import { useFavourites } from "~/features/app/contexts/FavouritesProvider";
 
 import useSwipe from "~/features/app/hooks/useSwipe";
 import useKeyboardNavigation from "~/features/app/hooks/useKeyboardNavigation";
 import useLyricsSections from "./hooks/useLyricsSections";
+import { getAdjacentSongId } from "./utils/getAdjacentSongId";
 
 import ScreenBackDrop from "~/features/app/components/ui/ScreenBackDrop";
 import DetailHeader from "./components/DetailHeader";
@@ -19,43 +18,23 @@ import ProjectionIcon from "~/features/app/components/ui/icons/ProjectionIcon";
 
 import "./Details.css";
 
+type CollectionOutletContext = {
+  songs: AppLoaderData["songs"][string];
+  collection: string;
+  view: string | undefined;
+  songId: string | undefined;
+};
+
 export default function Details() {
-  const { collection = "", songId } = useParams();
   const navigate = useNavigate();
-  const appData = useOutletContext<AppLoaderData | undefined>();
+  const { songs = [], collection = "", view, songId } =
+    useOutletContext<CollectionOutletContext>();
   const { isFavourite, toggleFavourite } = useFavourites();
 
-  const [showHelp, setShowHelp] = useState(false);
-  const [direction, setDirection] = useState<"left" | "right">("left");
+  const [moreOptions, setMoreOptions] = useState(false);
+  const [direction, setDirection] = useState("");
 
-  const songs = appData?.songs ?? {};
-  const allCollectionSongs = songs[collection] ?? [];
-
-  let orderedIds: string[] = [];
-  if (typeof window !== "undefined") {
-    const raw = window.sessionStorage.getItem(
-      `${SONG_LIST_STORAGE_PREFIX}${collection}`
-    );
-    if (raw) {
-      orderedIds = JSON.parse(raw);
-    }
-  }
-
-  const songById = new Map(
-    allCollectionSongs.map((item) => [String(item.Header.ID), item])
-  );
-
-  const navigableSongs =
-    orderedIds.length > 0
-      ? orderedIds
-          .map((id) => songById.get(String(id)))
-          .filter((item) => Boolean(item))
-      : allCollectionSongs;
-
-  const index = navigableSongs.findIndex(
-    (item) => String(item.Header.ID) === songId
-  );
-  const song = index >= 0 ? navigableSongs[index] : undefined;
+  const song = songs.find((item) => String(item.Header.ID) === songId);
   const songHeader = song?.Header;
   const songLyrics = song?.Lyrics;
 
@@ -66,26 +45,38 @@ export default function Details() {
   }
 
   function openProjection() {
-    if (!song || !songId || !songLyrics) return;
+    if (!songLyrics) return;
     navigate("projection", {
       state: { lyrics: songLyrics },
     });
   }
 
   function nextSong() {
-    if (index < 0 || index >= navigableSongs.length - 1) return;
+    const nextId = getAdjacentSongId({
+      songs,
+      collection,
+      view,
+      direction: "next",
+      songId,
+    });
+    if (!nextId) return;
 
-    const nextItem = navigableSongs[index + 1];
     setDirection("left");
-    navigate(`../${nextItem.Header.ID}`, { replace: true });
+    navigate(`../${nextId}`, { replace: true });
   }
 
   function previousSong() {
-    if (index <= 0) return;
+    const previousId = getAdjacentSongId({
+      songs,
+      collection,
+      view,
+      direction: "previous",
+      songId,
+    });
+    if (!previousId) return;
 
-    const previousItem = navigableSongs[index - 1];
     setDirection("right");
-    navigate(`../${previousItem.Header.ID}`, { replace: true });
+    navigate(`../${previousId}`, { replace: true });
   }
 
   useKeyboardNavigation({
@@ -118,19 +109,15 @@ export default function Details() {
 
   return (
     <>
-      {showHelp && (
-        <ScreenBackDrop onClose={() => setShowHelp(false)}>
-          <MoreOptions onClose={() => setShowHelp(false)} />
+      {moreOptions && (
+        <ScreenBackDrop onClose={() => setMoreOptions(false)}>
+          <MoreOptions onClose={() => setMoreOptions(false)} />
         </ScreenBackDrop>
       )}
 
       <div className="fullscreen-overlay">
         <main
-          className={`details ${
-            direction === "left"
-              ? "details--enter-left"
-              : "details--enter-right"
-          }`}
+          className={`details${direction}`}
           onTouchStart={onTouchStart}
           onTouchMove={onTouchMove}
           onTouchEnd={onTouchEnd}
@@ -146,7 +133,7 @@ export default function Details() {
           <DetailActions
             isFavourite={isFavourite(songHeader.ID)}
             onToggle={() => toggleFavourite(songHeader.ID)}
-            onMore={() => setShowHelp(true)}
+            onMore={() => setMoreOptions(true)}
           />
 
           <LyricsContent

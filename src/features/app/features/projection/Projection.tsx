@@ -162,25 +162,25 @@ const lastSlide = totalSlides - 1;
       </div>
 
       {showControls && (
-  <>
+  <div className="projection-bar">
     <button
-      className="projection-close"
+      className="projection-bar-item"
       onClick={closeProjection}
     >
       ❌
     </button>
 
-    <div className="projection-counter">
+    <div className="projection-bar-item">
       {currentSlide + 1} / {totalSlides}
     </div>
 
     <button
-      className="projection-rotate"
+      className="projection-bar-item"
       onClick={toggleOrientation}
     >
-      Rotate
+      ↻
     </button>
-  </>
+  </div>
 )}
     </div>
   );

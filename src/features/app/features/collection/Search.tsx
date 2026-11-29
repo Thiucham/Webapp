@@ -47,7 +47,13 @@ export default function Search({ songs }: SearchProps) {
         placeholder="Search"
       />
 
-      <List headers={results} />
+      {!query ? (
+        <p className="search-message">Search by song ID, title, or translation.</p>
+      ) : results.length === 0 ? (
+        <p className="search-message">No songs found.</p>
+      ) : (
+        <List headers={results} />
+      )}
     </main>
   );
 }

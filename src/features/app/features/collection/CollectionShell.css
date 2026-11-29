@@ -12,3 +12,38 @@
 .collection {
   touch-action: pan-y;
 }
+
+.collection-view-bar {
+  position: fixed;
+  left: 1rem;
+  right: 1rem;
+  bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 0.25rem;
+
+  padding: 0.35rem;
+  border-radius: var(--radius-xl);
+  background: #f0f4f9;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.14);
+  z-index: 996;
+}
+
+.collection-view-bar-items {
+  flex: 1;
+  text-align: center;
+  padding: 0.6rem 0.75rem;
+  border-radius: var(--radius-xl);
+
+  font-size: var(--font-medium);
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  }
+
+.collection-view-bar-items.active {
+  background: #ffe7ba;
+}
+

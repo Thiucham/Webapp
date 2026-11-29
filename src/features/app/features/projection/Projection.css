@@ -8,7 +8,7 @@
   background: white;
 
   overflow: hidden;
-   z-index: 1200;
+   z-index: 2000;
 }
 
 .projection-close {
@@ -24,6 +24,41 @@
   font-size: 1.5rem;
   cursor: pointer;
 }
+
+.projection-bar {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+
+  padding: 8px;
+  border-radius: 12px;
+  background-color: rgba(20, 20, 24, 0.82);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.projection-bar-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  min-height: 40px;
+  padding: 6px 10px;
+
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  border-radius: 8px;
+}
+
 
 .projection-track {
   display: flex;

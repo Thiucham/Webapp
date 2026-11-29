@@ -1,5 +1,6 @@
 import { useState } from "react";
 import {
+  NavLink,
   Outlet,
   useParams,
   useNavigate,
@@ -15,41 +16,47 @@ import Search from "./Search.tsx";
 import useSwipe from "~/features/app/hooks/useSwipe.ts";
 import "./CollectionShell.css";
 
+const Views = {
+  AllList,
+  Categories,
+  Favourites,
+  Search,
+};
+
+const viewOrder = Object.keys(Views) as Array<keyof typeof Views>;
+
+const viewLabels: Record<keyof typeof Views, string> = {
+  AllList: "⊞",
+  Categories: "▾☰",
+  Favourites: "⭐",
+  Search: "🔍",
+};
+
 export default function CollectionShell() {
   const navigate = useNavigate();
-  const { collection = "", view } = useParams();
+  const { collection = "", view, songId } = useParams();
   const appData = useOutletContext<AppLoaderData | undefined>();
   const [direction, setDirection] = useState("");
 
-  const songsByCollection = appData?.songs ?? {};
-  const songs = collection ? songsByCollection[collection] ?? [] : [];
+  const songs = appData?.songs?.[collection] ?? [];
 
-  const Views = {
-    AllList: AllList,
-    Categories: Categories,
-    Favourites: Favourites,
-    Search: Search,
-  };
+  const currentIndex = view ? viewOrder.indexOf(view as keyof typeof Views) : -1;
+  const View = currentIndex >= 0 ? Views[viewOrder[currentIndex]] : undefined;
 
-  const viewOrder = Object.keys(Views);
-
-  const View = Views[view as keyof typeof Views];
-
-  const nextView = () => {
-    const index = viewOrder.indexOf(view!);
-    if (index < viewOrder.length - 1) {
-      setDirection("right");
-      navigate(`/app/${collection}/${viewOrder[index + 1]}`);
+  const goToIndex = (targetIndex: number) => {
+    if (targetIndex < 0 || targetIndex >= viewOrder.length || targetIndex === currentIndex) {
+      return;
     }
+
+    if (currentIndex !== -1) {
+      setDirection(targetIndex > currentIndex ? "right" : "left");
+    }
+
+    navigate(`/app/${collection}/${viewOrder[targetIndex]}`);
   };
 
-  const previousView = () => {
-    const index = viewOrder.indexOf(view!);
-    if (index > 0) {
-      setDirection("left");
-      navigate(`/app/${collection}/${viewOrder[index - 1]}`);
-    }
-  };
+  const nextView = () => goToIndex(currentIndex + 1);
+  const previousView = () => goToIndex(currentIndex - 1);
 
   const {
     onTouchStart,
@@ -65,7 +72,7 @@ export default function CollectionShell() {
   return (
     <div className="collection-scroll">
       <main
-        className={`collection${direction}`}
+        className={`page${direction}`}
         onTouchStart={onTouchStart}
         onTouchMove={onTouchMove}
         onTouchEnd={onTouchEnd}
@@ -76,9 +83,28 @@ export default function CollectionShell() {
             : "transform 0.22s cubic-bezier(0.22, 1, 0.36, 1)",
         }}
       >
-{View && <View songs={songs} collection={collection} />}
+        {View && <View songs={songs} collection={collection} />}
       </main>
-      <Outlet context={appData} />
+
+     {!songId && ( <nav className="collection-view-bar" aria-label="Collection views">
+        {viewOrder.map((viewName, index) => (
+          <NavLink
+            key={viewName}
+            to={`/app/${collection}/${viewName}`}
+            onClick={() => {
+              if (currentIndex !== -1 && index !== currentIndex) {
+                setDirection(index > currentIndex ? "right" : "left");
+              }
+            }}
+            className="collection-view-bar-items"
+          >
+            {viewLabels[viewName]}
+          </NavLink>
+        ))}
+      </nav>
+      )}
+
+      <Outlet context={{ songs, collection, view, songId }} />
     </div>
   );
 }

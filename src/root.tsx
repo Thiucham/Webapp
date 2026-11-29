@@ -7,24 +7,9 @@ import {
 } from "react-router";
 import { registerSW } from "virtual:pwa-register";
 import { useEffect } from "react";
+import { SITE_CONFIG } from "~/config/site";
 
-import "~/features/app/styles/Variables.css";
-import "~/features/app/styles/Global.css";
-import "~/features/app/styles/Utilities.css";
-
-export const meta = () => [
-  { title: "Thiucham" },
-  {
-    name: "description",
-    content:
-      "Explore songs, lyrics and your favourite music collections on Thiucham.",
-  },
-  {
-    name: "keywords",
-    content:
-      "Hiuna Khomlui, Khristen Madui Lui, Luisan, Liangmai Hymnal, Liangmai Gospel Lyrics",
-  },
-];
+import "~/styles/app.css";
 
 export function HydrateFallback() {
   return (
@@ -55,7 +40,7 @@ export default function Root() {
       <head>
         <meta charSet="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <meta name="theme-color" content="#ffffff" />
+        <meta name="theme-color" content={SITE_CONFIG.themeColor} />
         <Meta />
         <Links />
 
@@ -63,20 +48,9 @@ export default function Root() {
           rel="icon"
           type="image/png"
           sizes="192x192"
-          href="/Webapp/icons/icon-192.png"
+          href={SITE_CONFIG.icon192Path}
         />
-
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap"
-          rel="stylesheet"
-        />
-        <link rel="manifest" href="/Webapp/manifest.webmanifest" />
+        <link rel="manifest" href="{SITE_CONFIG.manifestPath} />
       </head>
       <body>
         <div id="root">

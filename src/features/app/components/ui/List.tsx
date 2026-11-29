@@ -15,11 +15,12 @@ export default function List({ headers = [] }: ListProps) {
   const { isFavourite } = useFavourites();
 
   function openDetails(id: number) {
-    const ids = headers.map((header) => String(header.ID));
-    window.sessionStorage.setItem(
-      `${SONG_LIST_STORAGE_PREFIX}${collection}`,
-      JSON.stringify(ids)
-    );
+    const ids = headers.map((header) => String(header.ID)).join(",");
+window.sessionStorage.setItem(
+  `${SONG_LIST_STORAGE_PREFIX}${collection}`,
+  ids
+);
+
     navigate(`${id}`);
   }
 
