@@ -3,6 +3,18 @@
   padding: 3.8rem 1rem 6.5rem;
   will-change: transform;
   touch-action: pan-y;
+  z-index: 996;
+}
+
+.fullscreen-overlay {
+  position: fixed;
+  inset: 0;
+
+  background: #fff;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
 }
 
 @keyframes songEnterFromRight {
@@ -39,7 +51,7 @@
 
 .help-overlay {
   position: fixed;
- top: var(--top-bar-height);
+  top: var(--top-bar-height);
   bottom: 0;
   left: 0;
   right: 0;
@@ -47,7 +59,6 @@
   align-items: flex-start;
   justify-content: center;
   background: rgba(0, 0, 0, 0.35);
- overflow-y: auto;
+  overflow-y: auto;
   z-index: 100;
 }
-

@@ -1,5 +1,5 @@
 .correction {
-   padding: 3.8rem 1rem 6.5rem;
+  padding: 3.8rem 1rem 6.5rem;
 }
 
 .h3 {
@@ -24,7 +24,7 @@
   resize: vertical;
 }
 
-.correction-editor button{
+.correction-editor button {
   background: none;
 
   font-size: var(--font-medium);

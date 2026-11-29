@@ -10,10 +10,7 @@ export default function ScreenBackDrop({
   onClose,
 }: ScreenBackDropProps) {
   return (
-    <div
-      className="transparent-overlay"
-      onClick={onClose}
-    >
+    <div className="transparent-overlay" onClick={onClose}>
       <div
         className="transparent-overlay-content"
         onClick={(event) => event.stopPropagation()}

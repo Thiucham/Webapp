@@ -8,7 +8,7 @@
   background: white;
 
   overflow: hidden;
-   z-index: 2000;
+  z-index: 2000;
 }
 
 .projection-close {
@@ -59,7 +59,6 @@
   border-radius: 8px;
 }
 
-
 .projection-track {
   display: flex;
   width: 100%;
@@ -72,9 +71,9 @@
   align-items: center;
   justify-content: center;
   padding: var(--space-xl);
-   overflow-y: auto;
-     touch-action: pan-y;
-   overscroll-behavior: contain;
+  overflow-y: auto;
+  touch-action: pan-y;
+  overscroll-behavior: contain;
 }
 
 .projection-slide .lyrics {

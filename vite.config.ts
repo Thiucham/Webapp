@@ -15,7 +15,7 @@ export default defineConfig({
       registerType: "autoUpdate",
       devOptions: {
         enabled: true,
-        type: 'module'
+        type: "module",
       },
       manifest: {
         name: "Thiucham",
@@ -38,7 +38,7 @@ export default defineConfig({
         ],
       },
       workbox: {
-          globPatterns: ["**/*.{js,css,ico,png,svg,woff2}"],
+        globPatterns: ["**/*.{js,css,ico,png,svg,woff2}"],
       },
     }),
   ],

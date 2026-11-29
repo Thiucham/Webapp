@@ -1,4 +1,9 @@
-import { type RouteConfig, layout, route, index } from "@react-router/dev/routes";
+import {
+  type RouteConfig,
+  layout,
+  route,
+  index,
+} from "@react-router/dev/routes";
 
 const DETAILS_PAGE = "features/app/features/details/Details.tsx";
 const CORRECTION_PAGE = "features/app/features/correction/CorrectionPage.tsx";
@@ -18,9 +23,9 @@ export default [
           route(":songId", DETAILS_PAGE),
           route(":songId/suggest-correction", CORRECTION_PAGE),
           route(":songId/projection", PROJECTION_PAGE),
-        ]
+        ],
       ),
     ],
-    { id: "app-layout" }
+    { id: "app-layout" },
   ),
 ] satisfies RouteConfig;

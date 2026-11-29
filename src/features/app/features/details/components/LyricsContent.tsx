@@ -15,15 +15,9 @@ export default function LyricsContent({
   onDoubleClick,
 }: LyricsContentProps) {
   return (
-    <div
-      className="lyrics-container"
-      onDoubleClick={onDoubleClick}
-    >
+    <div className="lyrics-container" onDoubleClick={onDoubleClick}>
       {sections.map(({ key, text }) => (
-        <div
-          key={key}
-          className="lyrics"
-        >
+        <div key={key} className="lyrics">
           {text}
         </div>
       ))}

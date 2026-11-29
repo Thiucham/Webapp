@@ -11,9 +11,9 @@ export default function CategoriesList() {
   useEffect(() => {
     async function loadSongs() {
       try {
-        const response = await  fetch(
-  `${import.meta.env.BASE_URL}data/${collection}.json`
-);
+        const response = await fetch(
+          `${import.meta.env.BASE_URL}data/${collection}.json`,
+        );
 
         if (!response.ok) {
           throw new Error("Failed to load songs");
@@ -37,12 +37,12 @@ export default function CategoriesList() {
 
     if (!grouped[category]) {
       grouped[category] = {
-      songs: [],
-      collection,
-    };
+        songs: [],
+        collection,
+      };
     }
 
-     grouped[category].songs.push(song);
+    grouped[category].songs.push(song);
   });
 
   return <HeaderList groups={grouped} />;

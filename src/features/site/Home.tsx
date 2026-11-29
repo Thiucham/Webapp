@@ -1,9 +1,5 @@
 export default function Home() {
-  const collections = [
-    "Hiuna Khomlui",
-    "Khristen Madui Lui",
-    "Luisan",
-  ];
+  const collections = ["Hiuna Khomlui", "Khristen Madui Lui", "Luisan"];
 
   const features = [
     "Easy and smooth navigation",
@@ -13,34 +9,33 @@ export default function Home() {
   ];
 
   return (
-    <main className="min-h-screen bg-bg text-ink font-sans">
-      <div className="max-w-reading mx-auto px-4 py-12 xs:px-6 xs:py-16 space-y-12">
-        
+    <main className="min-h-screen bg-bg font-sans text-ink">
+      <div className="mx-auto max-w-reading space-y-12 px-4 py-12 xs:px-6 xs:py-16">
         {/* Hero Section */}
-        <header className="text-center space-y-5">
+        <header className="space-y-5 text-center">
           {/* Brand Logo */}
           <img
             src="/Webapp/icons/icon-192.png"
             alt="Thiucham Logo"
-            className="w-16 h-16 mx-auto object-contain drop-shadow-logo"
+            className="mx-auto h-16 w-16 object-contain drop-shadow-logo"
           />
 
           <div className="space-y-2">
-            <span className="inline-block px-3 py-1 rounded-pill bg-accent/20 text-ink text-caption tracking-wide uppercase">
+            <span className="inline-block rounded-pill bg-accent/20 px-3 py-1 text-caption tracking-wide text-ink uppercase">
               Thiucham
             </span>
-            <h1 className="text-h1 xs:text-title text-ink">
+            <h1 className="text-h1 text-ink xs:text-title">
               Your Digital Liangmai Song Book
             </h1>
           </div>
 
           {/* Primary & Secondary Action Buttons */}
-          <div className="pt-2 flex flex-col xs:flex-row items-center justify-center gap-3">
+          <div className="flex flex-col items-center justify-center gap-3 pt-2 xs:flex-row">
             <a
-              href="#"
+              href=""
               target="_blank"
               rel="noreferrer"
-              className="w-full xs:w-auto px-6 py-3 rounded-pill bg-brand text-brand-ink text-h5 hover:bg-brand-hover transition-colors duration-200 ease-snappy shadow-card"
+              className="w-full rounded-pill bg-brand px-6 py-3 text-h5 text-brand-ink shadow-card transition-colors duration-200 ease-snappy hover:bg-brand-hover xs:w-auto"
             >
               Open from Browser
             </a>
@@ -49,7 +44,7 @@ export default function Home() {
               href="#"
               target="_blank"
               rel="noreferrer"
-              className="w-full xs:w-auto px-6 py-3 rounded-pill bg-surface text-ink border border-border text-h5 hover:bg-surface-hover transition-colors duration-200 ease-snappy"
+              className="w-full rounded-pill border border-border bg-surface px-6 py-3 text-h5 text-ink transition-colors duration-200 ease-snappy hover:bg-surface-hover xs:w-auto"
             >
               Download Android APK
             </a>
@@ -57,7 +52,7 @@ export default function Home() {
         </header>
 
         {/* About Section */}
-        <section className="p-6 xs:p-8 rounded-card bg-surface border border-border shadow-card space-y-4">
+        <section className="space-y-4 rounded-card border border-border bg-surface p-6 shadow-card xs:p-8">
           <h2 className="text-h2 text-ink">About Thiucham</h2>
 
           <p className="text-body leading-relaxed text-ink-muted">
@@ -73,11 +68,14 @@ export default function Home() {
         </section>
 
         {/* Song Collections & Features Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
           {/* Song Collections */}
-          <section className="p-6 rounded-card bg-surface border border-border shadow-card space-y-4">
-            <h2 className="text-h3 text-ink flex items-center gap-2">
-              <span className="w-2 h-2 rounded-pill bg-accent" aria-hidden="true" />
+          <section className="space-y-4 rounded-card border border-border bg-surface p-6 shadow-card">
+            <h2 className="flex items-center gap-2 text-h3 text-ink">
+              <span
+                className="h-2 w-2 rounded-pill bg-accent"
+                aria-hidden="true"
+              />
               Song Collections
             </h2>
 
@@ -85,7 +83,7 @@ export default function Home() {
               {collections.map((collection) => (
                 <li
                   key={collection}
-                  className="px-4 py-3 rounded-card bg-bg border border-border text-h5 text-ink hover:bg-surface-hover transition-colors duration-150 ease-snappy"
+                  className="rounded-card border border-border bg-bg px-4 py-3 text-h5 text-ink transition-colors duration-150 ease-snappy hover:bg-surface-hover"
                 >
                   {collection}
                 </li>
@@ -94,9 +92,12 @@ export default function Home() {
           </section>
 
           {/* Features */}
-          <section className="p-6 rounded-card bg-surface border border-border shadow-card space-y-4">
-            <h2 className="text-h3 text-ink flex items-center gap-2">
-              <span className="w-2 h-2 rounded-pill bg-brand" aria-hidden="true" />
+          <section className="space-y-4 rounded-card border border-border bg-surface p-6 shadow-card">
+            <h2 className="flex items-center gap-2 text-h3 text-ink">
+              <span
+                className="h-2 w-2 rounded-pill bg-brand"
+                aria-hidden="true"
+              />
               Features
             </h2>
 
@@ -104,7 +105,7 @@ export default function Home() {
               {features.map((feature) => (
                 <li key={feature} className="flex items-start gap-3">
                   <span
-                    className="mt-2 w-1.5 h-1.5 rounded-pill bg-accent shrink-0"
+                    className="mt-2 h-1.5 w-1.5 shrink-0 rounded-pill bg-accent"
                     aria-hidden="true"
                   />
                   <span>{feature}</span>
@@ -115,14 +116,14 @@ export default function Home() {
         </div>
 
         {/* Contact & Footer Section */}
-        <footer className="p-6 rounded-card bg-surface border border-border text-center space-y-4">
+        <footer className="space-y-4 rounded-card border border-border bg-surface p-6 text-center">
           <div className="space-y-1">
             <h2 className="text-h4 text-ink">Contact Info</h2>
             <p className="text-small text-ink-muted">
               Email:{" "}
               <a
                 href="mailto:thiuchamlyricsliangmai@gmail.com"
-                className="text-brand hover:text-brand-hover underline underline-offset-4 transition-colors"
+                className="text-brand underline underline-offset-4 transition-colors hover:text-brand-hover"
               >
                 thiuchamlyricsliangmai@gmail.com
               </a>
@@ -134,13 +135,12 @@ export default function Home() {
               href="#"
               target="_blank"
               rel="noreferrer"
-              className="inline-block px-5 py-2.5 rounded-pill bg-accent text-accent-ink text-h6 hover:bg-accent-hover transition-colors duration-200 ease-snappy"
+              className="inline-block rounded-pill bg-accent px-5 py-2.5 text-h6 text-accent-ink transition-colors duration-200 ease-snappy hover:bg-accent-hover"
             >
               Leave a Review
             </a>
           </div>
         </footer>
-
       </div>
     </main>
   );

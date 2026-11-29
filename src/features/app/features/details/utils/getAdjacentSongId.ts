@@ -17,26 +17,25 @@ export function getAdjacentSongId({
 }: GetAdjacentSongIdParams): string | undefined {
   if (!songId) return undefined;
 
-let orderedIds: string[] = [];
+  let orderedIds: string[] = [];
 
-if (view !== "AllList" && typeof window !== "undefined") {
-  try {
-    const raw = window.sessionStorage.getItem(
-      `${SONG_LIST_STORAGE_PREFIX}${collection}`
-    );
-    if (raw) {
-      orderedIds = raw.split(",");
+  if (view !== "AllList" && typeof window !== "undefined") {
+    try {
+      const raw = window.sessionStorage.getItem(
+        `${SONG_LIST_STORAGE_PREFIX}${collection}`,
+      );
+      if (raw) {
+        orderedIds = raw.split(",");
+      }
+    } catch {
+      orderedIds = [];
     }
-  } catch {
-    orderedIds = [];
   }
-}
 
   const navigableIds =
-  orderedIds.length > 0
-    ? orderedIds
-    : songs.map((item) => String(item.Header.ID));
-
+    orderedIds.length > 0
+      ? orderedIds
+      : songs.map((item) => String(item.Header.ID));
 
   const currentIndex = navigableIds.indexOf(songId);
 

@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { useNavigate } from "react-router";
 
@@ -10,9 +9,7 @@ export default function EmailSignInForm() {
   const [email, setEmail] = useState("");
   const [loading, setLoading] = useState(false);
 
-  async function handleSubmit(
-    event: React.FormEvent<HTMLFormElement>
-  ) {
+  async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
 
     setLoading(true);
@@ -30,20 +27,13 @@ export default function EmailSignInForm() {
       const result = await response.json();
 
       if (!result.success) {
-        alert(
-          result.message ||
-          "Failed to send verification code."
-        );
+        alert(result.message || "Failed to send verification code.");
         return;
       }
 
-      sessionStorage.setItem(
-        "pendingEmail",
-        email.trim()
-      );
+      sessionStorage.setItem("pendingEmail", email.trim());
 
       navigate("/sign-in/verify");
-
     } catch (error) {
       console.error("Sign-in error:", error);
       alert("Something went wrong. Please try again.");
@@ -54,9 +44,7 @@ export default function EmailSignInForm() {
 
   return (
     <form onSubmit={handleSubmit}>
-      <label htmlFor="email">
-        Continue with email
-      </label>
+      <label htmlFor="email">Continue with email</label>
 
       <input
         id="email"
@@ -64,24 +52,16 @@ export default function EmailSignInForm() {
         placeholder="your@email.com"
         autoComplete="email"
         value={email}
-        onChange={(event) =>
-          setEmail(event.target.value)
-        }
+        onChange={(event) => setEmail(event.target.value)}
         required
       />
 
-      <button
-        type="submit"
-        disabled={loading}
-      >
-        {loading
-          ? "Sending..."
-          : "Continue with email"}
+      <button type="submit" disabled={loading}>
+        {loading ? "Sending..." : "Continue with email"}
       </button>
 
       <p className="sign-in-note">
-        We'll send a 4-digit verification
-        code to your email.
+        We'll send a 4-digit verification code to your email.
       </p>
     </form>
   );

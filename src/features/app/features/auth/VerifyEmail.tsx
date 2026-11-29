@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { useNavigate } from "react-router";
 
@@ -22,14 +21,16 @@ export default function VerifyEmail() {
           <h1>Thiucham</h1>
 
           <p>
-            No pending verification was found.
-            Please start by entering your email.
+            No pending verification was found. Please start by entering your
+            email.
           </p>
 
           <button
-            onClick={() => navigate("/sign-in", {
-              replace: true,
-            })}
+            onClick={() =>
+              navigate("/sign-in", {
+                replace: true,
+              })
+            }
           >
             Go to sign in
           </button>
@@ -38,9 +39,7 @@ export default function VerifyEmail() {
     );
   }
 
-  async function handleSubmit(
-    event: React.FormEvent<HTMLFormElement>
-  ) {
+  async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
 
     setError("");
@@ -60,16 +59,11 @@ export default function VerifyEmail() {
       const result = await response.json();
 
       if (!result.success) {
-        setError(
-          result.message || "Verification failed."
-        );
+        setError(result.message || "Verification failed.");
         return;
       }
 
-      localStorage.setItem(
-        "identityToken",
-        result.data.identityToken
-      );
+      localStorage.setItem("identityToken", result.data.identityToken);
 
       sessionStorage.removeItem("pendingEmail");
 
@@ -77,13 +71,10 @@ export default function VerifyEmail() {
       navigate("/", {
         replace: true,
       });
-
     } catch (error) {
       console.error("Verification error:", error);
 
-      setError(
-        "Something went wrong. Please try again."
-      );
+      setError("Something went wrong. Please try again.");
     } finally {
       setLoading(false);
     }
@@ -91,7 +82,6 @@ export default function VerifyEmail() {
 
   return (
     <main className="verify-email">
-
       <button
         className="verify-go-back"
         onClick={() => navigate(-1)}
@@ -101,7 +91,6 @@ export default function VerifyEmail() {
       </button>
 
       <div className="verify-email-card">
-
         <h1>Thiucham</h1>
 
         <h2>Check your email</h2>
@@ -112,10 +101,7 @@ export default function VerifyEmail() {
         </p>
 
         <form onSubmit={handleSubmit}>
-
-          <label htmlFor="otp">
-            Verification code
-          </label>
+          <label htmlFor="otp">Verification code</label>
 
           <input
             id="otp"
@@ -128,11 +114,7 @@ export default function VerifyEmail() {
             pattern="[0-9]{4}"
             value={otp}
             onChange={(event) =>
-              setOtp(
-                event.target.value
-                  .replace(/\D/g, "")
-                  .slice(0, 4)
-              )
+              setOtp(event.target.value.replace(/\D/g, "").slice(0, 4))
             }
             required
           />
@@ -143,13 +125,9 @@ export default function VerifyEmail() {
             </p>
           )}
 
-          <button
-            type="submit"
-            disabled={loading || otp.length !== 4}
-          >
+          <button type="submit" disabled={loading || otp.length !== 4}>
             {loading ? "Verifying..." : "Verify"}
           </button>
-
         </form>
 
         <button
@@ -160,7 +138,6 @@ export default function VerifyEmail() {
         >
           ← Change email
         </button>
-
       </div>
     </main>
   );

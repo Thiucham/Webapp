@@ -2,7 +2,14 @@ import { useEffect, useState } from "react";
 import { NavLink, useLocation, useNavigate } from "react-router";
 import ScreenBackDrop from "../ui/ScreenBackDrop";
 
-import "./TopBar.css";
+const navItemBase =
+  "flex items-center gap-2 rounded-card px-3 py-2.5 text-h6 text-ink-muted transition-colors hover:bg-surface-hover hover:text-ink";
+
+function getNavItemClass({ isActive }: { isActive: boolean }) {
+  return isActive
+    ? `${navItemBase} bg-surface-hover text-brand`
+    : navItemBase;
+}
 
 export default function TopBar() {
   const navigate = useNavigate();
@@ -22,23 +29,23 @@ export default function TopBar() {
 
   return (
     <>
-      <header className="top-bar">
+      <header className="fixed top-0 right-0 left-0 z-30 flex h-topbar items-center justify-between border-b border-border bg-surface px-4 text-ink">
         <button
-          className="top-left"
+          type="button"
+          className="flex h-10 w-10 items-center justify-center rounded-card text-h4 text-ink transition-colors hover:bg-surface-hover"
           onClick={() =>
-            showMenu
-              ? setIsMenuOpen((prev) => !prev)
-              : navigate(-1)
+            showMenu ? setIsMenuOpen((prev) => !prev) : navigate(-1)
           }
         >
           {showMenu ? "☰" : "〈"}
         </button>
 
-        <div className="top-center">{collection}</div>
+        <div className="truncate text-h5 text-ink">{collection}</div>
 
-        {!isFavourites && (
+        {!isFavourites ? (
           <button
-            className="top-right"
+            type="button"
+            className="flex h-10 w-10 items-center justify-center rounded-card text-h4 text-ink transition-colors hover:bg-surface-hover"
             onClick={() =>
               isSearchPage
                 ? navigate(-1)
@@ -47,30 +54,35 @@ export default function TopBar() {
           >
             {isSearchPage ? "✕" : "🔍"}
           </button>
+        ) : (
+          <span className="h-10 w-10" aria-hidden="true" />
         )}
       </header>
 
       {isMenuOpen && (
         <ScreenBackDrop onClose={() => setIsMenuOpen(false)}>
-          <aside className="left-bar">
-            <NavLink to="/app/Hiuna-Khomlui/AllList" className="left-item">
+          <aside className="fixed top-topbar bottom-0 left-0 z-40 flex w-sidebar flex-col gap-1 border-r border-border bg-surface p-3 shadow-float">
+            <NavLink to="/app/Hiuna-Khomlui/AllList" className={getNavItemClass}>
               ⊞ Hiuna Khomlui
             </NavLink>
 
-            <NavLink to="/app/Khristen-Madui-Lui/AllList" className="left-item">
+            <NavLink
+              to="/app/Khristen-Madui-Lui/AllList"
+              className={getNavItemClass}
+            >
               ⊞ Khristen Madui Lui
             </NavLink>
 
-            <NavLink to="/app/Luisan/AllList" className="left-item">
-             ⊞ Luisan
+            <NavLink to="/app/Luisan/AllList" className={getNavItemClass}>
+              ⊞ Luisan
             </NavLink>
 
-            <NavLink to="/app/" end className="left-item">
-            ⌂ Home
+            <NavLink to="/app/" end className={getNavItemClass}>
+              ⌂ Home
             </NavLink>
 
             <a
-              className="left-item"
+              className={navItemBase}
               href="https://sites.google.com/view/thiucham/content-info"
               target="_blank"
               rel="noopener noreferrer"

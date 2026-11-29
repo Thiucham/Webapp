@@ -112,8 +112,8 @@ export default function Download() {
         <h2>Good to Know</h2>
         <ul>
           <li>
-            <strong>Automatic updates:</strong> Unlike an APK, the installed
-            web app updates automatically whenever new songs or features are
+            <strong>Automatic updates:</strong> Unlike an APK, the installed web
+            app updates automatically whenever new songs or features are
             published—you never have to reinstall it.
           </li>
           <li>

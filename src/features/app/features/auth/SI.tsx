@@ -38,7 +38,6 @@ export default function SignIn() {
       }
 
       setStep("otp");
-
     } catch (error) {
       console.error("Sign-in error:", error);
       alert("Something went wrong. Please try again.");
@@ -73,16 +72,12 @@ export default function SignIn() {
         return;
       }
 
-      localStorage.setItem(
-        "identityToken",
-        result.data.identityToken
-      );
+      localStorage.setItem("identityToken", result.data.identityToken);
 
-       navigate(returnTo, {
-  state: { correction },
-  replace: true,
-});
-
+      navigate(returnTo, {
+        state: { correction },
+        replace: true,
+      });
     } catch (error) {
       console.error("Verification error:", error);
       alert("Something went wrong. Please try again.");
@@ -93,30 +88,22 @@ export default function SignIn() {
 
   return (
     <main className="sign-in">
-
-       <button
-  className="go-back"
-  onClick={() => navigate(-1) }
->
-  〈
-</button>
+      <button className="go-back" onClick={() => navigate(-1)}>
+        〈
+      </button>
 
       <div className="sign-in-card">
-
         <h1>Thiucham</h1>
 
         {step === "email" && (
           <>
             <p className="sign-in-description">
-              To keep track of your suggestions,
-              we'll verify your email address.
+              To keep track of your suggestions, we'll verify your email
+              address.
             </p>
 
             <form onSubmit={handleEmailSubmit}>
-
-              <label htmlFor="email">
-                Email
-              </label>
+              <label htmlFor="email">Email</label>
 
               <input
                 id="email"
@@ -128,20 +115,13 @@ export default function SignIn() {
                 required
               />
 
-              <button
-                type="submit"
-                disabled={loading}
-              >
-                {loading
-                  ? "Sending..."
-                  : "Send verification code"}
+              <button type="submit" disabled={loading}>
+                {loading ? "Sending..." : "Send verification code"}
               </button>
-
             </form>
 
             <p className="sign-in-note">
-              We'll send a 4-digit verification
-              code to this email.
+              We'll send a 4-digit verification code to this email.
             </p>
           </>
         )}
@@ -151,15 +131,11 @@ export default function SignIn() {
             <h4>Check your email</h4>
 
             <p className="sign-in-description">
-              We sent a 4-digit verification code
-              to <strong>{email}</strong>.
+              We sent a 4-digit verification code to <strong>{email}</strong>.
             </p>
 
             <form onSubmit={handleOtpSubmit}>
-
-              <label htmlFor="otp">
-                Verification code
-              </label>
+              <label htmlFor="otp">Verification code</label>
 
               <input
                 id="otp"
@@ -173,15 +149,9 @@ export default function SignIn() {
                 required
               />
 
-              <button
-                type="submit"
-                disabled={loading}
-              >
-                {loading
-                  ? "Verifying..."
-                  : "Verify"}
+              <button type="submit" disabled={loading}>
+                {loading ? "Verifying..." : "Verify"}
               </button>
-
             </form>
 
             <button
@@ -193,9 +163,7 @@ export default function SignIn() {
             </button>
           </>
         )}
-
       </div>
-
     </main>
   );
 }

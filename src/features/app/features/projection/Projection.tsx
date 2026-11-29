@@ -45,17 +45,17 @@ export default function Projection() {
   useFullscreen(song);
 
   async function toggleOrientation() {
-  try {
-    if (orientationLocked) {
-      screen.orientation?.unlock();
-      setOrientationLocked(false);
-    } else {
-      await screen.orientation?.lock("landscape");
-      setOrientationLocked(true);
+    try {
+      if (orientationLocked) {
+        screen.orientation?.unlock();
+        setOrientationLocked(false);
+      } else {
+        await screen.orientation?.lock("landscape");
+        setOrientationLocked(true);
+      }
+    } catch (error) {
+      console.error("Orientation error:", error);
     }
-  } catch (error) {
-    console.error("Orientation error:", error);
-  }
   }
 
   const { showControls, show } = useControlsVisibility();
@@ -91,22 +91,18 @@ export default function Projection() {
   }
 
   const totalSlides = lyrics.length;
-const lastSlide = totalSlides - 1;
+  const lastSlide = totalSlides - 1;
 
   function closeProjection() {
     navigate(-1);
   }
 
   function nextSlide() {
-    setCurrentSlide((current) =>
-      Math.min(current + 1, lastSlide)
-    );
+    setCurrentSlide((current) => Math.min(current + 1, lastSlide));
   }
 
   function previousSlide() {
-    setCurrentSlide((current) =>
-      Math.max(current - 1, 0)
-    );
+    setCurrentSlide((current) => Math.max(current - 1, 0));
   }
 
   useKeyboardNavigation({
@@ -116,17 +112,12 @@ const lastSlide = totalSlides - 1;
     mode: "projection",
   });
 
-  const {
-    onTouchStart,
-    onTouchMove,
-    onTouchEnd,
-    offsetX,
-    isDragging,
-  } = useSwipe({
-    onSwipeLeft: nextSlide,
-    onSwipeRight: previousSlide,
-    threshold: 50,
-  });
+  const { onTouchStart, onTouchMove, onTouchEnd, offsetX, isDragging } =
+    useSwipe({
+      onSwipeLeft: nextSlide,
+      onSwipeRight: previousSlide,
+      threshold: 50,
+    });
 
   if (!song) return null;
 
@@ -142,46 +133,32 @@ const lastSlide = totalSlides - 1;
           className="projection-track"
           style={{
             transform: `translateX(calc(-${currentSlide * 100}% + ${offsetX}px))`,
-            transition: isDragging
-              ? "none"
-              : "transform 350ms ease",
+            transition: isDragging ? "none" : "transform 350ms ease",
           }}
         >
           {lyrics.map((lyric, index) => (
-            <div
-              key={index}
-              className="projection-slide"
-              onClick={show}
-            >
-              <div className="lyrics">
-                {lyric}
-              </div>
+            <div key={index} className="projection-slide" onClick={show}>
+              <div className="lyrics">{lyric}</div>
             </div>
           ))}
         </div>
       </div>
 
       {showControls && (
-  <div className="projection-bar">
-    <button
-      className="projection-bar-item"
-      onClick={closeProjection}
-    >
-      ❌
-    </button>
+        <div className="projection-bar">
+          <button className="projection-bar-item" onClick={closeProjection}>
+            ❌
+          </button>
 
-    <div className="projection-bar-item">
-      {currentSlide + 1} / {totalSlides}
-    </div>
+          <div className="projection-bar-item">
+            {currentSlide + 1} / {totalSlides}
+          </div>
 
-    <button
-      className="projection-bar-item"
-      onClick={toggleOrientation}
-    >
-      ↻
-    </button>
-  </div>
-)}
+          <button className="projection-bar-item" onClick={toggleOrientation}>
+            ↻
+          </button>
+        </div>
+      )}
     </div>
   );
 }

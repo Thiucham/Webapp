@@ -14,7 +14,8 @@ export interface SongItem {
   Category?: string;
 }
 
-const BASE_LIST_URL = "https://thiucham.github.io/Webapp/app/Hiuna-Khomlui/list";
+const BASE_LIST_URL =
+  "https://thiucham.github.io/Webapp/app/Hiuna-Khomlui/list";
 
 function buildSongListUrl(songId?: number | string): string {
   if (songId === undefined || songId === null || songId === "") {
@@ -28,7 +29,7 @@ function drawPageFooter(
   pageWidth: number,
   pageHeight: number,
   margin: number,
-  songId?: number | string
+  songId?: number | string,
 ): void {
   const footerY = pageHeight - 12;
   const label = "More songs on Thiucham: ";
@@ -85,7 +86,10 @@ export function generateSongsPdf(songs: SongItem[]): void {
     doc.setFont("helvetica", "bold");
     doc.setFontSize(16);
     doc.setTextColor(0);
-    const titleLines = doc.splitTextToSize(header.Title || "Untitled Song", maxTextWidth);
+    const titleLines = doc.splitTextToSize(
+      header.Title || "Untitled Song",
+      maxTextWidth,
+    );
     doc.text(titleLines, margin, y);
     y += titleLines.length * 7 + 2;
 
@@ -103,7 +107,11 @@ export function generateSongsPdf(songs: SongItem[]): void {
     doc.setFont("helvetica", "bold");
     doc.setFontSize(10);
     doc.setTextColor(50);
-    doc.text(`Time: ${header.Time || "-"}   |   Key: ${header.Key || "-"}`, margin, y);
+    doc.text(
+      `Time: ${header.Time || "-"}   |   Key: ${header.Key || "-"}`,
+      margin,
+      y,
+    );
     y += 6;
 
     // Divider line
@@ -138,10 +146,17 @@ export function generateSongsPdf(songs: SongItem[]): void {
 
   const fileName =
     songs.length === 1
-      ? `Song_${songs[0].header?.ID ?? "item"}_${(songs[0].header?.Title || "song")
+      ? `Song_${songs[0].header?.ID ?? "item"}_${(
+          songs[0].header?.Title || "song"
+        )
           .replace(/[^a-z0-9]+/gi, "_")
           .replace(/^_|_$/g, "")}.pdf`
-      : `Songs_${songs.map((s) => s.header?.ID).filter(Boolean).join("_") || "selection"}.pdf`;
+      : `Songs_${
+          songs
+            .map((s) => s.header?.ID)
+            .filter(Boolean)
+            .join("_") || "selection"
+        }.pdf`;
 
   doc.save(fileName);
 }

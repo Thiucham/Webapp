@@ -1,10 +1,4 @@
-import {
-  Links,
-  Meta,
-  Outlet,
-  Scripts,
-  ScrollRestoration,
-} from "react-router";
+import { Links, Meta, Outlet, Scripts, ScrollRestoration } from "react-router";
 import { registerSW } from "virtual:pwa-register";
 import { useEffect } from "react";
 import { SITE_CONFIG } from "~/config/site";
@@ -30,10 +24,10 @@ export function HydrateFallback() {
 
 export default function Root() {
   useEffect(() => {
-  if (import.meta.env.PROD) {
-    registerSW();
-  }
-}, []);
+    if (import.meta.env.PROD) {
+      registerSW();
+    }
+  }, []);
 
   return (
     <html lang="en">

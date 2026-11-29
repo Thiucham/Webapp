@@ -1,4 +1,7 @@
-import type { Song, SongHeader } from "~/features/app/loaders/CollectionsLoader";
+import type {
+  Song,
+  SongHeader,
+} from "~/features/app/loaders/CollectionsLoader";
 import HeaderList from "~/features/app/components/ui/HeaderList";
 
 type CategoriesProps = {

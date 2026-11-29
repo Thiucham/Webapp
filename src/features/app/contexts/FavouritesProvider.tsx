@@ -1,5 +1,10 @@
-
-import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
+import {
+  createContext,
+  useContext,
+  useEffect,
+  useState,
+  type ReactNode,
+} from "react";
 import { useParams } from "react-router";
 
 const STORAGE_KEY = "favourites";
@@ -33,7 +38,11 @@ function writeFavouritesToStorage(value: Record<string, string[]>) {
   }
 }
 
-export default function FavouritesProvider({ children }: { children: ReactNode }) {
+export default function FavouritesProvider({
+  children,
+}: {
+  children: ReactNode;
+}) {
   const { collection = "" } = useParams();
   const [favourites, setFavourites] = useState<Record<string, string[]>>({});
   const [isHydrated, setIsHydrated] = useState(false);

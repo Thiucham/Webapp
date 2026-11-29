@@ -3,7 +3,7 @@
   --font-medium: 1.25rem;
   --font-large: 1.6rem;
   --font-title: 2rem;
-  --font-projection:2.4rem;
+  --font-projection: 2.4rem;
 
   --font-weight-bold: 700;
 
@@ -17,7 +17,7 @@
   --radius-md: 6px;
   --radius-lg: 9px;
 
-   --top-bar-height: 3.3rem;
-   --bottom-bar-height: 4rem;
-   --top-bar-side-width: 4.5rem;
+  --top-bar-height: 3.3rem;
+  --bottom-bar-height: 4rem;
+  --top-bar-side-width: 4.5rem;
 }

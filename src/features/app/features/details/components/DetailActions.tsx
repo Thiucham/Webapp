@@ -13,18 +13,11 @@ export default function DetailActions({
 }: DetailActionsProps) {
   return (
     <div className="detail-actions">
-      <button
-        aria-label="Toggle favourites"
-        onClick={onToggle}
-      >
+      <button aria-label="Toggle favourites" onClick={onToggle}>
         {isFavourite ? "⭐" : "☆"}
       </button>
 
-      <button
-        onClick={onMore}
-        aria-label="More actions"
-        title="More actions"
-      >
+      <button onClick={onMore} aria-label="More actions" title="More actions">
         ⋮
       </button>
     </div>

@@ -47,47 +47,47 @@
 
   /* Display / Hero Title (36px) -> class="text-title" */
   --text-title: 2.25rem;
-  --text-title--line-height: 2.75rem;
+  --text-title--line-height: 1.22;
   --text-title--letter-spacing: -0.02em;
   --text-title--font-weight: 700;
 
   /* Headings H1–H6 -> class="text-h1" .. "text-h6" */
   --text-h1: 1.875rem; /* 30px */
-  --text-h1--line-height: 2.375rem;
+  --text-h1--line-height: 1.27;
   --text-h1--letter-spacing: -0.015em;
   --text-h1--font-weight: 700;
 
   --text-h2: 1.5rem; /* 24px */
-  --text-h2--line-height: 2rem;
+  --text-h2--line-height: 1.33;
   --text-h2--letter-spacing: -0.01em;
   --text-h2--font-weight: 700;
 
   --text-h3: 1.25rem; /* 20px */
-  --text-h3--line-height: 1.75rem;
+  --text-h3--line-height: 1.4;
   --text-h3--font-weight: 600;
 
   --text-h4: 1.125rem; /* 18px */
-  --text-h4--line-height: 1.625rem;
+  --text-h4--line-height: 1.44;
   --text-h4--font-weight: 600;
 
   --text-h5: 1rem; /* 16px */
-  --text-h5--line-height: 1.5rem;
+  --text-h5--line-height: 1.5;
   --text-h5--font-weight: 600;
 
   --text-h6: 0.875rem; /* 14px */
-  --text-h6--line-height: 1.25rem;
+  --text-h6--line-height: 1.43;
   --text-h6--font-weight: 600;
 
   /* Body & Small Copy -> class="text-body", "text-small", "text-caption" */
   --text-body: 1rem; /* 16px - standard paragraph */
-  --text-body--line-height: 1.625rem;
+  --text-body--line-height: 1.625;
   --text-body--font-weight: 400;
 
   --text-small: 0.875rem; /* 14px - secondary labels & helper text */
-  --text-small--line-height: 1.25rem;
+  --text-small--line-height: 1.43;
   --text-small--font-weight: 400;
 
   --text-caption: 0.75rem; /* 12px - badges, timestamps, footnotes */
-  --text-caption--line-height: 1rem;
+  --text-caption--line-height: 1.33;
   --text-caption--font-weight: 600;
 }

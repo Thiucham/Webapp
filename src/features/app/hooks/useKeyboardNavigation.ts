@@ -9,16 +9,10 @@ export default function useKeyboardNavigation({
 }) {
   useEffect(() => {
     function handleKeyDown(event) {
-
       if (
         event.key === "ArrowRight" ||
-        (
-          mode === "projection" &&
-          (
-            event.key === "ArrowDown" ||
-            event.key === " "
-          )
-        )
+        (mode === "projection" &&
+          (event.key === "ArrowDown" || event.key === " "))
       ) {
         onNext();
         return;
@@ -26,26 +20,18 @@ export default function useKeyboardNavigation({
 
       if (
         event.key === "ArrowLeft" ||
-        (
-          mode === "projection" &&
-          event.key === "ArrowUp"
-        )
+        (mode === "projection" && event.key === "ArrowUp")
       ) {
         onPrevious();
         return;
       }
 
-      if (
-        event.key === "Enter" &&
-        onEnter
-      ) {
+      if (event.key === "Enter" && onEnter) {
         onEnter();
         return;
       }
 
-      if (event.key === "Escape" &&
-        onClose
-      ) {
+      if (event.key === "Escape" && onClose) {
         onClose();
       }
     }
@@ -53,16 +39,7 @@ export default function useKeyboardNavigation({
     window.addEventListener("keydown", handleKeyDown);
 
     return () => {
-      window.removeEventListener(
-        "keydown",
-        handleKeyDown
-      );
+      window.removeEventListener("keydown", handleKeyDown);
     };
-  }, [
-    onNext,
-    onPrevious,
-    onClose,
-    onEnter,
-    mode,
-  ]);
+  }, [onNext, onPrevious, onClose, onEnter, mode]);
 }

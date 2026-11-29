@@ -1,4 +1,3 @@
-
 import "./SignIn.css";
 
 import GoogleSignInButton from "./components/GoogleSignInButton";
@@ -19,8 +18,7 @@ export default function SignIn() {
         <h1>Thiucham</h1>
 
         <p className="sign-in-description">
-          To keep track of your suggestions,
-          please verify your identity.
+          To keep track of your suggestions, please verify your identity.
         </p>
 
         <GoogleSignInButton />

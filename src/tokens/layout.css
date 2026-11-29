@@ -1,17 +1,16 @@
 @theme {
   /* Base spacing unit (4px step) & shell dimensions */
   --spacing: 0.25rem;
-  --spacing-topbar: 3.5rem;    /* 56px -> h-topbar, pt-topbar */
-  --spacing-bottombar: 4rem;   /* 64px -> h-bottombar, pb-bottombar */
-  --spacing-sidebar: 16rem;    /* 256px -> w-sidebar */
+  --spacing-topbar: 3.5rem; /* 56px -> h-topbar, pt-topbar */
+  --spacing-sidebar: 16rem; /* 256px -> w-sidebar */
 
   /* Container max-widths & container query sizes -> max-w-page, @page:* */
-  --container-page: 75rem;     /* 1200px */
-  --container-reading: 45rem;  /* 720px */
+  --container-page: 75rem; /* 1200px */
+  --container-reading: 45rem; /* 720px */
 
   /* Responsive viewport breakpoints -> xs:*, 3xl:* (keep rem units consistent) */
-  --breakpoint-xs: 30rem;      /* 480px */
-  --breakpoint-3xl: 120rem;    /* 1920px */
+  --breakpoint-xs: 30rem; /* 480px */
+  --breakpoint-3xl: 120rem; /* 1920px */
 
   /* Aspect ratios -> aspect-lyric-card, aspect-banner */
   --aspect-lyric-card: 4 / 3;

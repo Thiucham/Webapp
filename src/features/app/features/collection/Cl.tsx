@@ -1,19 +1,12 @@
 import { useEffect, useState } from "react";
-import {
-  useParams,
-  useNavigate,
-} from "react-router";
+import { useParams, useNavigate } from "react-router";
 
 import "./CollectionList.css";
 
 import List from "~/features/app/components/ui/List.tsx";
 import useSwipe from "~/features/app/hooks/useSwipe.ts";
 
-const COLLECTIONS = [
-  "Hiuna-Khomlui",
-  "Khristen-Madui-Lui",
-  "Luisan",
-];
+const COLLECTIONS = ["Hiuna-Khomlui", "Khristen-Madui-Lui", "Luisan"];
 
 export default function CollectionList() {
   const { collection } = useParams();
@@ -26,7 +19,7 @@ export default function CollectionList() {
     async function loadSongs() {
       try {
         const response = await fetch(
-          `${import.meta.env.BASE_URL}data/${collection}.json`
+          `${import.meta.env.BASE_URL}data/${collection}.json`,
         );
 
         if (!response.ok) {
@@ -47,11 +40,9 @@ export default function CollectionList() {
   function nextCollection() {
     if (!songs.length) return;
 
-    const currentIndex =
-      COLLECTIONS.indexOf(collection);
+    const currentIndex = COLLECTIONS.indexOf(collection);
 
-    const nextIndex =
-      (currentIndex + 1) % 3;
+    const nextIndex = (currentIndex + 1) % 3;
 
     navigate(`/${COLLECTIONS[nextIndex]}/list`);
   }
@@ -59,13 +50,11 @@ export default function CollectionList() {
   function previousCollection() {
     if (!songs.length) return;
 
-    const currentIndex =
-      COLLECTIONS.indexOf(collection);
+    const currentIndex = COLLECTIONS.indexOf(collection);
 
-    const previousIndex =
-      (currentIndex - 1 + 3) % 3;
+    const previousIndex = (currentIndex - 1 + 3) % 3;
 
-  navigate(`/${COLLECTIONS[previousIndex]}/list`);
+    navigate(`/${COLLECTIONS[previousIndex]}/list`);
   }
 
   function openSelectedSong() {
@@ -83,37 +72,30 @@ export default function CollectionList() {
     });
   }
 
- const {
-  onTouchStart,
-  onTouchMove,
-  onTouchEnd,
-  offsetX,
-  isDragging,
-} =  useSwipe({
-    onSwipeLeft: nextCollection,
-    onSwipeRight: previousCollection,
-  });
+  const { onTouchStart, onTouchMove, onTouchEnd, offsetX, isDragging } =
+    useSwipe({
+      onSwipeLeft: nextCollection,
+      onSwipeRight: previousCollection,
+    });
 
   return (
-     <div className="collection-scroll">
-    <main
-  className="collection-content"
-  onTouchStart={onTouchStart}
-  onTouchMove={onTouchMove}
-  onTouchEnd={onTouchEnd}
-  style={{
-    transform: `translateX(${offsetX}px)`,
-    transition: isDragging
-      ? "none"
-      : "transform 0.35s ease",
-  }}
->
-      <List
-        songs={songs}
-        collection={collection}
-        onSelect={setSelectedIndex}
-      />
-    </main>
+    <div className="collection-scroll">
+      <main
+        className="collection-content"
+        onTouchStart={onTouchStart}
+        onTouchMove={onTouchMove}
+        onTouchEnd={onTouchEnd}
+        style={{
+          transform: `translateX(${offsetX}px)`,
+          transition: isDragging ? "none" : "transform 0.35s ease",
+        }}
+      >
+        <List
+          songs={songs}
+          collection={collection}
+          onSelect={setSelectedIndex}
+        />
+      </main>
     </div>
   );
 }

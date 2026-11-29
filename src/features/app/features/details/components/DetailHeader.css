@@ -15,7 +15,7 @@
 
 .translation {
   text-align: center;
-  font-size: var( --font-medium);
+  font-size: var(--font-medium);
   font-style: italic;
   opacity: 0.9;
   margin-bottom: var(--space-xl);

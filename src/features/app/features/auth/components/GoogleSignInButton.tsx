@@ -1,4 +1,3 @@
-
 export default function GoogleSignInButton() {
   return (
     <button
@@ -11,7 +10,6 @@ export default function GoogleSignInButton() {
       <span className="google-icon" aria-hidden="true">
         G
       </span>
-
       Continue with Google
     </button>
   );

@@ -3,6 +3,7 @@
 }
 
 .app-content {
+  z-index: 1000;
   height: 100%;
-    padding-top: var(--top-bar-height);
-    }
+  padding-top: var(--top-bar-height);
+}

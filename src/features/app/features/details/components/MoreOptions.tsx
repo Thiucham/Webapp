@@ -1,18 +1,17 @@
 import "./MoreOptions.css";
 
 export default function MoreOptions() {
-
   return (
-      <div className="more-options">
-        <button
-          className="close"
+    <div className="more-options">
+      <button
+        className="close"
 
-          aria-label="Close"
-        >
-          ❌
-        </button>
+        aria-label="Close"
+      >
+        ❌
+      </button>
 
-        {/* More options will go here */}
-      </div>
+      {/* More options will go here */}
+    </div>
   );
 }

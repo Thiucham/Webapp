@@ -14,22 +14,46 @@ export default function HeaderList({ groups = {} }: HeaderListProps) {
   }
 
   return (
-    <main>
+    <div className="mx-auto flex w-full max-w-page flex-col gap-3 p-4">
       {Object.entries(groups).map(([group, headers]) => {
         const isOpen = openGroup === group;
 
         return (
-          <section key={group}>
-            <div onClick={() => toggleGroup(group)}>
-              <h3 style={{ paddingLeft: "1rem" }}>
-                {group} ({headers.length})
+          <section
+            key={group}
+            className="overflow-hidden rounded-card border border-border bg-surface shadow-card"
+          >
+            <button
+              type="button"
+              aria-expanded={isOpen}
+              onClick={() => toggleGroup(group)}
+              className="flex w-full cursor-pointer items-center justify-between px-4 py-3 text-left transition-colors hover:bg-surface-hover"
+            >
+              <h3 className="text-h4 text-ink">
+                {group}{" "}
+                <span className="text-small text-ink-muted tabular-nums">
+                  ({headers.length})
+                </span>
               </h3>
-            </div>
 
-            {isOpen && <List headers={headers} />}
+              <span
+                aria-hidden="true"
+                className={`text-small text-ink-muted transition-transform ${
+                  isOpen ? "rotate-180" : ""
+                }`}
+              >
+                ▾
+              </span>
+            </button>
+
+            {isOpen && (
+              <div className="border-t border-border bg-bg">
+                <List headers={headers} />
+              </div>
+            )}
           </section>
         );
       })}
-    </main>
+    </div>
   );
 }

@@ -29,30 +29,27 @@ export default function useSwipe({
     // Decide the axis once
     if (axis.current === null) {
       const currentY = event.touches[0].clientY;
-       const dy = currentY - startY.current;
+      const dy = currentY - startY.current;
 
       if (Math.abs(dx) < 10 && Math.abs(dy) < 10) {
         return;
       }
 
-      axis.current =
-        Math.abs(dx) > Math.abs(dy)
-          ? "x"
-          : "y";
+      axis.current = Math.abs(dx) > Math.abs(dy) ? "x" : "y";
     }
 
-   if (axis.current === "x") {
-    setIsDragging(true);
-    setOffsetX(dx);
-  }
+    if (axis.current === "x") {
+      setIsDragging(true);
+      setOffsetX(dx);
+    }
   }
 
   function onTouchEnd(event) {
     if (startX.current === null) return;
 
-   if (axis.current === "x") {
-    const endX = event.changedTouches[0].clientX;
-    const distance = endX - startX.current;
+    if (axis.current === "x") {
+      const endX = event.changedTouches[0].clientX;
+      const distance = endX - startX.current;
 
       if (distance < -threshold) {
         onSwipeLeft();

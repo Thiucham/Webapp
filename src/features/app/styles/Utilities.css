@@ -16,7 +16,6 @@
   top: auto;
   left: auto;
 
-
   width: 4rem;
   height: 4rem;
   display: flex;
@@ -28,4 +27,3 @@
   background: #fff;
   box-shadow: 0 2px 8px rgb(0 0 0 / 18%);
 }
-

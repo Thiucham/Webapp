@@ -27,16 +27,22 @@ export interface Song {
 export type SongsByCollection = Record<string, Song[]>;
 
 // Read from public/data/ during build-time prerendering (Node)
-export async function loadCollectionsFromDisk(): Promise<{ songs: SongsByCollection }> {
+export async function loadCollectionsFromDisk(): Promise<{
+  songs: SongsByCollection;
+}> {
   const fs = await import("node:fs/promises");
   const path = await import("node:path");
 
   const entries = await Promise.all(
     COLLECTIONS.map(async (collection) => {
-      const filePath = path.resolve(process.cwd(), "public/data", `${collection}.json`);
+      const filePath = path.resolve(
+        process.cwd(),
+        "public/data",
+        `${collection}.json`,
+      );
       const raw = await fs.readFile(filePath, "utf-8");
       return [collection, JSON.parse(raw)] as const;
-    })
+    }),
   );
 
   return {
@@ -45,7 +51,9 @@ export async function loadCollectionsFromDisk(): Promise<{ songs: SongsByCollect
 }
 
 // Fetch from public/data/ in the browser
-export async function fetchCollectionsFromPublic(): Promise<{ songs: SongsByCollection }> {
+export async function fetchCollectionsFromPublic(): Promise<{
+  songs: SongsByCollection;
+}> {
   const baseUrl = import.meta.env.BASE_URL;
 
   const entries = await Promise.all(
@@ -57,7 +65,7 @@ export async function fetchCollectionsFromPublic(): Promise<{ songs: SongsByColl
       }
       const data = await response.json();
       return [collection, data] as const;
-    })
+    }),
   );
 
   return {

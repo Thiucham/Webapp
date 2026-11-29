@@ -16,8 +16,6 @@ import LyricsContent from "./components/LyricsContent";
 import MoreOptions from "./components/MoreOptions";
 import ProjectionIcon from "~/features/app/components/ui/icons/ProjectionIcon";
 
-import "./Details.css";
-
 type CollectionOutletContext = {
   songs: AppLoaderData["songs"][string];
   collection: string;
@@ -27,8 +25,12 @@ type CollectionOutletContext = {
 
 export default function Details() {
   const navigate = useNavigate();
-  const { songs = [], collection = "", view, songId } =
-    useOutletContext<CollectionOutletContext>();
+  const {
+    songs = [],
+    collection = "",
+    view,
+    songId,
+  } = useOutletContext<CollectionOutletContext>();
   const { isFavourite, toggleFavourite } = useFavourites();
 
   const [moreOptions, setMoreOptions] = useState(false);
@@ -86,23 +88,18 @@ export default function Details() {
     onEnter: openProjection,
   });
 
-  const {
-    onTouchStart,
-    onTouchMove,
-    onTouchEnd,
-    offsetX,
-    isDragging,
-  } = useSwipe({
-    onSwipeLeft: nextSong,
-    onSwipeRight: previousSong,
-  });
+  const { onTouchStart, onTouchMove, onTouchEnd, offsetX, isDragging } =
+    useSwipe({
+      onSwipeLeft: nextSong,
+      onSwipeRight: previousSong,
+    });
 
   if (!song || !songHeader) {
     return (
-      <div className="fullscreen-overlay">
-        <main className="details">
-          <p>Song not found.</p>
-        </main>
+      <div className="fixed inset-0 z-30 flex items-center justify-center overflow-x-hidden bg-bg p-4 text-ink">
+        <p className="rounded-card border border-border bg-surface px-6 py-4 text-body text-ink-muted shadow-card">
+          Song not found.
+        </p>
       </div>
     );
   }
@@ -115,9 +112,9 @@ export default function Details() {
         </ScreenBackDrop>
       )}
 
-      <div className="fullscreen-overlay">
-        <main
-          className={`details${direction}`}
+      <div className="fixed inset-0 z-30 overflow-x-hidden bg-bg text-ink">
+        <div
+          data-swipe-direction={direction || undefined}
           onTouchStart={onTouchStart}
           onTouchMove={onTouchMove}
           onTouchEnd={onTouchEnd}
@@ -127,6 +124,7 @@ export default function Details() {
               ? "none"
               : "transform 0.22s cubic-bezier(0.22, 1, 0.36, 1)",
           }}
+          className="mx-auto min-h-full w-full max-w-reading touch-pan-y px-4 py-6 pb-24"
         >
           <DetailHeader header={songHeader} />
 
@@ -136,14 +134,12 @@ export default function Details() {
             onMore={() => setMoreOptions(true)}
           />
 
-          <LyricsContent
-            sections={sections}
-            onDoubleClick={openProjection}
-          />
-        </main>
+          <LyricsContent sections={sections} onDoubleClick={openProjection} />
+        </div>
 
         <button
-          className="projection"
+          type="button"
+          className="fixed right-5 bottom-5 z-20 flex h-12 w-12 cursor-pointer items-center justify-center rounded-pill bg-brand text-brand-ink shadow-float transition-colors hover:bg-brand-hover"
           onClick={openProjection}
           aria-label="Open projection"
         >

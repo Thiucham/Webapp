@@ -41,9 +41,8 @@
   text-decoration: none;
   color: inherit;
   cursor: pointer;
-  }
+}
 
 .collection-view-bar-items.active {
   background: #ffe7ba;
 }
-

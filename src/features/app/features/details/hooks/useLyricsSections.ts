@@ -21,16 +21,14 @@ export type LyricsSection = {
 };
 
 export default function useLyricsSections(song: Song): LyricsSection[] {
-  return DETAIL_ORDER
-    .map(([first, second]) => {
-      const key = song[first] ? first : song[second] ? second : null;
+  return DETAIL_ORDER.map(([first, second]) => {
+    const key = song[first] ? first : song[second] ? second : null;
 
-      if (!key) return null;
+    if (!key) return null;
 
-      return {
-        key,
-        text: String(song[key]),
-      };
-    })
-    .filter((section): section is LyricsSection => section !== null);
+    return {
+      key,
+      text: String(song[key]),
+    };
+  }).filter((section): section is LyricsSection => section !== null);
 }

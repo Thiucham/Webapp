@@ -8,16 +8,13 @@ export function FavouritesProvider({ children }) {
   const [favourites, setFavourites] = useState(() => {
     const stored = localStorage.getItem(STORAGE_KEY);
 
-    return stored
-      ? JSON.parse(stored)
-      : {};
+    return stored ? JSON.parse(stored) : {};
   });
 
   function toggleFavourite(collection, songId) {
     const id = String(songId);
 
-    const current =
-      favourites[collection] || [];
+    const current = favourites[collection] || [];
 
     const next = current.includes(id)
       ? current.filter((item) => item !== id)
@@ -30,17 +27,11 @@ export function FavouritesProvider({ children }) {
 
     setFavourites(updated);
 
-    localStorage.setItem(
-      STORAGE_KEY,
-      JSON.stringify(updated)
-    );
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(updated));
   }
 
   function isFavourite(collection, songId) {
-    return (
-      favourites[collection]?.includes(String(songId)) ||
-      false
-    );
+    return favourites[collection]?.includes(String(songId)) || false;
   }
 
   return (
@@ -59,9 +50,7 @@ export function useFavourites() {
   const context = useContext(FavouritesContext);
 
   if (!context) {
-    throw new Error(
-      "useFavourites must be used inside FavouritesProvider"
-    );
+    throw new Error("useFavourites must be used inside FavouritesProvider");
   }
 
   return context;
