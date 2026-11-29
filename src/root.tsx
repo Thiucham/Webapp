@@ -50,7 +50,7 @@ export default function Root() {
           sizes="192x192"
           href={SITE_CONFIG.icon192Path}
         />
-        <link rel="manifest" href="{SITE_CONFIG.manifestPath} />
+        <link rel="manifest" href={SITE_CONFIG.manifestPath} />
       </head>
       <body>
         <div id="root">
