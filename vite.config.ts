@@ -21,8 +21,6 @@ export default defineConfig({
         name: "Thiucham",
         short_name: "Thiucham",
         description: "Thiucham Web App",
-        theme_color: "#ffffff",
-        background_color: "#ffffff",
         display: "standalone",
         start_url: "./app/",
         scope: "./",
@@ -38,6 +36,9 @@ export default defineConfig({
             type: "image/png",
           },
         ],
+      },
+      workbox: {
+          globPatterns: ["**/*.{js,css,ico,png,svg,woff2}"],
       },
     }),
   ],

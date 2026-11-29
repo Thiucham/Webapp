@@ -1,0 +1,78 @@
+/* =========================================
+   1. RAW PRIMITIVE TOKENS (Light & Dark)
+   ========================================= */
+:root {
+  /* Surfaces (Clean, subtle indigo-tinted whites) */
+  --raw-bg: #ffffff;
+  --raw-surface: #f8f9fc;
+  --raw-surface-hover: #eef0f7;
+
+  /* Text / Ink (Deep navy-slate for cohesive contrast) */
+  --raw-ink: #111236;
+  --raw-ink-muted: #4b4e75;
+  --raw-ink-subtle: #888ba8;
+
+  /* Primary Brand (Logo Clef - Royal Indigo) */
+  --raw-brand: #1c1d7b;
+  --raw-brand-hover: #14155c;
+  --raw-brand-ink: #ffffff;
+
+  /* Secondary Accent (Logo Cross - Warm Gold) */
+  --raw-accent: #e6b048;
+  --raw-accent-hover: #d49b31;
+  --raw-accent-ink: #111236;
+
+  /* Borders */
+  --raw-border: #e1e4f0;
+}
+
+.dark {
+  /* Surfaces (Deep midnight indigo undertones) */
+  --raw-bg: #0b0c24;
+  --raw-surface: #14163b;
+  --raw-surface-hover: #1f2254;
+
+  /* Text / Ink */
+  --raw-ink: #f8f9fc;
+  --raw-ink-muted: #c2c5de;
+  --raw-ink-subtle: #7c80a6;
+
+  /* Primary Brand (Lightened indigo so it stays legible on dark) */
+  --raw-brand: #4f52d6;
+  --raw-brand-hover: #686be3;
+  --raw-brand-ink: #ffffff;
+
+  /* Secondary Accent (Logo Cross Gold pops naturally on dark) */
+  --raw-accent: #e6b048;
+  --raw-accent-hover: #f0c165;
+  --raw-accent-ink: #0b0c24;
+
+  /* Borders */
+  --raw-border: #25285e;
+}
+
+/* =========================================
+   2. SEMANTIC THEME TOKENS (Tailwind v4)
+   ========================================= */
+@theme inline {
+  /* Surfaces & Borders */
+  --color-bg: var(--raw-bg);
+  --color-surface: var(--raw-surface);
+  --color-surface-hover: var(--raw-surface-hover);
+  --color-border: var(--raw-border);
+
+  /* Typography */
+  --color-ink: var(--raw-ink);
+  --color-ink-muted: var(--raw-ink-muted);
+  --color-ink-subtle: var(--raw-ink-subtle);
+
+  /* Primary Brand (bg-brand, text-brand, border-brand) */
+  --color-brand: var(--raw-brand);
+  --color-brand-hover: var(--raw-brand-hover);
+  --color-brand-ink: var(--raw-brand-ink);
+
+  /* Secondary Accent (bg-accent, text-accent, border-accent) */
+  --color-accent: var(--raw-accent);
+  --color-accent-hover: var(--raw-accent-hover);
+  --color-accent-ink: var(--raw-accent-ink);
+}

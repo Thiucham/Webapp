@@ -1,0 +1,34 @@
+@theme {
+  /* Border radius -> rounded-card, rounded-pill */
+  --radius-card: 0.75rem;
+  --radius-pill: 9999px;
+
+  /* Outer box shadows -> shadow-card, shadow-float */
+  --shadow-card: 0 4px 16px -2px rgb(17 18 54 / 0.08);
+  --shadow-float: 0 12px 28px -4px rgb(17 18 54 / 0.14);
+
+  /* Inner shadow -> inset-shadow-well */
+  --inset-shadow-well: inset 0 2px 4px rgb(17 18 54 / 0.08);
+
+  /* Drop shadow (works along transparent PNG/SVG silhouettes) -> drop-shadow-logo */
+  --drop-shadow-logo: 0 6px 14px rgb(28 29 123 / 0.18);
+
+  /* Blur -> blur-soft, backdrop-blur-glass */
+  --blur-soft: 6px;
+  --blur-glass: 12px;
+
+  /* Easing curves -> ease-snappy */
+  --ease-snappy: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Custom keyframe animation -> animate-float */
+  --animate-float: float 3s var(--ease-snappy) infinite;
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-4px);
+    }
+  }
+}

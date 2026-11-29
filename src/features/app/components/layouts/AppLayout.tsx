@@ -3,7 +3,6 @@ import {
   useLoaderData,
   type ShouldRevalidateFunctionArgs,
 } from "react-router";
-import type { Route } from "./+types/app-layout";
 import {
   fetchCollectionsFromPublic,
   loadCollectionsFromDisk,
@@ -17,17 +16,13 @@ export type AppLoaderData = { songs: SongsByCollection } | null;
 
 let cachedSongsData: AppLoaderData = null;
 
-export async function loader(): Promise<AppLoaderData> {
-    return await loadCollectionsFromDisk();
-}
+
 
 export async function clientLoader({
   params,
   serverLoader,
 }: Route.ClientLoaderArgs): Promise<AppLoaderData> {
   
-if (params.view === "Categories" || params.view === "AllList")
-    return await serverLoader<AppLoaderData>();
 
 if (cachedSongsData) {
     return cachedSongsData;
