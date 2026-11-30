@@ -1,4 +1,4 @@
-export default function Download() {
+export default function InstallManual() {
   return (
     <main>
       {/* Page Heading */}

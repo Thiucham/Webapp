@@ -9,6 +9,7 @@ import {
 export default [
   index("features/site/Home.tsx"),
   route("sign-in", "features/app/features/auth/SignIn.tsx"),
+  route("Install-manual", "features/site/InstallManual.tsx"),
 
    ...prefix("app",[
   index("features/app/features/home/Home.tsx"),
