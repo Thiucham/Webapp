@@ -32,7 +32,7 @@ export default function Home() {
           {/* Primary & Secondary Action Buttons */}
           <div className="flex flex-col items-center justify-center gap-3 pt-2 xs:flex-row">
             <a
-              href=""
+              href="app/"
               target="_blank"
               rel="noreferrer"
               className="w-full rounded-pill bg-brand px-6 py-3 text-h5 text-brand-ink shadow-card transition-colors duration-200 ease-snappy hover:bg-brand-hover xs:w-auto"

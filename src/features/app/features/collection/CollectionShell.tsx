@@ -22,13 +22,18 @@ const Views = {
   Search,
 };
 
-const viewOrder = Object.keys(Views) as Array<keyof typeof Views>;
+type ViewKey = keyof typeof Views;
 
-const viewLabels: Record<keyof typeof Views, string> = {
+const navViews = [
+  "AllList",
+  "Categories",
+  "Favourites",
+];
+
+const viewLabels = {
   AllList: "⊞",
   Categories: "▾☰",
   Favourites: "⭐",
-  Search: "🔍",
 };
 
 const navItemBase =
@@ -48,29 +53,29 @@ export default function CollectionShell() {
 
   const songs = appData?.songs?.[collection] ?? [];
 
-  const currentIndex = view
-    ? viewOrder.indexOf(view as keyof typeof Views)
+  const currentNavIndex = view
+    ? navViews.indexOf(view as Exclude<ViewKey, "Search">)
     : -1;
-  const View = currentIndex >= 0 ? Views[viewOrder[currentIndex]] : undefined;
+  const View = view ? Views[view as ViewKey] : undefined;
 
   const goToIndex = (targetIndex: number) => {
     if (
       targetIndex < 0 ||
-      targetIndex >= viewOrder.length ||
-      targetIndex === currentIndex
+      targetIndex >= navViews.length ||
+      targetIndex === currentNavIndex
     ) {
       return;
     }
 
-    if (currentIndex !== -1) {
-      setDirection(targetIndex > currentIndex ? "right" : "left");
+    if (currentNavIndex !== -1) {
+      setDirection(targetIndex > currentNavIndex ? "right" : "left");
     }
 
-    navigate(`/app/${collection}/${viewOrder[targetIndex]}`);
+    navigate(`/app/${collection}/${navViews[targetIndex]}`);
   };
 
-  const nextView = () => goToIndex(currentIndex + 1);
-  const previousView = () => goToIndex(currentIndex - 1);
+  const nextView = () => goToIndex(currentNavIndex + 1);
+  const previousView = () => goToIndex(currentNavIndex - 1);
 
   const { onTouchStart, onTouchMove, onTouchEnd, offsetX, isDragging } =
     useSwipe({
@@ -98,18 +103,17 @@ export default function CollectionShell() {
         {View && <View songs={songs} collection={collection} />}
       </div>
 
-      {!songId && (
         <nav
           aria-label="Collection views"
           className="fixed right-0 bottom-0 left-0 z-20 mx-auto flex h-14 max-w-page items-center justify-around gap-1 border-t border-border bg-surface px-2 shadow-card"
         >
-          {viewOrder.map((viewName, index) => (
+          {navViews.map((viewName, index) => (
             <NavLink
               key={viewName}
               to={`/app/${collection}/${viewName}`}
               onClick={() => {
-                if (currentIndex !== -1 && index !== currentIndex) {
-                  setDirection(index > currentIndex ? "right" : "left");
+                if (currentNavIndex !== -1 && index !== currentNavIndex) {
+                  setDirection(index > currentNavIndex ? "right" : "left");
                 }
               }}
               className={getNavItemClass}
@@ -118,7 +122,6 @@ export default function CollectionShell() {
             </NavLink>
           ))}
         </nav>
-      )}
 
       <Outlet context={{ songs, collection, songId }} />
     </div>
