@@ -120,7 +120,7 @@ export default function CollectionShell() {
         </nav>
       )}
 
-      <Outlet context={{ songs, collection, view, songId }} />
+      <Outlet context={{ songs, collection, songId }} />
     </div>
   );
 }

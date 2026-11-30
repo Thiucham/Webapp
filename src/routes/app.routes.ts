@@ -5,10 +5,6 @@ import {
   index,
 } from "@react-router/dev/routes";
 
-const DETAILS_PAGE = "features/app/features/details/Details.tsx";
-const CORRECTION_PAGE = "features/app/features/correction/CorrectionPage.tsx";
-const PROJECTION_PAGE = "features/app/features/projection/Projection.tsx";
-
 export default [
   index("features/app/features/home/Home.tsx"),
   route("sign-in", "features/app/features/auth/SignIn.tsx"),
@@ -20,9 +16,13 @@ export default [
         ":collection/:view",
         "features/app/features/collection/CollectionShell.tsx",
         [
-          route(":songId", DETAILS_PAGE),
-          route(":songId/suggest-correction", CORRECTION_PAGE),
-          route(":songId/projection", PROJECTION_PAGE),
+          route(":songId", "features/app/features/details/DetailShell",
+          [
+            route("/Editor", "features/app/features/details/Editor"),
+            route("/Presentation", "features/app/features/details/Presentatio"),
+            route("/Tools", "features/app/features/details/Tools")
+          ],
+          ),
         ],
       ),
     ],
