@@ -10,6 +10,7 @@ export default [
   index("features/site/Home.tsx"),
   route("sign-in", "features/app/features/auth/SignIn.tsx"),
   route("Install-manual", "features/site/InstallManual.tsx"),
+  route("Publisher-prefaces", "features/site/PublisherPrefaces.tsx"),
 
    ...prefix("app",[
   index("features/app/features/home/Home.tsx"),

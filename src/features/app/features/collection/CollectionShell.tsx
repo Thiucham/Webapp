@@ -84,24 +84,25 @@ export default function CollectionShell() {
     });
 
   return (
-    <div
-      data-swipe-direction={direction || undefined}
-      className="relative flex min-h-full w-full flex-col overflow-x-hidden pb-16"
-    >
+    <>
       <div
-        className="flex-1 touch-pan-y"
-        onTouchStart={onTouchStart}
-        onTouchMove={onTouchMove}
-        onTouchEnd={onTouchEnd}
-        style={{
-          transform: `translate3d(${offsetX}px, 0, 0)`,
-          transition: isDragging
-            ? "none"
-            : "transform 0.22s cubic-bezier(0.22, 1, 0.36, 1)",
-        }}
+        data-swipe-direction={direction || undefined}
+        className="relative flex min-h-full w-full flex-col overflow-x-hidden pb-16"
       >
-        {View && <View songs={songs} collection={collection} />}
-      </div>
+        <div
+          className="flex-1 touch-pan-y"
+          onTouchStart={onTouchStart}
+          onTouchMove={onTouchMove}
+          onTouchEnd={onTouchEnd}
+          style={{
+            transform: `translate3d(${offsetX}px, 0, 0)`,
+            transition: isDragging
+              ? "none"
+              : "transform 0.22s cubic-bezier(0.22, 1, 0.36, 1)",
+          }}
+        >
+          {View && <View songs={songs} collection={collection} />}
+        </div>
 
         <nav
           aria-label="Collection views"
@@ -122,8 +123,8 @@ export default function CollectionShell() {
             </NavLink>
           ))}
         </nav>
-
+      </div>
       <Outlet context={{ songs, collection, songId }} />
-    </div>
+    </>
   );
 }

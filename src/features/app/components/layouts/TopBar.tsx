@@ -83,7 +83,7 @@ export default function TopBar() {
 
             <a
               className={navItemBase}
-              href="https://sites.google.com/view/thiucham/content-info"
+              href="/Webapp/Publisher-prefaces"
               target="_blank"
               rel="noopener noreferrer"
             >

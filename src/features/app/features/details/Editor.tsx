@@ -1,7 +1,6 @@
 import { useEffect, useState, type ChangeEvent } from "react";
 import { useNavigate, useOutletContext } from "react-router";
 
-import "./CorrectionPage.css";
 import { API_URL } from "~/features/app/api/config.ts";
 
 type DetailOutletContext = {

@@ -1,7 +1,7 @@
 import { SONG_LIST_STORAGE_PREFIX } from "~/features/app/components/ui/List";
 
 type GetAdjacentSongIdParams = {
-  songs: any;
+  songs: any[];
   collection: string;
   direction: "right" | "left";
   songId?: string;
@@ -13,8 +13,9 @@ export function getAdjacentSongId({
   direction,
   songId,
 }: GetAdjacentSongIdParams): string | undefined {
-  
-  let orderedIds = [];
+  if (!songId) return undefined;
+
+  let orderedIds: string[] = [];
 
   if (typeof window !== "undefined") {
     try {
@@ -22,7 +23,7 @@ export function getAdjacentSongId({
         `${SONG_LIST_STORAGE_PREFIX}${collection}`,
       );
       if (raw) {
-        orderedIds = raw.split(",");
+        orderedIds = raw.split(",").filter(Boolean);
       }
     } catch {
       orderedIds = [];
@@ -34,14 +35,13 @@ export function getAdjacentSongId({
       ? orderedIds
       : songs.map((item) => String(item.Header.ID));
 
-  const currentIndex = navigableIds.indexOf(songId);
-
+  const currentIndex = navigableIds.indexOf(String(songId));
   if (currentIndex === -1) return undefined;
 
   const targetIndex =
-    direction === "next" ? currentIndex + 1 : currentIndex - 1;
+    direction === "right" ? currentIndex + 1 : currentIndex - 1;
 
-  if (targetIndex < 0 || targetIndex >= navigableSongs.length) {
+  if (targetIndex < 0 || targetIndex >= navigableIds.length) {
     return undefined;
   }
 
