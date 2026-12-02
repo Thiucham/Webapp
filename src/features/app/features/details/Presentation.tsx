@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { useNavigate, useOutletContext } from "react-router";
 
 import useFullscreen from "~/features/app/hooks/useFullscreen.ts";
@@ -48,10 +48,6 @@ export default function Presentation() {
   const [orientationLocked, setOrientationLocked] = useState(false);
 
   useFullscreen(songLyrics);
-
-  useEffect(() => {
-    setCurrentSlide(0);
-  }, [songLyrics]);
 
   async function toggleOrientation() {
     try {
