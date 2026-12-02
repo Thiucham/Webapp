@@ -1,20 +1,17 @@
+import { useState } from "react";
 import { useNavigate, useOutletContext } from "react-router";
-
-type DetailOutletContext = {
-  song?: any;
-  collection?: string;
-};
+import type { DetailOutletContext } from "~/features/app/features/details/DetailShell";
+import { ShareSongPdf } from "./components/ShareSongPdf";
 
 export default function Tools() {
   const navigate = useNavigate();
   const { song, collection = "" } = useOutletContext<DetailOutletContext>();
+  const [isShareOpen, setIsShareOpen] = useState(false);
 
   const title = song?.Header?.Title ?? "Song";
   const songId = song?.Header?.ID ?? "";
 
   function goToTool(target: "Editor" | "Presentation") {
-    // If Tools is a sibling child route under DetailShell (e.g. /.../details/Tools),
-    // "../Editor" steps out of Tools and into Editor.
     navigate(`../${target}`);
   }
 
@@ -69,6 +66,22 @@ export default function Tools() {
             <span>Presentation</span>
             <span className="text-ink-muted">→</span>
           </button>
+
+          <div>
+            <button
+              type="button"
+              aria-expanded={isShareOpen}
+              onClick={() => setIsShareOpen((prev) => !prev)}
+              className="flex w-full cursor-pointer items-center justify-between rounded-card border border-border bg-bg px-4 py-3 text-left text-body font-medium text-ink hover:bg-surface-hover transition-colors"
+            >
+              <span>Share</span>
+              <span className="text-ink-muted">{isShareOpen ? "−" : "+"}</span>
+            </button>
+
+            {isShareOpen && (
+              <ShareSongPdf song={song} collection={collection} />
+            )}
+          </div>
         </div>
       </div>
     </div>

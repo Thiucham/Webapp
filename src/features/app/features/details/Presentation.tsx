@@ -5,14 +5,7 @@ import useFullscreen from "~/features/app/hooks/useFullscreen.ts";
 import useControlsVisibility from "~/features/app/hooks/useControlsVisibility.ts";
 import useSwipe from "~/features/app/hooks/useSwipe.ts";
 import useKeyboardNavigation from "~/features/app/hooks/useKeyboardNavigation.ts";
-
-
-type DetailOutletContext = {
-  song?: {
-    Lyrics?: Record<string, string>;
-  };
-  collection?: string;
-};
+import type { DetailOutletContext } from "~/features/app/features/details/DetailShell";
 
 const PROJECTION_ORDER = [
   ["V1", "CH-"],

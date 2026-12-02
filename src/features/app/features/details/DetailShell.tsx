@@ -2,14 +2,18 @@ import Details from "./Details.tsx";
 
 import { useState } from "react";
 import { Outlet, useNavigate, useOutletContext } from "react-router";
-import type { AppLoaderData } from "~/features/app/components/layouts/AppLayout";
 
 import useSwipe from "~/features/app/hooks/useSwipe";
 import useKeyboardNavigation from "~/features/app/hooks/useKeyboardNavigation";
 import { getAdjacentSongId } from "./utils/getAdjacentSongId";
 
+export type DetailOutletContext = {
+  song?: any;
+  collection?: string;
+};
+
 type CollectionOutletContext = {
-  songs: AppLoaderData["songs"][string];
+  songs: any;
   collection: string;
   songId: string | undefined;
 };

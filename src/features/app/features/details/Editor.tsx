@@ -2,11 +2,7 @@ import { useEffect, useState, type ChangeEvent } from "react";
 import { useNavigate, useOutletContext } from "react-router";
 
 import { API_URL } from "~/features/app/api/config.ts";
-
-type DetailOutletContext = {
-  song: any;
-  collection: string;
-};
+import type { DetailOutletContext } from "~/features/app/features/details/DetailShell";
 
 export default function Editor() {
   const navigate = useNavigate();
