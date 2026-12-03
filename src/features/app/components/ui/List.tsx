@@ -24,23 +24,23 @@ export default function List({ headers = [] }: ListProps) {
   }
 
   return (
-    <ul className="mx-auto flex w-full max-w-page flex-col gap-2 p-4">
+    <ul className="mx-auto flex w-full max-w-page flex-col gap-2">
       {headers.map((header) => (
         <li
           key={header.ID}
           onClick={() => openDetails(header.ID)}
-          className="flex cursor-pointer flex-wrap items-center gap-x-3 gap-y-1 rounded-card border border-border bg-surface px-4 py-3 text-ink shadow-card transition-colors hover:bg-surface-hover"
+          className="flex cursor-pointer flex-wrap items-center gap-x-3 gap-y-1 border border-border px-4 py-3 text-ink hover:bg-surface-hover"
         >
-          <span className="text-caption text-ink-subtle tabular-nums">
+          <span className="">
             {header.ID}
           </span>
 
-          <span className="min-w-0 flex-1 text-h5 text-ink">
+          <span className="min-w-0 text-h5">
             {header.Title}
           </span>
 
           {isFavourite(header.ID) && (
-            <span className="text-small text-accent" aria-label="Favourite">
+            <span className="" aria-label="Favourite">
               ⭐
             </span>
           )}
