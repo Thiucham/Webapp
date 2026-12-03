@@ -79,11 +79,9 @@ export default function DetailShell() {
 
   if (!song) {
     return (
-      <div className="fixed inset-0 z-30 flex items-center justify-center overflow-x-hidden bg-bg p-4 text-ink">
-        <p className="rounded-card border border-border bg-surface px-6 py-4 text-body text-ink-muted shadow-card">
+        <p>
           Song not found.
         </p>
-      </div>
     );
   }
 
@@ -101,9 +99,9 @@ export default function DetailShell() {
         aria-modal="true"
         aria-label={song.Header.Title}
         data-swipe-direction={direction || undefined}
-        className="fixed inset-0 z-30 flex flex-col overflow-x-hidden overflow-y-auto bg-bg text-ink font-sans"
+        className="absolute inset-0 pt-14 z-30 overflow-y-auto overscroll-contain bg-white"
       >
-        {/* Interactive finger-tracking drag layer */}
+
         <div
           className="flex-1 touch-pan-y"
           onTouchStart={onTouchStart}
@@ -117,7 +115,6 @@ export default function DetailShell() {
               : "transform 0.22s cubic-bezier(0.22, 1, 0.36, 1)",
           }}
         >
-          {/* Keyed per song so React triggers the enter animation on route change */}
           <div
             key={song.Header.ID}
             onAnimationEnd={() => setDirection("")}

@@ -14,46 +14,30 @@ export default function HeaderList({ groups = {} }: HeaderListProps) {
   }
 
   return (
-    <div className="mx-auto flex w-full max-w-page flex-col gap-3 p-4">
-      {Object.entries(groups).map(([group, headers]) => {
-        const isOpen = openGroup === group;
+  <div className="mx-auto flex w-full flex-col gap-4 p-4">
+    {Object.entries(groups).map(([group, headers]) => {
+      const isOpen = openGroup === group;
 
-        return (
-          <section
-            key={group}
-            className="overflow-hidden rounded-card border border-border bg-surface shadow-card"
+      return (
+        <section key={group}>
+          <button
+            type="button"
+            onClick={() => toggleGroup(group)}
+            className="flex w-full cursor-pointer  border-b border-gray-300 py-2 text-left hover:bg-gray-100"
           >
-            <button
-              type="button"
-              aria-expanded={isOpen}
-              onClick={() => toggleGroup(group)}
-              className="flex w-full cursor-pointer items-center justify-between px-4 py-3 text-left transition-colors hover:bg-surface-hover"
-            >
-              <h3 className="text-h4 text-ink">
-                {group}{" "}
-                <span className="text-small text-ink-muted tabular-nums">
-                  ({headers.length})
-                </span>
-              </h3>
+            <h3 className="text-lg font-semibold">
+              {group} <span className="text-sm text-gray-500">({headers.length})</span>
+            </h3>
+          </button>
 
-              <span
-                aria-hidden="true"
-                className={`text-small text-ink-muted transition-transform ${
-                  isOpen ? "rotate-180" : ""
-                }`}
-              >
-                ▾
-              </span>
-            </button>
-
-            {isOpen && (
-              <div className="border-t border-border bg-bg">
-                <List headers={headers} />
-              </div>
-            )}
-          </section>
-        );
-      })}
-    </div>
-  );
+          {isOpen && (
+            <div className="pt-2">
+              <List headers={headers} />
+            </div>
+          )}
+        </section>
+      );
+    })}
+  </div>
+);
 }

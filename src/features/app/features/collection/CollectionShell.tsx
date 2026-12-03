@@ -41,8 +41,8 @@ const navItemBase =
 
 function getNavItemClass({ isActive }: { isActive: boolean }) {
   return isActive
-    ? `${navItemBase} bg-surface-hover text-brand`
-    : navItemBase;
+    ? "flex flex-1 items-center justify-center h-full text-[#1c1d7b] text-[1.5rem] border-t-2 border-[#1c1d7b]"
+    : "flex flex-1 items-center justify-center h-full  hover:bg-gray-100";
 }
 
 export default function CollectionShell() {
@@ -105,24 +105,24 @@ export default function CollectionShell() {
         </div>
 
         <nav
-          aria-label="Collection views"
-          className="fixed right-0 bottom-0 left-0 z-20 mx-auto flex h-14 max-w-page items-center justify-around gap-1 border-t border-border bg-surface px-2 shadow-card"
-        >
-          {navViews.map((viewName, index) => (
-            <NavLink
-              key={viewName}
-              to={`/app/${collection}/${viewName}`}
-              onClick={() => {
-                if (currentNavIndex !== -1 && index !== currentNavIndex) {
-                  setDirection(index > currentNavIndex ? "right" : "left");
-                }
-              }}
-              className={getNavItemClass}
-            >
-              {viewLabels[viewName]}
-            </NavLink>
-          ))}
-        </nav>
+  aria-label="Collection views"
+  className="fixed right-0 bottom-0 left-0 z-8 flex h-12 items-center justify-around border-t border-gray-300 bg-white px-2"
+>
+  {navViews.map((viewName, index) => (
+    <NavLink
+      key={viewName}
+      to={`/app/${collection}/${viewName}`}
+      onClick={() => {
+        if (currentNavIndex !== -1 && index !== currentNavIndex) {
+          setDirection(index > currentNavIndex ? "right" : "left");
+        }
+      }}
+      className={getNavItemClass}
+    >
+      {viewLabels[viewName]}
+    </NavLink>
+  ))}
+</nav>
       </div>
       <Outlet context={{ songs, collection, songId }} />
     </>

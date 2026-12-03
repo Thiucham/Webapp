@@ -16,96 +16,86 @@ export default function Details({ song }: DetailsProps) {
   const sections = useLyricsSections(song.Lyrics ?? {});
 
   return (
-    <>
-      <article className="mx-auto min-h-full w-full max-w-reading px-4 py-6 pb-28 text-ink font-sans space-y-6">
-        {/* Song Header & Actions */}
-        <header className="space-y-3 border-b border-border pb-5">
-          <div className="flex items-start justify-between gap-4">
-            <div className="space-y-1.5">
-              <span className="inline-block px-2.5 py-0.5 rounded-pill bg-accent/15 text-ink text-caption font-medium tracking-wide">
-                #{header.ID}
-              </span>
-              <h1 className="text-h1 text-ink leading-tight">
-                {header.Title}
-              </h1>
-              {header.Translation && (
-                <p className="text-small text-ink-muted italic">
-                  {header.Translation}
-                </p>
-              )}
-            </div>
+  <>
+    <article className="mx-auto w-full max-w-3xl px-4 py-6 pb-28">
+      {/* Song Header & Actions */}
+      <header className="mb-6 border-b border-gray-300 pb-5">
+        <div className="flex items-start justify-between gap-4">
+          <div className="min-w-0">
+            <span className="inline-block rounded-md bg-[#e6b048]/20 px-2 py-1 text-sm font-medium">
+              #{header.ID}
+            </span>
 
-            {/* Action Buttons */}
-            <div className="flex items-center gap-1.5 shrink-0">
-              <button
-                type="button"
-                aria-label="Toggle favourites"
-                onClick={() => toggleFavourite(header.ID)}
-                className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-pill border border-border bg-surface text-ink hover:bg-surface-hover transition-colors duration-150 ease-snappy"
-              >
-                {isFavourite(header.ID) ? "⭐" : "☆"}
-              </button>
+            <h1 className="mt-2 text-2xl font-bold leading-tight text-gray-900">
+              {header.Title}
+            </h1>
 
-              <button
-                type="button"
-                onClick={() => navigate("Tools")}
-                aria-label="More actions"
-                title="More actions"
-                className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-pill border border-border bg-surface text-ink text-h4 hover:bg-surface-hover transition-colors duration-150 ease-snappy"
-              >
-                ⋮
-              </button>
-            </div>
+            {header.Translation && (
+              <p className="mt-1 text-sm italic text-gray-600">
+                {header.Translation}
+              </p>
+            )}
           </div>
 
-          {/* Musical Metadata (Key & Time) */}
-          <div className="flex flex-wrap items-center gap-2 pt-1">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-pill bg-surface border border-border">
-              <span className="text-caption uppercase tracking-wider text-ink-muted">
-                Key
-              </span>
-              <span className="text-small font-medium text-ink">
-                {header.Key || "—"}
-              </span>
-            </div>
-
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-pill bg-surface border border-border">
-              <span className="text-caption uppercase tracking-wider text-ink-muted">
-                Time
-              </span>
-              <span className="text-small font-medium text-ink">
-                {header.Time || "—"}
-              </span>
-            </div>
-          </div>
-        </header>
-
-        {/* Lyrics Sections */}
-        <section
-          aria-label="Song lyrics"
-          onDoubleClick={() => navigate("Presentation")}
-          className="space-y-6 select-text"
-        >
-          {sections.map(({ key, text }) => (
-            <div
-              key={key}
-              className="whitespace-pre-line text-body leading-relaxed text-ink"
+          <div className="flex shrink-0 gap-2">
+            <button
+              type="button"
+              aria-label="Toggle favourites"
+              onClick={() => toggleFavourite(header.ID)}
+              className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-gray-300 hover:bg-gray-100"
             >
-              {text}
-            </div>
-          ))}
-        </section>
-      </article>
+              {isFavourite(header.ID) ? "⭐" : "☆"}
+            </button>
 
-      {/* Floating Presentation Button */}
-      <button
-        type="button"
-        className="fixed right-5 bottom-5 z-20 flex h-12 w-12 cursor-pointer items-center justify-center rounded-pill bg-brand text-brand-ink shadow-float transition-colors duration-200 ease-snappy hover:bg-brand-hover"
-        onClick={() => navigate("Presentation")}
-        aria-label="Open presentation"
+            <button
+              type="button"
+              onClick={() => navigate("Tools")}
+              aria-label="More actions"
+              title="More actions"
+              className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-gray-300 text-xl hover:bg-gray-100"
+            >
+              ⋮
+            </button>
+          </div>
+        </div>
+
+        {/* Musical Metadata */}
+        <div className="mt-4 flex flex-wrap gap-2">
+          <div className="flex items-center gap-2 rounded-md border border-gray-200 px-3 py-1">
+            <span className="text-xs text-gray-500">KEY</span>
+            <span className="text-sm font-medium">{header.Key || "—"}</span>
+          </div>
+
+          <div className="flex items-center gap-2 rounded-md border border-gray-200 px-3 py-1">
+            <span className="text-xs text-gray-500">TIME</span>
+            <span className="text-sm font-medium">{header.Time || "—"}</span>
+          </div>
+        </div>
+      </header>
+
+      {/* Lyrics */}
+      <section
+        aria-label="Song lyrics"
+        onDoubleClick={() => navigate("Presentation")}
+        className="space-y-6 select-text"
       >
-        <ProjectionIcon />
-      </button>
-    </>
-  );
+        {sections.map(({ key, text }) => (
+          <div key={key} className="whitespace-pre-line text-base leading-relaxed">
+            {text}
+          </div>
+        ))}
+      </section>
+    </article>
+
+    {/* Presentation Button */}
+    <button
+      type="button"
+      className="fixed bottom-5 right-5 z-20 flex h-12 w-12 cursor-pointer items-center justify-center rounded-full bg-[#1c1d7b] text-white hover:bg-[#15165f]"
+      onClick={() => navigate("Presentation")}
+      aria-label="Open presentation"
+    >
+      <ProjectionIcon />
+    </button>
+  </>
+);
 }

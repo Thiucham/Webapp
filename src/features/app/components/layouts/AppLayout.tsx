@@ -46,13 +46,14 @@ export default function AppLayout() {
   const data = useLoaderData() as AppLoaderData | undefined;
 
   return (
-    <FavouritesProvider>
-      <div className="flex min-h-screen flex-col bg-bg font-sans text-ink">
-        <TopBar />
-        <main className="flex-1 pt-topbar">
-          <Outlet context={data} />
-        </main>
-      </div>
-    </FavouritesProvider>
-  );
+  <FavouritesProvider>
+    <div className="flex min-h-dvh flex-col bg-white font-sans text-gray-900">
+      <TopBar />
+
+      <main className="flex-1 pt-16">
+        <Outlet context={data} />
+      </main>
+    </div>
+  </FavouritesProvider>
+);
 }

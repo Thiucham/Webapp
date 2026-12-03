@@ -1,12 +1,13 @@
+
 import { useEffect, useState } from "react";
 import { NavLink, useLocation, useNavigate } from "react-router";
 import ScreenBackDrop from "../ui/ScreenBackDrop";
 
 const navItemBase =
-  "flex items-center gap-2 rounded-card px-3 py-2.5 text-h6 text-ink-muted transition-colors hover:bg-surface-hover hover:text-ink";
+  "flex items-center gap-2 rounded-lg px-4 py-3 text-xl text-gray-900 no-underline cursor-pointer hover:bg-[#d1d2db]";
 
 function getNavItemClass({ isActive }: { isActive: boolean }) {
-  return isActive ? `${navItemBase} bg-surface-hover text-brand` : navItemBase;
+  return isActive ? `${navItemBase} bg-[#ffe7ba]` : navItemBase;
 }
 
 export default function TopBar() {
@@ -28,12 +29,10 @@ export default function TopBar() {
 
   return (
     <>
-      <header className="fixed top-0 right-0 left-0 z-30 flex h-topbar items-center justify-between border-b border-border bg-surface px-4 text-ink">
+      <header className="fixed top-0 right-0 left-0 z-[1000] flex h-[3.3rem] items-center border-b border-[#ddd] bg-white">
         <button
           type="button"
-          aria-label={showMenu ? "Toggle navigation menu" : "Go back"}
-          aria-expanded={showMenu ? isMenuOpen : undefined}
-          className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-card text-h4 text-ink transition-colors hover:bg-surface-hover"
+          className="h-full min-w-[4.5rem] cursor-pointer border-0 bg-transparent text-[1.4rem] "
           onClick={() =>
             showMenu ? setIsMenuOpen(true) : navigate(-1)
           }
@@ -41,12 +40,13 @@ export default function TopBar() {
           {showMenu ? "☰" : "〈"}
         </button>
 
-        <div className="truncate text-h5 text-ink">{displayTitle}</div>
+        <div className="min-w-0 flex-1 truncate text-center">
+          {displayTitle}
+        </div>
 
         <button
           type="button"
-          aria-label={isSearchPage ? "Close search" : "Search songs"}
-          className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-card text-h4 text-ink transition-colors hover:bg-surface-hover"
+          className="h-full min-w-[4.5rem] cursor-pointer border-0 bg-transparent text-[1.4rem]"
           onClick={() =>
             isSearchPage
               ? navigate(-1)
@@ -59,7 +59,7 @@ export default function TopBar() {
 
       {isMenuOpen && (
         <ScreenBackDrop onClose={() => setIsMenuOpen(false)}>
-          <aside className="fixed top-topbar bottom-0 left-0 z-40 flex w-sidebar flex-col gap-1 border-r border-border bg-surface p-3 shadow-float">
+          <aside className="fixed left-0 top-[3.3rem] z-[9] flex max-h-[calc(100dvh-3.3rem)] flex-col gap-1 overflow-y-auto border-r border-[#e6b048]/40 bg-[#f8f7f2] p-2">
             <NavLink to="/app/Hiuna-Khomlui/AllList" className={getNavItemClass}>
               ⊞ Hiuna Khomlui
             </NavLink>

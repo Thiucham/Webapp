@@ -37,27 +37,29 @@ export default function Search({ songs }: SearchProps) {
           .map((song) => song.Header);
 
   return (
-    <div className="mx-auto flex w-full max-w-page flex-col gap-4 p-4">
-      <input
-        ref={inputRef}
-        className="w-full rounded-card border border-border bg-surface px-4 py-3 text-body text-ink placeholder:text-ink-subtle shadow-card transition-colors focus:border-brand focus:bg-surface-hover focus:outline-none"
-        type="search"
-        value={query}
-        onChange={(event) => setQuery(event.target.value)}
-        placeholder="Search"
-      />
-
-      {!query ? (
-        <p className="py-8 text-center text-small text-ink-muted">
-          Search by song ID, title, or translation.
-        </p>
-      ) : results.length === 0 ? (
-        <p className="py-8 text-center text-small text-ink-muted">
-          No songs found.
-        </p>
-      ) : (
-        <List headers={results} />
-      )}
+  <>
+  <div className="px-4 pb-4">
+    <input
+      ref={inputRef}
+      type="search"
+      value={query}
+      onChange={(event) => setQuery(event.target.value)}
+      placeholder="Search"
+      className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 placeholder:text-gray-400 focus:border-[#1c1d7b] focus:outline-none"
+    />
     </div>
-  );
+
+    {!query ? (
+      <p className="py-8 text-center text-sm text-gray-500">
+        Search by song ID, title, or translation.
+      </p>
+    ) : results.length === 0 ? (
+      <p className="py-8 text-center text-sm text-gray-500">
+        No songs found.
+      </p>
+    ) : (
+      <List headers={results} />
+    )}
+  </>
+);
 }
