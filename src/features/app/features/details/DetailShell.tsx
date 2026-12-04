@@ -99,7 +99,7 @@ export default function DetailShell() {
         aria-modal="true"
         aria-label={song.Header.Title}
         data-swipe-direction={direction || undefined}
-        className="absolute inset-0 pt-14 z-30 overflow-y-auto overscroll-contain bg-white"
+        className="fixed top-10 right-0 bottom-0 left-0 z-50 overflow-y-auto overscroll-contain bg-white"
       >
 
         <div

@@ -36,9 +36,6 @@ const viewLabels = {
   Favourites: "⭐",
 };
 
-const navItemBase =
-  "flex h-10 flex-1 items-center justify-center rounded-card text-h4 text-ink-muted transition-colors hover:bg-surface-hover hover:text-ink";
-
 function getNavItemClass({ isActive }: { isActive: boolean }) {
   return isActive
     ? "flex flex-1 items-center justify-center h-full text-[#1c1d7b] text-[1.5rem] border-t-2 border-[#1c1d7b]"

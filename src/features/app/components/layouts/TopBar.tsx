@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from "react";
 import { NavLink, useLocation, useNavigate } from "react-router";
-import ScreenBackDrop from "../ui/ScreenBackDrop";
+import ScreenBackDrop from "~/features/app/components/ui/ScreenBackDrop";
 
 const navItemBase =
   "flex items-center gap-2 rounded-lg px-4 py-3 text-xl text-gray-900 no-underline cursor-pointer hover:bg-[#d1d2db]";
@@ -29,7 +29,7 @@ export default function TopBar() {
 
   return (
     <>
-      <header className="fixed top-0 right-0 left-0 z-[1000] flex h-[3.3rem] items-center border-b border-[#ddd] bg-white">
+      <header className="fixed top-0 right-0 left-0 z-80 flex h-13 items-center border-b border-[#ddd] bg-white">
         <button
           type="button"
           className="h-full min-w-[4.5rem] cursor-pointer border-0 bg-transparent text-[1.4rem] "
@@ -59,7 +59,8 @@ export default function TopBar() {
 
       {isMenuOpen && (
         <ScreenBackDrop onClose={() => setIsMenuOpen(false)}>
-          <aside className="fixed left-0 top-[3.3rem] z-[9] flex max-h-[calc(100dvh-3.3rem)] flex-col gap-1 overflow-y-auto border-r border-[#e6b048]/40 bg-[#f8f7f2] p-2">
+          <aside
+          className="absolute top-13 max-w-[75%] max-h-full flex-col gap-1 overflow-y-auto overscroll-contain border-r border-[#e6b048]/40 bg-[#f8f7f2] p-2">
             <NavLink to="/app/Hiuna-Khomlui/AllList" className={getNavItemClass}>
               ⊞ Hiuna Khomlui
             </NavLink>

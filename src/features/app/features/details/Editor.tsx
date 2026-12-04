@@ -22,7 +22,7 @@ export default function Editor() {
 
   async function handleSubmit() {
     if (!song) return;
-
+setSubmitted(true);
     if (lyrics === originalLyrics) {
       alert(
         "No changes have been made. Please make some changes before submitting.",
@@ -76,125 +76,99 @@ export default function Editor() {
   }
 
     return (
-    <div
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="correction-heading"
-      className="fixed inset-0 z-50 flex flex-col overflow-y-auto bg-bg text-ink font-sans"
-    >
-      <main className="mx-auto flex min-h-full w-full max-w-reading flex-1 flex-col px-4 py-6 sm:px-6 sm:py-10">
-        {!submitted ? (
-          <div className="flex flex-1 flex-col space-y-5">
-            {/* Top Bar with Cancel Action */}
-            <div className="flex items-center justify-between gap-3">
-              <button
-                type="button"
-                onClick={() => navigate(-1)}
-                disabled={loading}
-                className="inline-flex h-10 cursor-pointer items-center gap-1.5 rounded-pill border border-border bg-surface px-3.5 text-small font-medium text-ink hover:bg-surface-hover disabled:opacity-50 transition-colors duration-150 ease-snappy"
-              >
-                <span aria-hidden="true">←</span>
-                <span>Cancel</span>
-              </button>
+  <div
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="correction-heading"
+    className="fixed inset-x-0 top-10 bottom-0 z-60 overflow-y-auto bg-white"
+  >
+    <main className="mx-auto flex min-h-full w-full max-w-reading flex-col px-4 py-6 sm:px-6 sm:py-10">
 
-              <span className="rounded-pill bg-accent/15 px-3 py-1 text-caption font-medium uppercase tracking-wider text-ink">
-                Suggest Correction
+      {!submitted ? (
+        <div className="flex flex-1 flex-col gap-5">
+
+          <header className="space-y-2 border-b border-border pb-4">
+            <span className="text-caption font-medium uppercase tracking-wider text-ink">
+              Suggest Correction
+            </span>
+
+            <h1 id="correction-heading" className="text-h2 text-ink">
+              <span className="text-ink-muted font-normal">
+                {songId}. {title}
               </span>
-            </div>
+            </h1>
 
-            {/* Song Title & Instructions */}
-            <header className="space-y-1 border-b border-border pb-4">
-              <h1 id="correction-heading" className="text-h2 text-ink">
-                <span className="text-ink-muted font-medium">#{songId}</span>{" "}
-                {title}
-              </h1>
-              <p className="text-small text-ink-muted">
-                Edit the lyrics below to fix spelling, line breaks, or missing
-                verses.
-              </p>
-            </header>
+            <p className="text-small text-ink-muted">
+              Edit the lyrics below to fix spelling, line breaks, or missing
+              verses.
+            </p>
+          </header>
 
-            {/* Lyrics Form */}
-            <form
-              onSubmit={(e) => {
-                e.preventDefault();
-                handleSubmit();
-              }}
-              className="flex flex-1 flex-col space-y-5"
-            >
-              <div className="flex flex-1 flex-col space-y-2">
-                <label
-                  htmlFor="correction-lyrics"
-                  className="text-caption font-medium uppercase tracking-wider text-ink-muted"
-                >
-                  Lyrics Text
-                </label>
-                <textarea
-                  id="correction-lyrics"
-                  value={lyrics}
-                  onChange={handleChange}
-                  disabled={loading}
-                  spellCheck={false}
-                  rows={14}
-                  className="min-h-80 w-full flex-1 resize-y rounded-card border border-border bg-surface p-4 sm:p-5 text-body leading-relaxed text-ink shadow-card placeholder:text-ink-muted focus:border-brand focus:outline-none disabled:opacity-60 transition-colors duration-150 ease-snappy"
-                />
-              </div>
-
-              {/* Action Footer */}
-              <div className="flex items-center justify-end gap-3 pt-1">
-                <button
-                  type="button"
-                  onClick={() => navigate(-1)}
-                  disabled={loading}
-                  className="rounded-pill border border-border bg-surface px-5 py-2.5 text-h6 text-ink hover:bg-surface-hover disabled:opacity-50 transition-colors duration-150 ease-snappy cursor-pointer"
-                >
-                  Cancel
-                </button>
-
-                <button
-                  type="submit"
-                  disabled={loading}
-                  className="rounded-pill bg-brand px-6 py-2.5 text-h6 text-brand-ink shadow-card hover:bg-brand-hover disabled:opacity-60 disabled:cursor-not-allowed transition-colors duration-200 ease-snappy cursor-pointer"
-                >
-                  {loading ? "Submitting..." : "Submit Correction"}
-                </button>
-              </div>
-            </form>
-          </div>
-        ) : (
-          /* Centered Confirmation Card */
-          <div className="my-auto flex items-center justify-center py-8">
-            <div className="w-full rounded-card border border-border bg-surface p-6 sm:p-8 text-center shadow-card space-y-4">
-              <div
-                aria-hidden="true"
-                className="mx-auto flex h-12 w-12 items-center justify-center rounded-pill bg-accent/20 text-h3 text-ink"
+          <form
+            onSubmit={(e) => {
+              e.preventDefault();
+              handleSubmit();
+            }}
+            className="flex flex-1 flex-col gap-5"
+          >
+            <div className="flex flex-1 flex-col gap-2">
+              <label
+                htmlFor="correction-lyrics"
+                className="text-caption font-medium uppercase tracking-wider text-ink-muted"
               >
-                ✓
-              </div>
+                Lyrics Text
+              </label>
 
-              <div className="space-y-1.5">
-                <h2 id="correction-heading" className="text-h2 text-ink">
-                  Correction Submitted
-                </h2>
-                <p className="text-body leading-relaxed text-ink-muted">
-                  Thank you. Your correction has been submitted for review.
-                </p>
-              </div>
-
-              <div className="pt-2">
-                <button
-                  type="button"
-                  onClick={() => navigate(-1)}
-                  className="w-full sm:w-auto rounded-pill bg-brand px-8 py-2.5 text-h6 text-brand-ink shadow-card hover:bg-brand-hover transition-colors duration-200 ease-snappy cursor-pointer"
-                >
-                  Done
-                </button>
-              </div>
+              <textarea
+                id="correction-lyrics"
+                value={lyrics}
+                onChange={handleChange}
+                disabled={loading}
+                spellCheck={false}
+                rows={14}
+                className="min-h-80 w-full flex-1 resize-y rounded-card border border-border bg-surface p-4 text-body leading-relaxed text-ink focus:border-brand focus:outline-none disabled:opacity-60"
+              />
             </div>
+
+            <div className="flex justify-end">
+              <button
+                type="submit"
+                disabled={loading}
+                className="rounded-pill bg-brand px-6 py-2.5 text-h6 text-brand-ink hover:bg-brand-hover disabled:cursor-not-allowed disabled:opacity-60"
+              >
+                {loading ? "Submitting..." : "Submit Correction"}
+              </button>
+            </div>
+          </form>
+        </div>
+      ) : (
+        <div className="my-auto flex items-center justify-center py-8">
+          <div className="w-full space-y-4 rounded-card border border-border bg-surface p-6 text-center sm:p-8">
+
+            <div className="text-h3 text-ink" aria-hidden="true">
+              ✓
+            </div>
+
+            <h2 id="correction-heading" className="text-h2 text-ink">
+              Correction Submitted
+            </h2>
+
+            <p className="text-body leading-relaxed text-ink-muted">
+              Thank you. Your correction has been submitted for review.
+            </p>
+
+            <button
+              type="button"
+              onClick={() => navigate(-1)}
+              className="w-full rounded-pill bg-brand px-8 py-2.5 text-h6 text-brand-ink hover:bg-brand-hover sm:w-auto"
+            >
+              Done
+            </button>
           </div>
-        )}
-      </main>
-    </div>
-  );
+        </div>
+      )}
+    </main>
+  </div>
+);
 
 }

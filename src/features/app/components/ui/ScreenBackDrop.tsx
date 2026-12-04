@@ -3,16 +3,13 @@ type ScreenBackDropProps = {
   onClose?: () => void;
 };
 
-import "./ScreenBackDrop.css";
-
 export default function ScreenBackDrop({
   children,
   onClose,
 }: ScreenBackDropProps) {
   return (
-    <div className="transparent-overlay" onClick={onClose}>
+    <div className="fixed inset-0 bg-black/20 z-100" onClick={onClose}>
       <div
-        className="transparent-overlay-content"
         onClick={(event) => event.stopPropagation()}
       >
         {children}

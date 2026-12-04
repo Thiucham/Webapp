@@ -15,15 +15,13 @@ export default function Favourites({ songs, collection }: FavouritesProps) {
 
   if (favouriteHeaders.length === 0) {
     return (
-      <div className="mx-auto flex w-full max-w-page flex-col items-center justify-center px-4 py-12 text-center">
-        <div className="w-full max-w-md rounded-card border border-border bg-surface p-6 shadow-card">
-          <h2 className="text-h2 text-ink">No favourites yet</h2>
-          <p className="mt-2 text-body text-ink-muted">
+      <div className="py-8 text-center text-sm text-gray-500">
+          <h2>No favourites yet</h2>
+          <p>
             You have no favourite songs in this{" "}
-            <strong className="font-semibold text-ink">{collection}</strong>.
+            <strong>{collection}</strong>.
           </p>
         </div>
-      </div>
     );
   }
 
