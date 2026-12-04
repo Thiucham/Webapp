@@ -21,9 +21,11 @@ export async function sharePdfFile(
     typeof navigator.canShare === "function" &&
     navigator.canShare({ files: [file] })
   ) {
+    const text = `I'd like to share this song with you. Hope you enjoy it! 🎵\n\n${title}`;
     try {
       await navigator.share({
         title,
+        text,
         files: [file],
       });
 
@@ -44,8 +46,9 @@ export async function shareTextOrCopy(
   title: string
 ): Promise<string> {
   if (typeof navigator.share === "function") {
-    try {
-      await navigator.share({ title, url });
+    const text = `I'd like to share this song with you. Hope you enjoy it! 🎵\n\n${title}`;
+  try {
+      await navigator.share({ title, text, url });
       return "Share completed";
     } catch (err) {
       if ((err as DOMException)?.name === "AbortError") {
@@ -53,7 +56,7 @@ export async function shareTextOrCopy(
       }
     }
   }
-
-  await navigator.clipboard.writeText(url);
-  return "Link copied to clipboard";
+const clipboardPayload = `${text}\n\n${url}`;
+await navigator.clipboard.writeText(clipboardPayload);
+return "Link copied to clipboard";
 }
