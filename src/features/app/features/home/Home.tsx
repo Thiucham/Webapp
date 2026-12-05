@@ -15,7 +15,7 @@ export default function Home() {
       THIUCHAM
     </h1>
 
-    <p className="text-xl text-gray-700">Choose a collection</p>
+    <p className="text-xl text-gray-500">Choose a collection</p>
 
     <div className="mt-8 flex w-full max-w-md flex-col gap-2">
       {collections.map((item) => (
@@ -23,7 +23,7 @@ export default function Home() {
           key={item.to}
           type="button"
           onClick={() => navigate(item.to)}
-          className="w-full cursor-pointer rounded-md border border-[#e6b048] bg-white px-4 py-3 text-left text-xl text-[#1c1d7b] hover:bg-[#e6b048]/15"
+          className="w-full cursor-pointer rounded-3xl border border-gray-200 bg-white px-4 py-3 text-left text-xl hover:bg-gray-100"
         >
           {item.label}
         </button>

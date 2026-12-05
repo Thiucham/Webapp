@@ -45,14 +45,7 @@ export default function Tools() {
         </div>
 
         <div className="flex flex-col gap-2">
-          <button
-            type="button"
-            onClick={() => goToTool("Editor")}
-            className="flex w-full cursor-pointer items-center justify-between rounded-card border border-border bg-bg px-4 py-3 text-left text-body font-medium text-ink hover:bg-surface-hover transition-colors"
-          >
-            <span>Editor</span>
-            <span className="text-gray-500">→</span>
-          </button>
+
 
           <button
             type="button"

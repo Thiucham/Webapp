@@ -17,74 +17,78 @@ export default function Details({ song }: DetailsProps) {
 
   return (
   <>
-    <article className="mx-auto w-full max-w-3xl px-4 py-6 pb-28">
-      {/* Song Header & Actions */}
-      <header className="mb-6 border-b border-gray-300 pb-5">
-        <div className="flex items-start justify-between gap-4">
-          <div className="min-w-0">
-            <span className="inline-block rounded-md bg-[#e6b048]/20 px-2 py-1 text-sm font-medium">
-              #{header.ID}
-            </span>
+    <article className="px-4 pb-28">
 
-            <h1 className="mt-2 text-2xl font-bold leading-tight text-gray-900">
-              {header.Title}
-            </h1>
+<header className="mb-6 border-b border-gray-200 pb-4">
+  {/* Top row: ID and actions */}
+  <div className="flex items-center justify-between">
+    <span className="text-xl font-medium">
+      #{header.ID}
+    </span>
 
-            {header.Translation && (
-              <p className="mt-1 text-sm italic text-gray-600">
-                {header.Translation}
-              </p>
-            )}
-          </div>
-
-          <div className="flex shrink-0 gap-2">
-            <button
-              type="button"
-              aria-label="Toggle favourites"
-              onClick={() => toggleFavourite(header.ID)}
-              className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-gray-300 hover:bg-gray-100"
-            >
-              {isFavourite(header.ID) ? "⭐" : "☆"}
-            </button>
-
-            <button
-              type="button"
-              onClick={() => navigate("Tools")}
-              aria-label="More actions"
-              title="More actions"
-              className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-gray-300 text-xl hover:bg-gray-100"
-            >
-              ⋮
-            </button>
-          </div>
-        </div>
-
-        {/* Musical Metadata */}
-        <div className="mt-4 flex flex-wrap gap-2">
-          <div className="flex items-center gap-2 rounded-md border border-gray-200 px-3 py-1">
-            <span className="text-xs text-gray-500">KEY</span>
-            <span className="text-sm font-medium">{header.Key || "—"}</span>
-          </div>
-
-          <div className="flex items-center gap-2 rounded-md border border-gray-200 px-3 py-1">
-            <span className="text-xs text-gray-500">TIME</span>
-            <span className="text-sm font-medium">{header.Time || "—"}</span>
-          </div>
-        </div>
-      </header>
-
-      {/* Lyrics */}
-      <section
-        aria-label="Song lyrics"
-        onDoubleClick={() => navigate("Presentation")}
-        className="space-y-6 select-text"
+    <div className="flex gap-2">
+      <button
+        type="button"
+        aria-label="Toggle favourites"
+        onClick={() => toggleFavourite(header.ID)}
+        className="flex h-9 w-14 items-center cursor-pointer justify-center rounded-full border border-gray-200 hover:bg-gray-100"
       >
-        {sections.map(({ key, text }) => (
-          <div key={key} className="whitespace-pre-line text-base leading-relaxed">
-            {text}
-          </div>
-        ))}
-      </section>
+        {isFavourite(header.ID) ? "⭐" : "☆"}
+      </button>
+
+      <button
+        type="button"
+        onClick={() => navigate("Tools")}
+        aria-label="More actions"
+        title="More actions"
+        className="flex h-9 w-14 items-center cursor-pointer justify-center rounded-3xl border border-gray-200 hover:bg-gray-100"
+      >
+        ⋮
+      </button>
+    </div>
+  </div>
+
+  {/* Song details */}
+  <div  className="mt-3">
+    <h1 className="text-xl font-semibold">
+      {header.Title}
+    </h1>
+
+    {header.Translation && (
+      <p className="text-sm italic text-gray-500">
+        {header.Translation}
+      </p>
+    )}
+
+    {/* Musical metadata */}
+    <div className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-sm">
+      <span>
+        <span className="text-gray-500">Key:</span>{" "}
+        <span className="font-medium">{header.Key || "—"}</span>
+      </span>
+
+      <span>
+        <span className="text-gray-500">Time:</span>{" "}
+        <span className="font-medium">{header.Time || "—"}</span>
+      </span>
+    </div>
+  </div>
+</header>
+
+      <section
+  aria-label="Song lyrics"
+  onDoubleClick={() => navigate("Presentation")}
+  className="space-y-6"
+>
+  {sections.map(({ key, text }) => (
+    <div
+      key={key}
+      className="whitespace-pre-line text-2xl font-normal leading-relaxed"
+    >
+      {text}
+    </div>
+  ))}
+</section>
     </article>
 
     {/* Presentation Button */}

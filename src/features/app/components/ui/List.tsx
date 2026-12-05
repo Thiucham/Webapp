@@ -29,7 +29,7 @@ export default function List({ headers = [] }: ListProps) {
       <li
         key={header.ID}
         onClick={() => openDetails(header.ID)}
-        className="flex cursor-pointer flex-wrap items-start gap-x-3 gap-y-1 rounded-lg border border-gray-200 bg-white px-4 py-3 text-gray-900 hover:bg-gray-100"
+        className="flex cursor-pointer flex-wrap items-start gap-x-3 gap-y-1 rounded-3xl border border-gray-200 bg-white px-4 py-3 text-gray-900 hover:bg-gray-100"
       >
         <span className="shrink-0 font-bold">
           {header.ID}

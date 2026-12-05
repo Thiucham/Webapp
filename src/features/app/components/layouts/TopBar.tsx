@@ -4,7 +4,7 @@ import { NavLink, useLocation, useNavigate } from "react-router";
 import ScreenBackDrop from "~/features/app/components/ui/ScreenBackDrop";
 
 const navItemBase =
-  "flex items-center gap-2 rounded-lg px-4 py-3 text-xl text-gray-900 no-underline cursor-pointer hover:bg-[#d1d2db]";
+  "flex items-center rounded-3xl px-4 py-3 text-base no-underline cursor-pointer hover:bg-gray-100";
 
 function getNavItemClass({ isActive }: { isActive: boolean }) {
   return isActive ? `${navItemBase} bg-[#ffe7ba]` : navItemBase;
