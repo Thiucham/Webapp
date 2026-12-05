@@ -11,6 +11,8 @@ export default function Editor() {
   const songId = song?.Header?.ID ?? "";
   const title = song?.Header?.Title ?? "";
   const originalLyrics = Object.values(song?.Lyrics ?? {}).join("\n\n");
+  const identityToken = localStorage.getItem("identityToken");
+
 
   const [lyrics, setLyrics] = useState(originalLyrics);
   const [loading, setLoading] = useState(false);
@@ -22,16 +24,15 @@ export default function Editor() {
 
   async function handleSubmit() {
     if (!song) return;
-setSubmitted(true);
+
     if (lyrics === originalLyrics) {
       alert(
         "No changes have been made. Please make some changes before submitting.",
       );
       return;
     }
-
-    const identityToken = localStorage.getItem("identityToken");
-
+    setLoading(true);
+    
     const submission = {
       identityToken,
       collection,
@@ -39,8 +40,6 @@ setSubmitted(true);
       originalLyrics,
       correctedLyrics: lyrics,
     };
-
-    setLoading(true);
 
     try {
       const response = await fetch(API_URL, {
