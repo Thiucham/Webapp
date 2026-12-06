@@ -103,18 +103,16 @@ export default function DetailShell() {
       >
 
         <div
-          className="flex-1 touch-pan-y"
-          onTouchStart={onTouchStart}
-          onTouchMove={onTouchMove}
-          onTouchEnd={onTouchEnd}
-          style={{
-            transform:
-              offsetX !== 0 ? `translate3d(${offsetX}px, 0, 0)` : undefined,
-            transition: isDragging
-              ? "none"
-              : "transform 0.22s cubic-bezier(0.22, 1, 0.36, 1)",
-          }}
-        >
+  onTouchStart={onTouchStart}
+  onTouchMove={onTouchMove}
+  onTouchEnd={onTouchEnd}
+  className={`flex-1 touch-pan-y transition-transform duration-200 ease-out ${
+    isDragging ? "!transition-none" : ""
+  }`}
+  style={{
+    transform: `translate3d(${offsetX}px, 0, 0)`,
+  }}
+>
           <div
             key={song.Header.ID}
             onAnimationEnd={() => setDirection("")}

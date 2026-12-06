@@ -1,3 +1,4 @@
+
 import type { Config } from "@react-router/dev/config";
 
 export default {
@@ -11,12 +12,44 @@ export default {
       { name: "Hiuna-Khomlui", count: 302 },
       { name: "Khristen-Madui-Lui", count: 448 },
     ];
-    const paths = ["/", "/app", "/sign-in"];
+
+    const views = [
+      "AllList",
+      "Search",
+      "Favourites",
+      "Categories",
+    ];
+
+    const detailRoutes = [
+      "Editor",
+      "Presentation",
+      "Tools",
+    ];
+
+    const paths = [
+      "/",
+      "/sign-in",
+      "/Install-manual",
+      "/Publisher-prefaces",
+      "/app",
+    ];
 
     for (const { name, count } of collections) {
-      paths.push(`/app/${name}/AllList`);
-      for (let i = 1; i <= count; i++) {
-        paths.push(`/app/${name}/AllList/${i}`);
+      for (const view of views) {
+        // Collection view
+        paths.push(`/app/${name}/${view}`);
+
+        // Song detail routes
+        for (let i = 1; i <= count; i++) {
+          const songPath = `/app/${name}/${view}/${i}`;
+
+          paths.push(songPath);
+
+          // Nested detail routes
+          for (const detail of detailRoutes) {
+            paths.push(`${songPath}/${detail}`);
+          }
+        }
       }
     }
 

@@ -4,7 +4,7 @@
       "ID": 1,
       "Title": "RAPIU TINGWANG NIU MAIHINATU",
       "Key": "E",
-      "Time signature": "3/3"
+      "Time": "3/3"
     },
     "Lyrics": {
       "V1": "1. Rapiu Tingwang niu maihina dungtu, \nLungsajiu kubam lungsabo khuan niu; \nPatu malumjiu paten ten maileng, \nRapiu niu thoidam pisune.",
@@ -18,7 +18,7 @@
       "ID": 2,
       "Title": "RINGRA LENG TINGWANG NIU",
       "Key": "A",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Ringra leng Tingwang niu ku-e, \nNuan npui ga shai bam maitu;\nPalung chariujiu kubamme, \nWangdaolu maidung san wi-e.",
@@ -32,7 +32,7 @@
       "ID": 3,
       "Title": "CHUNCHAMBO GA TINGWANG",
       "Key": "G",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Chunchambo ga Tingwang bamme, \nLungsabo ga Tingwang bamme, \nMajibo ga Tingwang bamme, \nAruangbo ga Tingwang bamme.",
@@ -46,7 +46,7 @@
       "ID": 4,
       "Title": "KADIHGA CHUNWI MATHAВО НАYЕ",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Kadihga chunwi mathabo haye, he, Rapiu, \nNaikhatdi chunwi matha daomak, \nNang tinggen wang tang sai, \nMathane benkhiu jiu, \nHalleluyah natu thuan bamne.",
@@ -60,7 +60,7 @@
       "ID": 5,
       "Title": "MANIA HINA TINGWANG NIU DAM",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Mania hina Tingwang niu dam khai-e, \nGandam ruang ga wikachangbo sira,\nTingwang lun kum chamaina tu damkhai, \nDejiu wigulo chamainah ringting.",
@@ -74,7 +74,7 @@
       "ID": 6,
       "Title": "APIU TINGWANG NIU",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Apiu Tingwang niu haitiu dinne, \nNangliu atu ping makjiu ma? \nDuipui tu damkhaipao si I ye, \nDuidih niu wadaodi malem mi makge.",
@@ -88,7 +88,7 @@
       "ID": 7,
       "Title": "TINGWANG GU PUMTAN MALAN HAYE",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Tingwang pumtan phuilo, 'liutu dam khaibosi, \nHaise kadihrigu pumtan makge, \nTingwang gu pumtan makma? \nKadih buiniang suang keng.",
@@ -102,7 +102,7 @@
       "ID": 8,
       "Title": "A RAPIU NIU CHAMAI HINA TU",
       "Key": "E",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. A Rapiu niu chamai hina tu dam khai ye, \nWa kasimai thiujiu Kawicham dinron raleng; \nHiupuina ga zipjiu bam maidung tu, \nMakiangsu khaira natu langwangbo-e.",
@@ -116,7 +116,7 @@
       "ID": 9,
       "Title": "HE! SINGNA MAIDUNG KADIH",
       "Key": "E",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. He! singna maidung kadih gahai, \nDithubo Rapiu gu kalentu; \nNahiupuina pakhiangna jaojiu, \nLutaora Rapiu ga kheng lulo.",
@@ -130,7 +130,7 @@
       "ID": 10,
       "Title": "NAIMIK KUMJIU BENBO",
       "Key": "E",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Naimik kumjiu benbo tuhoi I ngao-e, \nTingwang niu lungsabo dinngam lakge, \nHaijiukha wibo paniu thoidam khaibi-e, \nAliu ramlung ga kabenbo wang-ye.",
@@ -144,7 +144,7 @@
       "ID": 11,
       "Title": "ANUAN DUNG PHIUPAD GA",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Anuan dung phiupad ga tinggen lam,\nNaikhatra ladzan ga I chapne; \nI duak ngam makge Tingwang suang ga, \nSaobamlo atu gukhai ngamra?",
@@ -159,7 +159,7 @@
       "ID": 12,
       "Title": "HAIBO KADIHGA I RINGBO TING",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Haibo kadihga I ringbo ting loi dasai, \nPaken dibo chawang tu I ngao dao sune; \nPasuang ga aten hinase lenkhai dasai,\nPaniu machang khai sune.",
@@ -175,7 +175,7 @@
       "ID": 13,
       "Title": "TINGWANG NIU ATU KUNGJU",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Tingwang niu atu kungju lu jengniu, \nPanahpiu tuse aleng pi ye;\nKungbo duanniuye tiubo I se,\nTingtheng jeng I thuan bamne Rapiu tu.",
@@ -189,7 +189,7 @@
       "ID": 14,
       "Title": "PAKENDIBO RAPIU",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Pakendibo Rapiu Tingwang, \nNuan mai tu ranlubo zainiu; \nAkum maitudi nalung saniu,\nAnuan gasu atu juduak khai.",
@@ -203,7 +203,7 @@
       "ID": 15,
       "Title": "GETSAMANI KARENG LUNG GA",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Getsamani kareng lung ga Jesu kahum,\nAnuan bangrit hina phung lujiu;\nNchun jirim rim ga kapjiu kahum bamme, \nHe! apiu he! apiu tiu ku.",
@@ -218,7 +218,7 @@
       "ID": 16,
       "Title": "JESU, JESU NARONNA YE",
       "Key": "⚪",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Jesu, Jesu naronna ye, \nNuan phungmaitu lungsa khai; \nNangniu maitu kungbo jengniu, \nNazainiu ranpad khaide.",
@@ -232,7 +232,7 @@
       "ID": 17,
       "Title": "NAIKHAT I MAKUMJIU ARINGTING",
       "Key": "G",
-      "Time signature": "3/4"
+      "Time": "3/4"
     },
     "Lyrics": {
       "V1": "1. Naikhat I makumjiu aringting phui khaijiu, \nAsuang kasabo ha kadih ga, \nAmikdui padjiu I Rapiu ga, \nCalvary cross ngao ye.",
@@ -246,7 +246,7 @@
       "ID": 18,
       "Title": "TASI JESU LUNGSA",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Tasi Jesu lungsa, \nAnuan suang di diang-e; \nAkumjiu nuan phung maidung leng, \nPazai luang kiukhai-e.",
@@ -261,7 +261,7 @@
       "ID": 19,
       "Title": "RAPIU NIU DINBO WAN HAI",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Rapiu niu dinbo wan hai wangtang sude, \nPabam machang padmide;\nTakum pawandi kali mide, \nTamiubo hai wangji sude; \nRapiu tu malum khai sulo.",
@@ -277,7 +277,7 @@
       "ID": 20,
       "Title": "KADIHGA MANAIBO PHIU BAMDI",
       "Key": "A",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Kadihga manaibo phiu bamdi, \nDaomakge Jesu makjiu; \nJesu ronnaye manaibo wang, \nKadih ga kawibo haye.",
@@ -291,7 +291,7 @@
       "ID": 21,
       "Title": "RAPIU JESU RINGTING",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Rapiu Jesu ringting makum khaisai, \nChunwi mathabo hah chariubo ronna; \nOh! Jerusalem riukhaira hajiu, \nTaji phaidi hajiu Khrista se.",
@@ -305,7 +305,7 @@
       "ID": 22,
       "Title": "JESU NIU DINNE MAJIBO NPUI",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Jesu niu dinne majibo mpui; \nMajibo mpuise I ye. (2x)",
@@ -321,7 +321,7 @@
       "ID": 23,
       "Title": "RANKHAIPIU PAZAI LUANG KHAI",
       "Key": "⚪",
-      "Time signature": "3/4"
+      "Time": "3/4"
     },
     "Lyrics": {
       "V1": "1. Rankhaipiu pazai luang khai-e, \nAnuan masan raleng; \nPapi se makhum kiu mide, \nAhiuna juringra.",
@@ -336,7 +336,7 @@
       "ID": 24,
       "Title": "KALEN HINA RUANG GASU",
       "Key": "D",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Kalen hina ruang ga suniu, \nLungsabo niu dithubo-e, \nJesu gu lungsabo kawibosi, \nWahina ruang gasu dithubo ye.",
@@ -350,7 +350,7 @@
       "ID": 25,
       "Title": "TINGEN HIUNA THAOKIU KHAILO",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Tinggen hiuna thaokiu khailo, \nWang bamlo aliu ruang ga; \nMakiangsu khailanlo jimi maitu, \nPawan machang majangjiu bamlo.",
@@ -365,7 +365,7 @@
       "ID": 26,
       "Title": "WANGKIULO HIUNA MASANBO",
       "Key": "A",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Wangkiulo hiuna masanbo, \nChalungchun limakbo maiga; \nRanpad rabo 'pui simakjiu, \nRingbo mpui dinlenlo.",
@@ -379,7 +379,7 @@
       "ID": 27,
       "Title": "HIUNA RASI MASILO JESU LENG",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Hiuna rasi masilo Jesu leng. \nNakhu ga masi makge sai; \nLadren kakeng nangniu piubam tadi, \nNangleng tinggen ga chabam haye.",
@@ -393,7 +393,7 @@
       "ID": 28,
       "Title": "ALIU CHAMAI RINGTING",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Aliu chamai ringting hai dunbo-e, \nNang hai detheng lungra maning bamlo, \nKadih wantu sijiu lungli sulo, \nTuhoi side lukhai rabo wan.",
@@ -407,7 +407,7 @@
       "ID": 29,
       "Title": "TINGWANG NIU MAI KHATNA TUDI",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Tingwang niu maikhatna tudi piha khaini makge, \nLungli jiu pakhuga wang maidung tu luni-e; \nTingwang hiuna seniu haitiu jiu dinkhai-e, \nNang kadih harabo wan majat jiu wang sude.",
@@ -422,7 +422,7 @@
       "ID": 30,
       "Title": "RINGBO DUISI WANG SAKLULO",
       "Key": "G",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Ringbo duise wang saklulo, \nSakmai hinase ringsune, \nTingtheng jeng Pahnai lung bamne, \nSiga chariubo bamlakge.",
@@ -436,7 +436,7 @@
       "ID": 31,
       "Title": "CHIU KHAILO A RAPIU",
       "Key": "⚪",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Chiu khailo Tingwang niu natu,\nManuanjiu kubamme; \nWang majadlo pakhu gasi, \nHe! nuan phung maidung yo.",
@@ -451,7 +451,7 @@
       "ID": 32,
       "Title": "ALIU LUNGBO KADIHRI HAI",
       "Key": "⚪",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Aliu niu lungbo kadihri gahai,\nKasabo niu phui ye;\nKhantiakbo nai lungwi leng ronna mijiu, \nRapiu ten thiuleng mai hade.",
@@ -465,7 +465,7 @@
       "ID": 33,
       "Title": "NUAN NIU PHUIBO DIHGA",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Nuan niu fuibo dihga hiuna dung kapjiu bam,\nRingrabo mpui lam zuan simakjiu; \nChariu rabo hiupuina tu lungsa mai, \nKalangjiu malan wanglo ku bamme.",
@@ -479,7 +479,7 @@
       "ID": 34,
       "Title": "KHRISTEN TU KAM CHARIU",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Khristen tu kam chariu bam Saul niu, \nTingwang nahpiu tuse luni mak; \nDamuscus namdi kareng hangga, \nHiuna niu pariga ladzan thiu.",
@@ -495,7 +495,7 @@
       "ID": 35,
       "Title": "KADIH WAN HAI KALI BIBI",
       "Key": "A",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Kadih wan hai kali bibi wangsude, \nLungsa maidung nalungdi kalilu sulo; \nMathingjiu lunglo naring ting ga hai, \nPawan haise naikhat naikhat kali sude.",
@@ -509,7 +509,7 @@
       "ID": 36,
       "Title": "A LUNG BAM HAI SIANG KHAIBO",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. A lung bam hai siang khaibo bam, \nLungpubo duidih riga, \nOh! a Rapiu kha khai khelo, \nKha khai khelo.",
@@ -524,7 +524,7 @@
       "ID": 37,
       "Title": "JESU KUYE NUAN BANG LUTHUANRA",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Jesu kuye nuan bang luthuanra, \nSatan vang nang thiubamra khama? \nLungsajiu kuga wanglak jiuma?",
@@ -539,7 +539,7 @@
       "ID": 38,
       "Title": "JESU KHRISTA MILI HAMIBO TU",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Jesu Khrista mily hamibo tu phiura wang,\nJesu kamao maitu ranlu raleng kadih ga wang-e; \nPaniu nang nai alengjeng gasu papum pikhai, \nHe! singnahmai nang napum pira kaden dama?",
@@ -553,7 +553,7 @@
       "ID": 39,
       "Title": "KADIHGA MATHABO I PHIU BAMGA",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Kadihga mathabo I phiu bamga, \nRankhaipiu kubam lungsabo khuan niu;\nAleng juringbo lujiu ri ngade, \nTinggen mathabo se aleng jude.",
@@ -568,7 +568,7 @@
       "ID": 40,
       "Title": "RAPIU KUBO KHUANSE KINGLO",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Rapiu kubo khuanse kinglo kadih mainahdung, \nWangrabo tingmik namide atense changmak.",
@@ -583,7 +583,7 @@
       "ID": 41,
       "Title": "PHUILO NKHAMGA I CHAP-E",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Phuilo nkhamga I chap-e, \nNatu kubo khuan chiululo; \nDinlo chengsha jiu mao maidung, \nI nalung ga ngutlu buima?",
@@ -598,7 +598,7 @@
       "ID": 42,
       "Title": "KADIHGA LUNGSA MAIDUNG YO",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Kadihga lungsa maidung yo, \nJesu niu lungsa jiu kubamme; \nAkhu wanglo nuan kuak khaine, \nTingthengjiu ringthuibo pisune.",
@@ -612,7 +612,7 @@
       "ID": 43,
       "Title": "RAPIU NIU KUBAMME",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Rapiu niu kubamme nuan phung maitu, \nNa nuanse tazai kum heng bam liudi; \nKhiu masan khaine Calvary zainiu, \nWang lulo nang dejiu ribam ralo.",
@@ -627,7 +627,7 @@
       "ID": 44,
       "Title": "NANG JESU TU DAORA",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Nang Jesu tu daora nalung tantalo. (3x) \nThainai pakhuan chiuga nalung tan talo.",
@@ -642,7 +642,7 @@
       "ID": 45,
       "Title": "LUNGSA SIBO JESU",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Lungsa sibo Jesu khuga wang mathaklo, \nChabang karit phungjiu chariumai; \nChariubo kadih ga thiuniu bammai wanglo, \nMathak khai raleng Jesu niu khuan bamme.",
@@ -656,7 +656,7 @@
       "ID": 46,
       "Title": "KADIHRI HAI PHUI SULO",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Kadihri hai phui sulo nuan niu tamiu kammide, \nNaringting gu don leng phui khaisulo; \nPawanra duiluang kum maikhat tudi khuan lakge, \nPamalan wangbo Rapiu Jesu khuga.",
@@ -670,7 +670,7 @@
       "ID": 47,
       "Title": "KADIHRI SI I RING BAMBO RAMME",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Kadihri si I ring bambo ramme, \nAmanbo haye Rapiu ga makjiu; \nTinggen dihra aman changbo ramme, \nChunwi mathabo si ngaosune.",
@@ -684,7 +684,7 @@
       "ID": 48,
       "Title": "RAPIU KUBAM DE TUHOI WAN",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Rapiu kubam de tuhoi wan gahai, \nWithubo ringting 'san ga wangleng;\nPalatren dungse nang malum sui-e, \nNa Rapiu thiujiu patu malum bisai.",
@@ -697,7 +697,7 @@
       "ID": 49,
       "Title": "RAPIU KHRISTA GUYE",
       "Key": "⚪",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Rapiu Khrista guye nahiuna hai, \nHiuna tu rejiu bamra hah-e; \nPaniu tuhoi natu kujiu bamde, \nTuhoi Khrista ga ngut khaisulo.",
@@ -711,7 +711,7 @@
       "ID": 50,
       "Title": "NAIKHAT ALIU RINGTING",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Naikhat aliu ringting hai loi dasai,\nTuhoi thiubo luise thiu lanlak;\nNaikhat nsuan I sulanbo naida saira, \nKulam aliu dejiu chunwi ralo,",
@@ -725,7 +725,7 @@
       "ID": 51,
       "Title": "SAOKUM MAINIU",
       "Key": "⚪",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Saokum mainiu Khrista ga bamme sai, \nPahai dam kasan lanbo mania side; \nKaguang dungse hakam mide, \nPhuilo, mania hina kasan lande.",
@@ -740,7 +740,7 @@
       "ID": 52,
       "Title": "KHAT KHAT TU NALIU KUNGLO",
       "Key": "A",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Khat khat tu naliu kunglo, khat khat kung jiu lunglo;\nKhat khat tu manang silo, I manang khaibo kum; \nKhat khat bang phung arilo;\nKhat khat matha chamlo;\nKhat khat kungjiu lungbisai, amaiye tiu sira.",
@@ -754,7 +754,7 @@
       "ID": 53,
       "Title": "I MUMSY KENNE",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. I mumsy kenne naliu pakeh-e, \nKungbo 'sy masilo Jesu leng, \nMasy makbo keh hinase tura, \nRapiu luthuanne Jesu dinne.",
@@ -768,7 +768,7 @@
       "ID": 54,
       "Title": "SAOKUM MAIGA HIUNA MASANBO",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Saokum maiga Hiuna masanbo ha sai, \nManasan maiye tiura buimak,\nHiuna masanbo pikiu khaira;\nRapiu Jesu khu ga khenglo.",
@@ -782,7 +782,7 @@
       "ID": 55,
       "Title": "MASANBO RINTING",
       "Key": "A",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Masanbo rinting thiusulo,\nNanglung chun Jesu leng pilo,\nNuanpui ga mari lantalo;\nKadih lungchun phung lantalo.",
@@ -797,7 +797,7 @@
       "ID": 56,
       "Title": "WIBO TEN THIURA NANG",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Wibo ten thiura nang tinglang pipadlo, \nSiga Khrista niu pachun wikhai sune, \nWibo ten thiura pawan si raipadlo, \nKhrista ten thiura leng pawan hawang sude.",
@@ -811,7 +811,7 @@
       "ID": 57,
       "Title": "KARINGTING KAMUANG KUM",
       "Key": "A",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Karingting kamuang kum lenbam, \nKamun niabam ngut rabo 'pui; \nKashaibo kamunse manga, \nMathiu ngutde nangra delam?",
@@ -826,7 +826,7 @@
       "ID": 58,
       "Title": "NAIMACHANG RAPIU NASAI",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Nai machang Rapiu nasai I suitadne, \nI hai Rapiu nagu-e; \nMpuiga I kaojiu bamliudi nang ra, \nA Rapiu thiujiu bamne.",
@@ -840,7 +840,7 @@
       "ID": 59,
       "Title": "ATU KARINGBO SINGBANG",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Atu karingbo singbang thiu khailo, \nSinggiu mung ga subo singbang kumjiu; \nPamen jangjiu pabuan ringbo buanra, \nHiuna ten thiubo si masi raleng.",
@@ -854,7 +854,7 @@
       "ID": 60,
       "Title": "ALIU MATHABO TINGLANG HAI",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Aliu mathabo tinglang hai, \nTingmik machang tadjiu bamme; \nAliu ting lang hai loi dasai, \nTinggenki lam tadne.",
@@ -868,7 +868,7 @@
       "ID": 61,
       "Title": "CHAMAI RINGTING DUIRIANG",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Chamai ringting duriang luangbo kumjiu tadbam, \nPating pawan sira malan wangsune; \nChamai ringting ra malan wangbi lakge, \nKuikam mide charapen kumjiu, \nMalan wangbi lakge.",
@@ -883,7 +883,7 @@
       "ID": 62,
       "Title": "KADEN SULO MALUM MAIDUNG YO",
       "Key": "A",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Kaden sulo malum maidung yo, \nRapiu wangrabo wan namide; \nPawanse chak lujiu lunglilo thainai, \nPah wangrabo wanse namide.",
@@ -898,7 +898,7 @@
       "ID": 63,
       "Title": "ANUAN RIPBO PHUNGJIU",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Anuan ripbo phungjiu; \nKadih chariubo ga, \nCalvary Cross ripbo phungjiu, \nAnuan dung kuak khai mide.",
@@ -913,7 +913,7 @@
       "ID": 64,
       "Title": "KADIHMAI NIU PAWAN TU SIMAK",
       "Key": "⚪",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Kadihmai niu pawan tu simak, \nZat hina hakam misune; \nPawan si tingtheng lakge, \nPawan natu khuan makge.",
@@ -928,7 +928,7 @@
       "ID": 65,
       "Title": "KADIHGA MAI KHAT DI",
       "Key": "⚪",
-      "Time signature": "3/4"
+      "Time": "3/4"
     },
     "Lyrics": {
       "V1": "1. Kadihga mai khat di lungwang lon nia makge, \nTuhoi ringjiu bamga Jehovah ngam kamlo; \nPawan nawang sude kaden mawijiu bamlo, \nTuhoi tiubo wanse nang nai aleng gapde.",
@@ -942,7 +942,7 @@
       "ID": 66,
       "Title": "I KHRISTEN KAWIMAI THIUNE",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. I Khristen kawimai thiune \n{alung ga niu (2x)}\nI Khristen kawimai thiune \n{alung ga niu (3x)} \nI Khristen kawimai thiune alung ga niu.",
@@ -957,7 +957,7 @@
       "ID": 67,
       "Title": "RIPHEN PUAN HAI KHAIKIU PING-E",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Riphen puan hai khaikiu ping-e, \nI bambo dih chari tanne; \nTingmik machang kahiambo niu, \nChamai hinatu hiamjiu bamme.",
@@ -972,7 +972,7 @@
       "ID": 68,
       "Title": "CHARIU MAGENTHIUBO",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Chariu magenthiubo kadih ramgase, \nNangniu atu dam wang khai-e; \nChiubamdi Nang niu atu phut khaimakge, \nSuang ha nalungsiat niu atu jukhai.",
@@ -986,7 +986,7 @@
       "ID": 69,
       "Title": "KADIH PABAM HINA GA",
       "Key": "D",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Kadih pabam hina ga dinron tadlo,\n'Liutu rankhai mibo chamse, \nJuringbo bam simak maidung khuga, \nPawan hamide nang kalang sulo.",
@@ -1000,7 +1000,7 @@
       "ID": 70,
       "Title": "RAIGA EDEN WIBO GASU",
       "Key": "⚪",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Raiga Eden wibo gasu, \nTingwang niu atu ramna khai; \nApum hai masan mak mai ye, \nAleng mathabo adao mak.",
@@ -1014,7 +1014,7 @@
       "ID": 71,
       "Title": "I KADIHGA KALUNG TING CHUN",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. I kadihga kalung ting chunwi mathajiu, \nCalvary lungsa tazai luangbose, \nAlung chun ga wangtang khaibosi, \nHamirabo dih gasu atu rankhaide.",
@@ -1029,7 +1029,7 @@
       "ID": 72,
       "Title": "HE! KHRISTEN MAIDUNG YO",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. He! Khristen maidung yo, matip jiu chaplo, \nKahiambo rise tanwang sude; \nNamik rakpatjiu masuang lam phuilo, \nMalum maidung niu charise ngam sune.",
@@ -1044,7 +1044,7 @@
       "ID": 73,
       "Title": "TAZAI PEN NIU KUAKHAIBO SI",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Tazai pen niu kuakkhai bose I ye. \nTiudi kashabo niu asai sui; \nNang makjiu pumtan kaki aleng ha, \nA Rapiu I wangtang lusuma?",
@@ -1058,7 +1058,7 @@
       "ID": 74,
       "Title": "KARAIDAO RIANKHAIBO DIHGA",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Karaidao riankhaibo dihga a Rapiu niu, \nPamaidungtu lulanra maning jiu; \nPaopeh dungtu juken khai lande.",
@@ -1073,7 +1073,7 @@
       "ID": 75,
       "Title": "LOIBO WAN WANGSUDE",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Loibo wan wangsude lungsa maidung yo, \nNalung tanmai thiutheng bamtalo; \nKadih ga chawang hinase ha kammi sune, \nDinsilakbo pingbo wan wang sune siga.",
@@ -1088,7 +1088,7 @@
       "ID": 76,
       "Title": "PATING THENGJIU RONMENG",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Pating thengjiu ronmeng tadlude, Rapiu; \nShairabo bam gasu duakjiu; \nAtu nana pithiu khailo, \nNabiusi akhupi ngao khailo.",
@@ -1103,7 +1103,7 @@
       "ID": 77,
       "Title": "PAWANSE CHAK LUJIU LUNGLI SULO",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Pawanse chak lujiu lungli sulo lungsa maidung,\nMalumjiu namik rakpatlo; \nRapiu Jesu wangne tiujiu, \nMadan dungniu madu bamme.",
@@ -1118,7 +1118,7 @@
       "ID": 78,
       "Title": "NAIKHAT NCHUN PAWAN KHATGA",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Naikhat nchun pawan khatga, \nNicodim Jesu ga wang-e; \nJesu niu pakhuga dinne, \nNang mana san ra ye.",
@@ -1134,7 +1134,7 @@
       "ID": 79,
       "Title": "KADIHGA TACHENG SAMAIDUNG",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Kadihga tacheng sha maidung lunglilo, \nSao sulo nuan phungmai, \nRapiu natu khuanjiu bamme, \nKalangjiu wanglo pawan hade.",
@@ -1148,7 +1148,7 @@
       "ID": 80,
       "Title": "MALAN WANGLO",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Malan wanglo, Rapiu khuga; \nAliu gu nuan kuakhai bine. (2x)",
@@ -1162,7 +1162,7 @@
       "ID": 81,
       "Title": "MPUI MENGJIU RONTADKIN MAI",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Mpui mengjiu rontadkin maidung tuse, \nRapiu niu lungli wangra kubamme, \nPawan rimi makga malan wanglo, \nTingtheng jeng amanbo pikhai sune.",
@@ -1176,7 +1176,7 @@
       "ID": 82,
       "Title": "I MANA SAN GANIU",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "CH-": "(Chorus)\nI mana san ganiu,\nPakhiangna limide; \nI manasan ganiu, \nAlunlung hina likamde.",
@@ -1193,7 +1193,7 @@
       "ID": 83,
       "Title": "PHUILO TINGWANG BENSIAM",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Phuilo Tingwang bensiam hina niu dinbam, \nKadampiu niu khuan bam kaden mawi khailujiu; \nNgaonibo niu agunjiu bam sanbo kadihtu, \nWahina sankam misune.",
@@ -1207,7 +1207,7 @@
       "ID": 84,
       "Title": "SAO BIDI TADUI NAI HIUNA GA",
       "Key": "⚪",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Sao bidi tadui nai hiuna ga, \nMana maksai, mana maksai; \nTinggen nahmai thiu ngam lulakge, \nRapiu Jesu niu dinne.",
@@ -1222,7 +1222,7 @@
       "ID": 85,
       "Title": "PATING THENG JIU",
       "Key": "D",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Pating theng jiu ron meng lude aringting,\nKadih witu lungsa jengniu; \nPawan wibo juh kammide, \nApumtan hina di thenthui kam mijiu.",
@@ -1236,7 +1236,7 @@
       "ID": 86,
       "Title": "KEMSU SUKHE TINGWANG",
       "Key": "A",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Kemsu sukhe Tingwang nahmaidung, \nPawanse wangtang chang rabode; \nHiuna gu chariponse piulujiu, \nSatan ritu aphenra tadpat sukhe.",
@@ -1251,7 +1251,7 @@
       "ID": 87,
       "Title": "HAMI MAIDUNG TU",
       "Key": "A",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Hami maidung tu ranpad raleng, \nTingwang Napiu tu langkiu khai ye; \nHarabo npui tadjiu bambo ga, \nAdao ye, Rankhaibopiu Jesu tu.",
@@ -1265,7 +1265,7 @@
       "ID": 88,
       "Title": "RAPIU TINGWANG LIU KHU WANG",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Rapiu, Tingwang liu khu wang bamlo, (2x)",
@@ -1281,7 +1281,7 @@
       "ID": 89,
       "Title": "NGANG SUJIU PHUILO",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Ngang sujiu phuilo Rapiu lujam, \nChamiu minremra thiu bamde; \nSaoniu khomwang ralo, \nMin majinbambo miusy dungse.",
@@ -1296,7 +1296,7 @@
       "ID": 90,
       "Title": "TINGWANG TEN THIURA",
       "Key": "A",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Tingwang ten thiura chamai tamme, \nTingwang tenleng maidi hadama? \nMalan habo mijai gase, \nKa kengmai hiuna hakhai kammide.",
@@ -1310,7 +1310,7 @@
       "ID": 91,
       "Title": "SAONIU TINGWANG TEN THIURALO",
       "Key": "G",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Saoniu Tingwang ten thiuralo? \nKadih ga bambo singnah mai; \nAliu hai aliu rang thiuju mide, \nDampaopiu tu sita mide.",
@@ -1324,7 +1324,7 @@
       "ID": 92,
       "Title": "TINGWANG TEN THIURA",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Tingwang ten thiura tingtheng lakge, \nTinggen nai kadihsi hamisune; \nChamai ringtingdi hamisune, \nMalum maidung lungra kadih kasan damne chiu-e.",
@@ -1338,7 +1338,7 @@
       "ID": 93,
       "Title": "SULO KHRISTEN MAIDUNG",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Sulo khristen maina dung yo, \nPawan haise hawang sude; \nPaopeh chengtu saodiak lujiu, \nTenlo nahiuna ring raleng.",
@@ -1352,7 +1352,7 @@
       "ID": 94,
       "Title": "RAPIU KHRISTA NIU DINKHAIBO",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Rapiu Khrista niu dinkhaibo, \nHiuna khomwang maileng; \nPagu tathuan wibo phungjiu, \nNjan khaira wangji sune.",
@@ -1366,7 +1366,7 @@
       "ID": 95,
       "Title": "KADIH RIGA LUNGWIJIU BAMLIU",
       "Key": "G",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Kadih riga lungwijiu bamliu tadi, \nRapiu lengdi lungwi khaimak misai; \nHai kadihgu lungwibo haira, \nHalan nuangmi rabo mikha kumme.",
@@ -1380,7 +1380,7 @@
       "ID": 96,
       "Title": "RINGBO HIUNA HAJIU SHAIRA MAI",
       "Key": "G",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Ringbo hiuna hajiu shaira mai kengbam, \nMariu chari pasao phiulak kin; \nManang khaimai hajiu pibam rama? \nJesu lungsiat din khaira khonbam.",
@@ -1395,7 +1395,7 @@
       "ID": 97,
       "Title": "TINGWANG TU MACHARA MAISAO",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Tingwang tu machara maisao bamlo? \nChakha minbam ga Peter tu kukum, \nTaten pubo wan gasu paniu ku, \nNpaokak khaimaise sanwi mai ye.",
@@ -1410,7 +1410,7 @@
       "ID": 98,
       "Title": "LIANGMAI RAMGA",
       "Key": "G",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "CH-": "(Chorus)\nLiangmai ramga (2x)\nNuan vang thiubambo luthuanra, \nSaoniu tadpad ralo? \nNang ringbo 'pui dinlo, \nShairabo 'pui ga tadkamde, \nNajat dung shai kamde.",
@@ -1423,7 +1423,7 @@
       "ID": 99,
       "Title": "SULO ZIJIU BAMMAI HINA",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Sulo zijiu bammai hina, \nSurabo pawan mide, \nNuan phung maihina di sulo, \nRapiu niu kujiu bambo ga.",
@@ -1437,7 +1437,7 @@
       "ID": 100,
       "Title": "TINGWANG NIU DINKHAI MIBOSI",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Tingwang niu dinkhai mibosi, \nWangtang makbo degu bamlo. \nTuhoi di wang jiu bamme, \nKadih pabam hina ga.",
@@ -1452,7 +1452,7 @@
       "ID": 101,
       "Title": "NUAN NIU TAMIUBO",
       "Key": "G",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Nuan niu tamiubo kadih ga, \nRonmeng jiu bammai sang sang bamme; \nSidung tu puiwangra mai haye, \nKhrista tu malum mai makjiu.",
@@ -1466,7 +1466,7 @@
       "ID": 102,
       "Title": "RAPIU GU LUJAM",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Rapiu lujam ga taten thiuramai ha, \nLujam hinasi manamkiu kam mide; \nTiusak nibo nai khiulan donjengniu, \nKhan tiakbo niu Rapiu tu ma ngai kamde.",
@@ -1480,7 +1480,7 @@
       "ID": 103,
       "Title": "WICHAM DINRA NATU KU YE",
       "Key": "E",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Wicham dinra natu ku ye, \nTinggen kadih nade, chiujiu dinron tadlo; \nThiuniu maitu piwi khailo, \nRasa dungtu hathon khailo; \nNaliu leng pumtan pikhai mide.",
@@ -1494,7 +1494,7 @@
       "ID": 104,
       "Title": "NINEVAH NAMDI",
       "Key": "E",
-      "Time signature": "3/4"
+      "Time": "3/4"
     },
     "Lyrics": {
       "V1": "1. Ninevah Namdi ga tad raleng, \nJonah tu Tingwang niu lang khai ye, \nTingwang niu dinbo lam tad makjiu, \nTarsis npui lam tadkhai mide.",
@@ -1508,7 +1508,7 @@
       "ID": 105,
       "Title": "WICHAM DINTADRA",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Wicham dintadra napum pipadlo, \nNasen nalanniu wicham dintadlo, \nNang pawan bamga wicham dintadlo, \nNang rathoi siniu wichamdin tadlo.",
@@ -1522,7 +1522,7 @@
       "ID": 106,
       "Title": "ALUNG NUAN NIU TAMIU BAMGA",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Alung nuan niu tamiu bamga, \nTinggen gu cham dinkhailo; \nCharapen kumjiu pashi mashi raleng, \nPithiu khailo, \nRingbo chawang pirun lura.",
@@ -1537,7 +1537,7 @@
       "ID": 107,
       "Title": "KADIH ATINGLANG LOI DASAI",
       "Key": "⚪",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Kadih atinglang loi dasai, \nTinggen ramga lungne; \nRapiu niu kaden khaibo ram gasi, \nLungra nawang sude.",
@@ -1552,7 +1552,7 @@
       "ID": 108,
       "Title": "HIUNA LUNGRABO NAMDI BAM",
       "Key": "G",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Hiuna lungrabo namdi bam, \nKadih tingmik loidasai;\nSiga ranpatbo lui wibo, \nTinggen mai niu thiu sune.",
@@ -1567,7 +1567,7 @@
       "ID": 109,
       "Title": "CHUNWIBO NKIU YE",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Chunwibo nkiu ye, he! Rapiu, \nSuanghabo Nangam kam hinasi; \nTadmibo chamai karingting hai, \nMadan niu madujiu kati khai.",
@@ -1582,7 +1582,7 @@
       "ID": 110,
       "Title": "PAJAN TADHAI KIMLAN MAKBO",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Pajan tadhai kimlan makbo, \nRapiu niu kasiambo ramsi; \nNen nchun bamlan lakge, \nZion namdi wibo gasi.",
@@ -1596,7 +1596,7 @@
       "ID": 111,
       "Title": "JORDAN DUI KEN PADBONAI SAI",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Jordan dui ken padbonai sai, \nKawibo chaki lamsi; \nRankhai maidung niu khuan bamme, \nPaliu lun si I ngaone.",
@@ -1611,7 +1611,7 @@
       "ID": 112,
       "Title": "HAIBO DIHGA I NIU WANGBO",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Haibo dihga I niu wangbo, \nThingna dungniu singpon riga; \nMathak khailu jiu lemtad mibo kum, \nI niu wangbo.",
@@ -1625,7 +1625,7 @@
       "ID": 113,
       "Title": "KHRISTA GA DIUJIU",
       "Key": "D",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Khrista ga diujiu I chariu, \nAriga muang tamiubo niu gom bam; \nNuan npuiga I ronmeng tadbam liudi, \nTamiubo ga tadjiu tinggen nai'biu, \nBenwangbo tu khuan bam.",
@@ -1639,7 +1639,7 @@
       "ID": 114,
       "Title": "ZION LUANG NAI TINGGEN GANBIU",
       "Key": "G",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Zion luang nai tinggen ganbiu, \nRapiu niu kasiambo; \nSiga I wang tangbonai sai, \nChunwi rapen lune.",
@@ -1654,7 +1654,7 @@
       "ID": 115,
       "Title": "I SI MASANDE PALING SINGJIU",
       "Key": "A",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. I si masande paling singjiu, \nHaibo kadih hai aki makge, \nNai khadna nbinmeng kumbo ye, \nChariubo kadih piri gahai.",
@@ -1669,7 +1669,7 @@
       "ID": 116,
       "Title": "I MATHA NE TINGGEN AKI",
       "Key": "G",
-      "Time signature": "3/2"
+      "Time": "3/2"
     },
     "Lyrics": {
       "V1": "1. I mathane tinggen aki wangsai, \nI achun wilui thiune, \nI mathane tinggen aki wangsai, \nI mathabo lui thiune.",
@@ -1683,7 +1683,7 @@
       "ID": 117,
       "Title": "NAIKHAT NBIN DUNG LOI WANG",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Naikhat nbin 'dung loi wang kam misai, \nRapiu kaku khuan I chiusai, \nNagu karing alem ga I ngutne, \nDuidi tu kenwang misune.",
@@ -1697,7 +1697,7 @@
       "ID": 118,
       "Title": "CANAAN KADIH TAM WIBO",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Canaan kadih tam wibo ramga, \nLungra I maning nge, \nKadih ram tamiubo tu phut khai jiu, \nWang tang kinne.",
@@ -1711,7 +1711,7 @@
       "ID": 119,
       "Title": "I BAMBO RAMSI TAMIUBO RAMME",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. I bambo ramsi tamiubo ramme, \nA Rapiu yo atu nkha khailo, \nNakansung wiboga I bamraleng, \nNa lungsha niu atu majang khailo.",
@@ -1725,7 +1725,7 @@
       "ID": 120,
       "Title": "JESU NIU DINNE",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "CH-": "(Chorus)\nJesu niu dinne, Ladriat kasan thiu-e. \nLungshabo naliu ga bamlo, \nKawibo Samariah maipiu niu tenbo kum. \nMaihinatu nang ki ning mai thiulo.",
@@ -1739,7 +1739,7 @@
       "ID": 121,
       "Title": "KENDIBO NAI CHAWANG PIRUN",
       "Key": "E",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Kendibo nai chawang pirun I daora, \nDebonai niu wang ngao ralo? \nLoibo tingmik tu I khuan bamme, \nSibo ram wang tangra maning nge.",
@@ -1753,7 +1753,7 @@
       "ID": 122,
       "Title": "RAMLUANG GA",
       "Key": "⚪",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Ramluang ga thon diabo, \nMariu kazing hang ga; \nI kapjiu khengh ngam mak, \nKadih chariubo ga.",
@@ -1767,7 +1767,7 @@
       "ID": 123,
       "Title": "KADIHGA N-MANBO",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Kadihga n-manbo khat di hah, \nThiuniu chariubo niu phuimide; \nJesu niu makjiu aringting, \nMaikhat di rankhaira haye.",
@@ -1781,7 +1781,7 @@
       "ID": 124,
       "Title": "NAIMACHANG AKHUGA",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Naimachang akhuga bam bamlo Rapiu, \nI di nang khuga bam bamni-e; \nNatu 'ning ye saorabo ram pilenlo, \nChalui thiune chariubo kamuang hang ga.",
@@ -1796,7 +1796,7 @@
       "ID": 125,
       "Title": "KADIH KENDIBO I PHIU BAMGA",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Kadih kendibo I phiu bamga, \nAlung ga kawicham din wangjiu, \n'Pui maomai nang malan wanglo tiu.",
@@ -1811,7 +1811,7 @@
       "ID": 126,
       "Title": "CHAMAINA HINA RAPIU TU MALUM",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Chamaina hina Rapiu tu malum lulo, \nKadih ladzan thiura nawangde, \nMalum makmai hina shaibo rengmun ga ngutne, \nRapiu gu ladriatne.",
@@ -1825,7 +1825,7 @@
       "ID": 127,
       "Title": "ISRAEL NADUNGTU JEHOVAH NIU",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Israel nadungtu Jehovah niu lungsa, \nMoses tu langjiu juken khaide; \nRian khaibo ram wangtang makra, \nHiambo niu namme.",
@@ -1839,7 +1839,7 @@
       "ID": 128,
       "Title": "PATING PATING WANGBO KUMJIU",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Pating pating wangbo kumjiu kaden lulo, \nNaimachang pating kalijiu; \nPacham changbo ga chap matip lulo.",
@@ -1855,7 +1855,7 @@
       "ID": 129,
       "Title": "RINGRABO NPUI GA",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Ringrabo mpui ga aliu padlujiu, \nMaihina jeng ganiu; \nKamaobo mpui ga rontad bamme, \nNkha khaira maihah.",
@@ -1870,7 +1870,7 @@
       "ID": 130,
       "Title": "MALUMBO NOAH NIU KADENBO",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Malumbo Noah niu kadenbosi phuilo, \nNuan gu duidisi wang tang makbo ga; \nTingwang lad ga malumjiu, \nNuan gu duidi kenra leng malee rui.",
@@ -1885,7 +1885,7 @@
       "ID": 131,
       "Title": "TAMIUBO KADIHRI",
       "Key": "⚪",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Tamiubo kadihri gahai, \nRonmeng kam mide milydung; \nDamkhaibo Tingwang tu mangaijiu, \nPak marenkam mide milydung.",
@@ -1899,7 +1899,7 @@
       "ID": 132,
       "Title": "JESU WANG SUDE, NANG KADEN",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Jesu wang sude, nang kaden bamlo; \nPahai karaibo nai kanambo ye; \nMajatjiu tinggen lamsu wangsune, \nMaihina kadenjiu nkhuan bamlo.",
@@ -1913,7 +1913,7 @@
       "ID": 133,
       "Title": "RAPIU WANGLAN KINNE",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Rapiu wanglan kinne, aliutu kadara; \nChunwimai chunshamai singnamai, \nKikhun khat thiu bamdi malum makmai tura, \nChariubo mijaiga khairade.",
@@ -1927,7 +1927,7 @@
       "ID": 134,
       "Title": "RAPIU NIU WANGLAN RABO",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Rapiu niu wanglan rabo wansi nawang sude, \nKaden makmai hina tusi luthuanne; \nRapiu niu khena thinlu jiu wang sude, \nKadih ga min bambo ludungsi gera.",
@@ -1941,7 +1941,7 @@
       "ID": 135,
       "Title": "KADIH PIRI PABAM MACHANG NAGA",
       "Key": "G",
-      "Time signature": "2/3"
+      "Time": "2/3"
     },
     "Lyrics": {
       "V1": "1. Kadih piri pabam machang naga, \nKasabo niu phuimide, \nMao makjiu kadih hai hakam sune; \nBible niu din khaibo ladren sai shuijiu, \nKadih piri haisi chami niu rukam rabo we.",
@@ -1955,7 +1955,7 @@
       "ID": 136,
       "Title": "TINGGEN GA MIKDUI LUANG",
       "Key": "G",
-      "Time signature": "2/3"
+      "Time": "2/3"
     },
     "Lyrics": {
       "V1": "1. Tinggen ga mikdui luang chunsabo hah, \nMaihina siga chunwine; \nChunsabo bamlak, chunwi kammine, \nChunwimai kangrong sui bonai.",
@@ -1969,7 +1969,7 @@
       "ID": 137,
       "Title": "JESU WANGLAN RABO WAN",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Jesu wanglan rabo wansi nawang sude, \nKadih hai loimakga kadenlo zathina niu; \nPah wangsai jengphi luraleng, \nRamting pakhiangna habo naisai.",
@@ -1984,7 +1984,7 @@
       "ID": 138,
       "Title": "KADENLO PAWANDE",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. A Rapiu Jesu niu din-e, \nKadenlo pawande; \nTinggen nai kadih hami sune, \nAlad keng hai pakiak khat nadi, \nHalan lakge.",
@@ -1998,7 +1998,7 @@
       "ID": 139,
       "Title": "BIBLE GA BAMBO RILIU",
       "Key": "C",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Bible ga bambo riliu khang kariu racham, \nKhang mangiu niu kaden, khang mangiu kaden mak; \nKadenlu maidung mibung gasi thaodui bam, \nKadenmak maidung paruang thinbam.",
@@ -2013,7 +2013,7 @@
       "ID": 140,
       "Title": "I RING BAMBO LUNLUNG NIU",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "CH-": "(Chorus)\nI ring bambo lunlung niu, \nJesu tu ngaodao sune, \nPaniu wanglan bonai sai, \nPatu ngaodao lansang jingne, \nI ring bambo lunlung niu.",
@@ -2028,7 +2028,7 @@
       "ID": 141,
       "Title": "KHRISTA KAMUANG GA",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Khrista kamuang ga paken dijiu jiu wangsune (2x) \nPatingsi din ngammak nsuan, \nNian, nchun wan ga wang suliuma? \nKhrista kamuang ga pakendijiu wangsune.",
@@ -2042,7 +2042,7 @@
       "ID": 142,
       "Title": "KATUM JIU WANG SUNE",
       "Key": "E",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Katum jiu hahwang kinbo kadih hai, \nTaten loi atiat sidi loi mide, \nTiudi ranlubo sira daomakge, \nTingwang ten thiujiu mijai lam tad kam mide.",
@@ -2057,7 +2057,7 @@
       "ID": 143,
       "Title": "KANAMBO TINGMIK WANGSUNE",
       "Key": "G",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Kanambo tingmik wangsune, \nTamiubo si wang misune, \nNuan kadih tadtonbonai sai, \nKadihtu maning lanlakge.",
@@ -2071,7 +2071,7 @@
       "ID": 144,
       "Title": "MAKE KHUANSI CHIUJI SUDE",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Make khuansi chiuji sude, \nRapiu kamun ga chap bamde; \nTinggen majadung sang sang naih, \nLuisan thiune, halleluyah.",
@@ -2086,7 +2086,7 @@
       "ID": 145,
       "Title": "MAIKIAM PHUNGBO HA",
       "Key": "E ",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Maikiam phungbo ha Tingwang Milypoi, \nPagu chawang bamgasi tamiubo ha, \nNaimikbiu niu pageng haye, \nTingwang naih tingtheng jeng matha aruang bamne.",
@@ -2100,7 +2100,7 @@
       "ID": 146,
       "Title": "HAIBO KADIHRI KAHIAMBO DIH",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Haibo kadihri kahiambo dih ye, \nLung n-manbo haye, Rapiu makjiu, \nA Rapiu leng lung kasan thiu lankhe, \nPasai aliu chuaklan mak raleng.",
@@ -2114,7 +2114,7 @@
       "ID": 147,
       "Title": "KALOIBO WAN WANG RABOTU",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Kaloibo wan wang rabotu maninglo, \nLungsa maidung kaden sulo; \nDuan wibo thiusune halleluyah, Amen.",
@@ -2129,7 +2129,7 @@
       "ID": 148,
       "Title": "KADIH KENHAI LOIDASAI",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Kadih kenhai loidasaira, \nRapture tingmik wangkhai sune, \nMalum maitu lukhang bonai, \nKadih chariubo niu jinne.",
@@ -2144,7 +2144,7 @@
       "ID": 149,
       "Title": "MAIHINA LUNGCHUN GA PINGBO",
       "Key": "E",
-      "Time signature": "6/2"
+      "Time": "6/2"
     },
     "Lyrics": {
       "V1": "1. Maihina lungchun ga chariubo nai pingbo, \n'Liuchun rang thiubo si hajisune; \nTingwang khu manonlo ripbo gasu duakra, \nSuitadlo tinggen pui, Khristen sulo.",
@@ -2158,7 +2158,7 @@
       "ID": 150,
       "Title": "KADIHRI MAI LUNGLILO",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Kadihri mai lunglilo, \nPawansi nawang sude; \nKhrista gu ladzan tingmik, \nWangsude watheng makjiu.",
@@ -2172,7 +2172,7 @@
       "ID": 151,
       "Title": "WANGRABO MATHA CHUNWIBO",
       "Key": "A",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Wangrabo matha chunwibo, (2x) \nHe! dedaoniu I ngaoralo? \nWangrabo matha chunwibo. \nHe! dedaoniu I ngaoralo?",
@@ -2187,7 +2187,7 @@
       "ID": 152,
       "Title": "PAMALANBO MAKE MUTKHAI",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Pamalanbo make mutkhai jisune, \nSibonai kadih haisi kalimine; \nKashai mai ringsune, kamalum maidung; \nOh! I kungbo nang kaden luma?",
@@ -2201,7 +2201,7 @@
       "ID": 153,
       "Title": "A RAPIU JESU NIU",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. A Rapiu Jesu niu haitiujiu dinkhai ye, \nPalad rian piulumai san wi ye; \nPalamra a Rapiu wangrabo pawansi, \nTinggen Maza niudi silumak,",
@@ -2215,7 +2215,7 @@
       "ID": 154,
       "Title": "HE! TINGGEN RAMGA",
       "Key": "⚪",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. He! tinggen ramga wangni maidung, \nRapiu Jesu tu phuilo; \nNatu lungsa jengniu luang bamra, \nRapiu Jesu tu phuilo.",
@@ -2230,7 +2230,7 @@
       "ID": 155,
       "Title": "RAPIU JESU WANGLAN",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Rapiu Jesu wanglan jimirade, \nMaza sang, sang nai kamuang ga; \nKadih maidung kaden sulo, \nPah wanglan rabo de.",
@@ -2245,7 +2245,7 @@
       "ID": 156,
       "Title": "RAPIU NIU WANGLAN RABO",
       "Key": "A",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Rapiu niu wanglan rabo pawansi nawang sude, \nPhuilo pawansi nabibi wang sude; \nMaruk khaimibo lulanra leng Rapiu wanglan rabo-e, \nOh! Halleluyah Jesu Chawang m'wangde.",
@@ -2260,7 +2260,7 @@
       "ID": 157,
       "Title": "PAWAN HADE",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Pawan hade, kaden silo; \nMathing sijiu lungsulo; \nKadih ken hai kali kam mide, \nNalung hai tanjiu bamra khama?",
@@ -2273,7 +2273,7 @@
       "ID": 158,
       "Title": "RAPIU NIU LUNGSAJIU",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Rapiu niu lungsajiu nuan phung maitu kubamme, \nMalan hajiu ringbo pikhaine; \nRapiu cham chiukhai lujiu malumlu maidungsi, \nKhrista nai lungchamne, tinggen ga; \nHe! phuilo, gerabo lujam minren kamde.",
@@ -2287,7 +2287,7 @@
       "ID": 159,
       "Title": "I LUNGBO RAMSI TAMIU YE",
       "Key": "A",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. I lungbo ramsi tamiu ye Rapiu, \nHiambo niu chunsa lungpuhbo; \nMalan khaide, Rankhaipiu lungsa, \nRapiu Nakhuga I bam ni ye.",
@@ -2302,7 +2302,7 @@
       "ID": 160,
       "Title": "CHENGSA CHAKUNG NIU ATU",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Chengsa chakung niu atu bangbam, \nLungsa khaibo hang ga I bamne; \nTiudi I singbo Jesu niu si, \nTingwang tu thuanra ranpat khaide.",
@@ -2316,7 +2316,7 @@
       "ID": 161,
       "Title": "PAKEN DILANG HALLELUYAH",
       "Key": "E",
-      "Time signature": "3/4"
+      "Time": "3/4"
     },
     "Lyrics": {
       "V1": "1. Paken dilang halleluyah, \nAliu thuanne Immanuel; \nThuanbo sinai chawang hina, \nMalan hajiu nagu kamme. \nHalleluyah, halleluyah, Amen. (2x)",
@@ -2330,7 +2330,7 @@
       "ID": 162,
       "Title": "TINGWANG TU THUAN",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Tingwang tu thuan (4x) \nKhristen mai Tingwang tu thuanlo.",
@@ -2348,7 +2348,7 @@
       "ID": 163,
       "Title": "HE! JESU NANG BENBO KUM",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. He! Jesu nang benbo kum aliudi, \nTingtheng jeng benbam raleng; \nPikhailo nangbiu benbosi aleng, \nZat hina niu natu thuanbam raleng.",
@@ -2362,7 +2362,7 @@
       "ID": 164,
       "Title": "HE! RAPIU NATU THUANBO",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. He! Rapiu Natu thuanbo, natu chakhuang thiubo, \nHai dejiu wilo; \nRapiu khu chalui thiulo lungsa maidung, \nAliu hai Pagu milydung ye.",
@@ -2376,7 +2376,7 @@
       "ID": 165,
       "Title": "CHUNWIBO KHUAN TINGWANG LENG",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Chunwibo khuan Tingwang leng pilo kadihmai, \nChunwibo khuan Tingwang leng pilo; \nChunwibo khuan Tingwang leng pilo kadihmai, \nMathajiu machalo, \nChalui thiujiu pasuang ga wanglo.",
@@ -2391,7 +2391,7 @@
       "ID": 166,
       "Title": "ALUNG GA AGIMANAIBO NIU PHUI YE",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Alung ga agimanaibo niu phui ye, \nRankhaipiu tu lukhai ga suniu; \nAlung ga naimik biu kumjiu benwang nge; \nAlung ga manaibo bam mide.",
@@ -2405,7 +2405,7 @@
       "ID": 167,
       "Title": "TINGWANG GASU RUANMENG",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Tingwang gasu ruanmeng lujiu, \nHaibo dihga lungbambo hai, \nKadih tinglang haira tingtheng ringra makge, \nLungsabo jeng gasu wanglo tiujiu kuwe.",
@@ -2419,7 +2419,7 @@
       "ID": 168,
       "Title": "NUAN MAI YE TINGWANG ATU",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Nuan mai ye, Tingwang atu kuak khailo, \nNaphi pah hang ga kuak khaira phiu-e.",
@@ -2434,7 +2434,7 @@
       "ID": 169,
       "Title": "RAPIU NIU KASIAM KHAIBO",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Rapiu niu kasiam khaibo tinggen, \nAlung chun ga maning tao-e; \nSatan bang thiubam maidung, \nTinggen dih ga ngut ngam lakge dinne.",
@@ -2448,7 +2448,7 @@
       "ID": 170,
       "Title": "ATU KUAK KHAILO, RAPIU",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Atu kuak khailo, Rapiu atu kuaklo, \nI tenra simakjiu pawan thengjiu bamme; \nTiudi aleng pawan hamide, Rapiu; \nAtu kuak khailo, Rapiu kuak khailo.",
@@ -2462,7 +2462,7 @@
       "ID": 171,
       "Title": "HE! A RAPIU ATU JUKHAILO",
       "Key": "A",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. He! a Rapiu atu jukhailo, \nChariubo bang I phung bam gahai; \nLuthuan khailo abang rip hina, \nTingtheng mathabo ramga lungne.",
@@ -2476,7 +2476,7 @@
       "ID": 172,
       "Title": "WAHINA DAMBO",
       "Key": "D",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Wahina dambo Rapiu Tingwang, \nKadih ramga I lungbam thenna; \nNangniu atu khakhaira kheng ye, \nKahiambo tanbo kadihri ga.",
@@ -2490,7 +2490,7 @@
       "ID": 173,
       "Title": "RANKHAIBO KHAMSI LEKHAIDE",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Rankhaibo khamsi lekhaide, \nCalvary luang ga; \nLungpuh chariubo haraleng, \nMathajiu lung aruang raleng, \nKaden khai ye, Tinggen ki se.",
@@ -2505,7 +2505,7 @@
       "ID": 174,
       "Title": "ARONNA CHARIU JIU BAMGA",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Aronna chariu jiu bamga, \nRapiu nalad I piune; \nNatu malum jiu lukhaine, \nThainai nakhu ga wangne.",
@@ -2520,7 +2520,7 @@
       "ID": 175,
       "Title": "RANKHAIBO PIU GASU",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Rankhaibo piu gasu ron meng tadmiliudi, \nPaman hah lungsa jiu kubo I chiu-e; \nChariubo gasu atu gukhaide, \nPawang dih wiga lungra paben niu jukhai.",
@@ -2535,7 +2535,7 @@
       "ID": 176,
       "Title": "KADIH TINGLANG DUNBO GAHAI",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Kadih tinglang dunbo gahai, \nKadih gu wiga I lungde; \nTuhoi I wang-e, Napam ga, \nKuak khai khelo, amao hina.",
@@ -2549,7 +2549,7 @@
       "ID": 177,
       "Title": "HE! A RAPIU LUNGSAJIU",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. He! a Rapiu lungsajiu nangniu, \nA paorui khailo; \nNang makjiu kadiubo Tingwang hade. \nA Rapiu ga apum nai ahiuna katpad khaide.",
@@ -2563,7 +2563,7 @@
       "ID": 178,
       "Title": "OH! A RAPIU LUNGSA KHAI KHELO",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Oh! a Rapiu lungsa khai khelo, \nI hai sansa thubo nuan mai ye, \nA 'pui lon hai tamiu bibi ye, \nBenbo biusi pikhai khelo.",
@@ -2577,7 +2577,7 @@
       "ID": 179,
       "Title": "ARINGTING PAWAN KASIA LUNG",
       "Key": "G",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Aringting pawan kasia lung ga, \nRapiu tu mangaide, \nDiujiu tadbo I malan wangde, \nAnuan hina sao khaidia lujiu.",
@@ -2591,7 +2591,7 @@
       "ID": 180,
       "Title": "KADEN SULO MALUM MAIDUNG",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Kaden sulo malum maidung ri bamtalo,\nPawan khatna leng nge, aliu karing ting hai, \nKadih gahai kawibo nai paman kungbo, \nPawan khatga halan kammi sune.",
@@ -2605,7 +2605,7 @@
       "ID": 181,
       "Title": "TINGWANG LADREN BAMME",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Tingwang ladren bamme, \nPalad piumak maileng; \nPakhiangna nagu thiubam didu. \nNatu lungsabo si nang pasuk sidama? \nNang chak dama? (2x) pasuk.",
@@ -2619,7 +2619,7 @@
       "ID": 182,
       "Title": "I RINGBO NPUIGA CHAKA WIBO",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. I ringbo npuiga chaka wibo khat bamme, \nPaniu atu majang jiu tad bamme; \nTamiubo piben jiu achun piwikhai ye, \nSibo piusi atu rankhaibo piuye.",
@@ -2633,7 +2633,7 @@
       "ID": 183,
       "Title": "ATU GUKHAIBO LAM",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Atu gukhaibo lam hai, \nAringting bamthen rah bamne; \nLungsiat niu panah pithiude, \nAringting bamthenna madu bamne.",
@@ -2647,7 +2647,7 @@
       "ID": 184,
       "Title": "WADAODI MALAI LANLAKGE",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "CH-": "(Chorus)\nWadaodi malai lanlakge (2x) \nSinggiu khian ga \nChap mali bambo singbang kum, \nMalai lanlakge.",
@@ -2661,7 +2661,7 @@
       "ID": 185,
       "Title": "KADIH CHARIUBO KADIHRI GA",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Kadih chariubo kadihri ga, \nI ron mengtad jiu lung mide, \nLukhai khelo he! a Rapiu.",
@@ -2676,7 +2676,7 @@
       "ID": 186,
       "Title": "RAPIU TINGWANG",
       "Key": "E",
-      "Time signature": "2/3"
+      "Time": "2/3"
     },
     "Lyrics": {
       "V1": "1. Rapiu Tingwang si atu khuanpao-e, \nI niu lunibo hina machang bamme; \nPaniu madiabo piuriang liga jukhai, \nTadui kawibo ajai ga jukhai bi ye.",
@@ -2690,7 +2690,7 @@
       "ID": 187,
       "Title": "I NIU SIDE PAHAI A RAPIU YE",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. I niu side, pahai a Rapiu ye, \nPating thengjiu nuan niu atu chawang thiu; \nRapiu Calvary ga shaibo matha makge, \nI juringbo luraleng Pah shaibo.",
@@ -2704,7 +2704,7 @@
       "ID": 188,
       "Title": "I NUAN PHUNG JIU BAMGA",
       "Key": "E",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. I nuan phung jiu bamga, \nTamiubo niu phui ye, \nSibo wan ga maidung niu khantiakbo niu phui, \nSibo duanniu alung chariubo niu phui ye.",
@@ -2718,7 +2718,7 @@
       "ID": 189,
       "Title": "NARINGTING WIBO GA TENLO",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Naringting wibo ga tenlo, \nPawan hamide kalanglo; \nSaokum mainiu pawan tonmisai, \nLungniu sune,",
@@ -2733,7 +2733,7 @@
       "ID": 190,
       "Title": "TINGWANG GU BENSEM CHAMAI",
       "Key": "E",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Tingwang gu bensem chamaina hai, \nShai raleng dam khaimakge, \nEden ga pao peh nianiu nuan tenbo jengniu, \nTingwang lungpom niu shaira siangde.",
@@ -2748,7 +2748,7 @@
       "ID": 191,
       "Title": "HIUNAH GA ALIU KHATDE",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Hiunah ga aliu khatde. \nKhrista aliu khatde. \nAliu lungkhat chunkhat thiura, \nRapiu ga aliu kahumme.",
@@ -2763,7 +2763,7 @@
       "ID": 192,
       "Title": "NANG TENDON SI",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Nang tendonsi ngamdiu then ten mawi jiu, \nGukhaipiu cham maidungkhu dinne sai, \nMasai khindu mainiu malum makbam di, \nRapiu din sune, ten mawide.",
@@ -2777,7 +2777,7 @@
       "ID": 193,
       "Title": "HE! CHUNRANG THIU LUNG BAMMAI",
       "Key": "⚪",
-      "Time signature": "3/4"
+      "Time": "3/4"
     },
     "Lyrics": {
       "V1": "1. He! chunrang thiu lung bammai, \nHiuna ringra kaden jiu khuan bamkhe, \nNsuan nai nahnai tiu bamtalo, \nPawan hade, ribam takhe.",
@@ -2792,7 +2792,7 @@
       "ID": 194,
       "Title": "NAIKHAT GU RINGTING HAISI",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Naikhat gu ringting haisi, \nMathak bam wadi ha, \nTadui niu luangbo kumjiu, \nAring ting malan lak, \nChapiubon niu tangbo kumjiu.",
@@ -2806,7 +2806,7 @@
       "ID": 195,
       "Title": "I KADIH HAIGA CHABIN",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. I kadih haiga chabin mai thiu-e, \nChiudi naikhat aram wangmine; \nPawan khatga taten thiukhai lujiu, \nJesu khuga wang matha mine.",
@@ -2820,7 +2820,7 @@
       "ID": 196,
       "Title": "KARINGTING BANGRIP",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Karingting bangrip pakhiangnasi, \nTingwang kadih wangbo naisai; \nHasune kadih mania pakhiangna; \nNahiuna wadi halakge.",
@@ -2834,7 +2834,7 @@
       "ID": 197,
       "Title": "KARINGTING TAD BAM",
       "Key": "A",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "CH-": "(Chorus)\nKaringting tad bam (2x) boting ga, \nRapiu Tingwang kendira lung lenlo; \n{Nagu kabambo (2x)} pipadlo, \nRapiu Tingwang niu nangtu khaisan bine.",
@@ -2848,7 +2848,7 @@
       "ID": 198,
       "Title": "OH! KADIH CHARIUBO",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "CH-": "(Chorus)\nOh! kadih ramsi chariubo ronna, \nWadi simakge, karingting si; \nPaman kungjiu lungwangbo ringting si, \nPasi masi khailakma?",
@@ -2862,7 +2862,7 @@
       "ID": 199,
       "Title": "PAWANKHAD TAMIUGA",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Pawankhad tamiuga ronntad bam, \nAtu ranpao nai aruang makbo wan; \nAlung lepad jiu patu lukhai, \nPagu thoidam aleng pikhaide.",
@@ -2876,7 +2876,7 @@
       "ID": 200,
       "Title": "JEPTHA NATU AMON MAI",
       "Key": "E",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Jeptha natu Amon mainiu chari thiuraleng, \nJehovah niu natu kupad, \nNang lung manang makjiu chaplo,\nChariu songha kheng ngam lakbo nakhu ga wang ne.",
@@ -2890,7 +2890,7 @@
       "ID": 201,
       "Title": "I NIU CHIUYE PAKENDIBO",
       "Key": "F",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. I niu chiuye, pakendibo Rankhaibopiu rachamsi, \nAkum maitu ranpad raleng Calvary ga shaikhai; \nI niu chiuye, pazai kungbosi aleng niu pikhai ye, \nAnuan hina luthuanjiu chari sidi ngam khaide.",
@@ -2904,7 +2904,7 @@
       "ID": 202,
       "Title": "NANUAN JENG NIU THIUNIU SAI",
       "Key": "G",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Nanuan jeng niu nang thiuniu sai, \nDinlo Jesu piwikhaine; \nRanlubo singgiu tu phuilo, \nRanlubo singgiu Calvary; \nKadih luangri ga long kiu-e, \nNang thiuniubo wilura leng, \nSinggiu Jesu zaibam.",
@@ -2918,7 +2918,7 @@
       "ID": 203,
       "Title": "PHUILO PETER NIU PABAM HINA",
       "Key": "E",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Phuilo, Peter niu pabam hina ga, \nPawan khat dinron jiu tad bamga; \nChariu magian thiumai hinatu, \nWikhaimibo makma singna maidung.",
@@ -2932,7 +2932,7 @@
       "ID": 204,
       "Title": "KADIHGA THIUNIU CHARIU",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Kadihga thiuniu chariumai kengbam phuiye, \nNuan jengniu thiuniu chariumai bam; \nTingwang kendi lura thiuniu chariumai bam, \nKadih pawan saisuijiu chariumai bam.",
@@ -2946,7 +2946,7 @@
       "ID": 205,
       "Title": "CORINTHIA GA PUAL NIU DINNE",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Corinthia ga Pual niu dinne, Hiuna masanbo niu phuijiu; \nKengjiu maruk maihina kengjiu luye, paluluang ga, \nKengjiu luye, paben dimai.",
@@ -2962,7 +2962,7 @@
       "ID": 206,
       "Title": "MALACHI GA RAO KHAI YE",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Malachi 3:10 ga rao khai ye, \nNagu potkat abow ga phungwang lulo; \nAtu madiujiu nagu pot phungwang lulo, \nTinggen gu kamun lekhaine.",
@@ -2976,7 +2976,7 @@
       "ID": 207,
       "Title": "TING KADIH DAMPAO",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Ting kadih Dampao Rapiu niu, \nChamaitu kadih ga pilungjiu; \nTen ren tiura leng pikhaide, \nLujam hina miusi lingra pikhai,",
@@ -2991,7 +2991,7 @@
       "ID": 208,
       "Title": "KAWICHAM NIU DINNE",
       "Key": "⚪",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Kawicham niu dinne, saotu I ping ralo? \nChami pum shai ratu pingra mah? \nNagu agu hiuna shaira tu ping ralo, \nTuhoi haide, aliu kadarabo wansi.",
@@ -3005,7 +3005,7 @@
       "ID": 209,
       "Title": "DAHTING NOAH KEN GA KUMJIU",
       "Key": "⚪",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Daating Noah ken ga kumjiu, \nMai hina hai nuan niu phuide; \nSadom nai Gomora ga padmibo kumjiu, \nParuanna chunrang thiu jengniu, Kam maha mide.",
@@ -3019,7 +3019,7 @@
       "ID": 210,
       "Title": "NALIULUNG TANJIU BAM MAIDUNG",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Naliulung tanjiu bam maidung, \nPatingsi nawang sude; \nNang detheng namen ribamlo?\nPawan natu khuanmakge.",
@@ -3034,7 +3034,7 @@
       "ID": 211,
       "Title": "SADOM KADIH NIU TINGWANG TU",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Sadom kadih niu Tingwang tu simakbo jengniu, \nTingwang lungpom paliu khu wangne.",
@@ -3049,7 +3049,7 @@
       "ID": 212,
       "Title": "PHUILO CHARAKHUM",
       "Key": "A",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Phuilo, charakhum wang sune, chamaidung ga; \nSisi katiu kasak gu chara khum makge; \nTingwang cham sinidi phiulakrabo wanne, \nSibo tingmiksi wang sude.",
@@ -3063,7 +3063,7 @@
       "ID": 213,
       "Title": "KANAMBO TINGMIK",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Kanambo tingmik siwang dasai, \nRapiu ten thiu khaira mai hahjiu; \nPapui, papiu, pachi, panamai, \nCham lakbo wang sune, Rapiu dinne.",
@@ -3077,7 +3077,7 @@
       "ID": 214,
       "Title": "I ACHENG SABO MAI YE",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. I acheng sabo mai ye, \nKuak khaileng Rapiu Khrista, \nLungsa shibo piu Tingwang, \nAtu lungsa khaira leng.",
@@ -3092,7 +3092,7 @@
       "ID": 215,
       "Title": "PAKEN DI MILO JESU ZAN",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Pakendi milo Jesu zan; \nKadih nai tinggen ga; \nMazadung Tingwang tu thuanbo, \nSatan ping kadun bam.",
@@ -3107,7 +3107,7 @@
       "ID": 216,
       "Title": "CROSS GA LADKENG CHANIA",
       "Key": "⚪",
-      "Time signature": "3/4"
+      "Time": "3/4"
     },
     "Lyrics": {
       "V1": "1. Cross ga ladkeng chania Jesu niu senne, \nSibo chamniu haichiu dinne; \n\"Apiu paliu mao kuak khailo, \nDegu ten ten bamlo tiubo paliu simak\". (2x)",
@@ -3120,7 +3120,7 @@
       "ID": 217,
       "Title": "TINGWANG NAH PIU TUSI PHUILO",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Tingwang nah piu tusi phuilo, \nGenrabo Cross si pon lujiu; \nShaibo bam lam tadde, \nRankhai ramai bamma? \nPijiu wanglan raleng.",
@@ -3134,7 +3134,7 @@
       "ID": 218,
       "Title": "NUANMAI JENGNIU",
       "Key": "⚪",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Nuanmai jengniu Tingwang tu, \nCalvary ga khengh khai ye; \nChamai nahpiu kadihri ga wang, \nMaomeng hahbo Khrista tu cross riga, \nJusujiu khengh khai mide.",
@@ -3149,7 +3149,7 @@
       "ID": 219,
       "Title": "MANING KAM LAKBO LUNGSIAT",
       "Key": "G",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Mai maning kam lakbo nang lungsiat, \nClavary luang ga shaikhaibo; \nNalungsiat kumbo ngao makge, no! \nKadih aringting lung ga.",
@@ -3164,7 +3164,7 @@
       "ID": 220,
       "Title": "RAPIU NIU LUNGSABO GASI",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Rapiu niu lungsabo gasi, \nHami maidung tu kuwang-e, \nAleng pazai kungbo luangkhai-e, \nHami maidung tu rankhai raleng.",
@@ -3179,7 +3179,7 @@
       "ID": 221,
       "Title": "GETSAMANI KARENG LUNGGA",
       "Key": "D",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Getsamani kareng lungga, \nJesu niu kahumjiu bamga, \nTingwang npao khai-e; \nRapiu Jesu tu.",
@@ -3193,7 +3193,7 @@
       "ID": 222,
       "Title": "RANKHAIPIU JESU KADIH MAINUAN",
       "Key": "A",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Rankhaipiu Jesu kadihmai nuan jeng niu, \nPalung chariu jiu Getsamani ga; \nChunding ga kahum, apiang luthon khailo, \nAmaning makge, nang maning thiulo.",
@@ -3207,7 +3207,7 @@
       "ID": 223,
       "Title": "MALUANG KAKU",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Maluang kakubo genlam I phui ngao, \nA Rapiu tu singchai riga si; \nPatu mikre mainiu kam chariu jiu khai,\nA Rapiu tu singchai ga maseng khai.",
@@ -3221,7 +3221,7 @@
       "ID": 224,
       "Title": "HAMIMAI TU PHIURA LENG",
       "Key": "⚪",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Hamimai tu phiura leng, \nTingwang Napiu tu lang khai ye, \nKadih nuan niu phuijiu bambo ga, \nPaniu ranpad khaimide.",
@@ -3235,7 +3235,7 @@
       "ID": 225,
       "Title": "KALEK WILUJIU KABUAK BAMBO",
       "Key": "E",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Kalek wilujiu kabuak bambo suang, \nKalek sadi Rapiu tu pingbo niu wi-e, \nKalek wilujiu nchang makbo suang, \nKalek sadi lungchangbo niu wi-e.",
@@ -3249,7 +3249,7 @@
       "ID": 226,
       "Title": "LADJAN THIURABO TINGMIKSI",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Ladjan thiurabo tingmiksi, \nNaimachang nawangde; \nKahiambo nai chariubo niu, \nArimai thiujiu hiam bamme.",
@@ -3264,7 +3264,7 @@
       "ID": 227,
       "Title": "LUNG CHARIUBO DONJENG NIU",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Lung chariubo donjeng niu, \nTinggen ramtu I phuibam; \nKadih gu wisi niu, \nHiamkao mide, atu hai.",
@@ -3279,7 +3279,7 @@
       "ID": 228,
       "Title": "THAINAI RANKHAIPIU",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Thainai Rankhaipiu Jesu lungwang bamme, \nBethlehem Namdi Matomki lung gasi, \nKhaoring niu sakbo kuang lungga mazi bam, \nWibo kalen niu thinwang kahum bamme.",
@@ -3293,7 +3293,7 @@
       "ID": 229,
       "Title": "KADIHMAI NUAN PHUNG KHAIRA",
       "Key": "⚪",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Kadihmai nuan phung khaira, \nChamaidung tu gukhaira; \nTingwang nahpiu Jesu Khrista si, \nMana khai Bethlehem ga.",
@@ -3307,7 +3307,7 @@
       "ID": 230,
       "Title": "CHAWANG TU LUNG KIUBOΝΑΙ",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Chawang tu lung kiubonai kabenbo ngao-e, \nBethlehem tu maning-e, rapen wibo penbam; \nChagan niu atu majang tadsai, \nBethlehem namdih gasi Chawang tu kahumne.",
@@ -3321,7 +3321,7 @@
       "ID": 231,
       "Title": "TINGWANG KADIHMAI TU KUNGJIU",
       "Key": "G",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Tingwang kadihmai tu kungjiu, \nJupao thiura leng mai keng langkhai, \nNingting mai chari katan mainiu, \nChawang thiu wang.",
@@ -3335,7 +3335,7 @@
       "ID": 232,
       "Title": "PHUILO THAINAI DAVID NAMGA",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Phuilo, thainai David namga, \nChawang thiura lungwang bamme; \nBethlehem namdi matomki gasi, \nNgena lungwang bamme.",
@@ -3350,7 +3350,7 @@
       "ID": 233,
       "Title": "ALUNG CHUNNIU RAPIU",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Alung chunniu Rapiu tu thuan, \nTingwang duan niu hiuna chunwi; \nAtu Paniu maning taojiu, \nPaniu aleng kawi kamkhai.",
@@ -3364,7 +3364,7 @@
       "ID": 234,
       "Title": "NALENG ALENG JENGNIU",
       "Key": "⚪",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Naleng aleng jengniu, \nJesu Khrista tu mana-e; \nMaihina wang kahum sukhe, \nZat hina leng lungwang bamde.",
@@ -3379,7 +3379,7 @@
       "ID": 235,
       "Title": "TINGWANG NIU THOIDAM",
       "Key": "⚪",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Tingwang niu thoidam kawi pijiu, \nTingpui maruijiu lungmilo; \nKhrista kikhun thiulujiu, \nTingtheng manaijiu lung milo.",
@@ -3394,7 +3394,7 @@
       "ID": 236,
       "Title": "TINGWANG NIU THOIDAM KAWI PIJIU",
       "Key": "⚪",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Tingwang niu thoidam kawi pijiu, \nBenbo kikhun thiura, \nTingwang kendibo lunglen milo, \nNanai ringting bamthen.",
@@ -3408,7 +3408,7 @@
       "ID": 237,
       "Title": "ALUNG NIU TANIA BAM LIUDI",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Alung niu tania bam liudi, \nNang maningbo ten bamne; \nAlung gasi wangtang khailo, \nMalan thiu makjiu bamlo. \n{Nang bambo niu, nang bambo niu, \nAchun wijiu bamra-e. (2x)}",
@@ -3421,7 +3421,7 @@
       "ID": 238,
       "Title": "TINGWANG NIU ADAM NAI EVE KHUGA",
       "Key": "⚪",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Tingwang niu Adam nai Eve khuga, \nPikhaibo thoidamsi kum hai nia ga; \nBenbo kikhun thiujiu, lungbam raleng, \nPikhailo nathoidam kawibosi.",
@@ -3435,7 +3435,7 @@
       "ID": 239,
       "Title": "CHABONMAI NALIU CHUNWI",
       "Key": "E",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Chabonmai naliu chunwi di ri nga lulo, \nNalung chun saisui jiu kamnibo kam lulo, \nChiudi wakhat ra nang maning khailan ra-e, \nKanambonai Tingwang ladzan thiusang jingne.",
@@ -3450,7 +3450,7 @@
       "ID": 240,
       "Title": "HE! CHABON DUNG",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. He! chabon dung chabon wan ga, \nTingwang leng pipadlo, \nTingwang niu natu paten pi tenkhai ni-e, \nNa Rapiu tu machabamlo, \nKachia kumbo wan ga.",
@@ -3464,7 +3464,7 @@
       "ID": 241,
       "Title": "SUJIU TADLO HE! CHABON MAI",
       "Key": "A",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Sujiu tadlo, he! chabon maidung yo, \nTingwang ten thiura leng tadpad sukhe; \nNang tad maksai saoniu, \nTingwang tien thiuralo? \nSujiu ten sukhe chabon maidung.",
@@ -3478,7 +3478,7 @@
       "ID": 242,
       "Title": "RAPIU KHRISTA SUANG GA",
       "Key": "A",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Rapiu Khrista suang ga, \nKawimai thiuraleng, \nKhat niu khat tu chakhuang thiulo, \nRapiu niu pachun wikhaine.",
@@ -3492,7 +3492,7 @@
       "ID": 243,
       "Title": "NAIMIK KIU KHAIBO SAILAM",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Naimik kiukhaibo sailam, \nNaikhad I tad sune; \nAtu lungsapiu Jesu, \nBenpuam gasi wang saone.",
@@ -3506,7 +3506,7 @@
       "ID": 244,
       "Title": "NAIKHAT ALIU RINGTING",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Naikhat aliu ringting hai loi dasai, \nTuhoi thiubo luisi thiu lanlak; \nNaikhat nsuan I sulanbonai dasaira,\nKulam aliu dejiu chunwi ralo!",
@@ -3520,7 +3520,7 @@
       "ID": 245,
       "Title": "MASENNE RAPIU JESU LUNGBO RAM",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Masenne, Rapiu Jesu lungbo ram, \nJordan gen wibo ram gasi; \nMajang khailo, Salem ramga.",
@@ -3537,7 +3537,7 @@
       "ID": 246,
       "Title": "TINGGEN RAMLAM",
       "Key": "⚪",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Tinggen ramlam aliu leng, \nChaki kawi khad bamme; \nTingtheng lungra chaki bamme, \nHaibo chaki wibosi, \nAmun niu din ngam lakge, \nTingtheng lungra chaki bamme.",
@@ -3551,7 +3551,7 @@
       "ID": 247,
       "Title": "TINGGEN JERUSALEM GASI",
       "Key": "E",
-      "Time signature": "3/4"
+      "Time": "3/4"
     },
     "Lyrics": {
       "V1": "1. Tinggen Jerusalem namdi gasi, \nCharuang dibo gasi I wangbam sune, \nRapiu Jesu niu wanglo tiu dinne, \nPahom maidung mun gasu wangdin len khai.",
@@ -3565,7 +3565,7 @@
       "ID": 248,
       "Title": "AKUMJIU WARIK KUM MAILENG",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Akumjiu warik kum maileng. \nPazai penniu ringthuibo lutaode; \nI ring nga de, tura ringthuibo lutaode; \nRingbo kikhun khat thiujiu lungne. (3x)",
@@ -3580,7 +3580,7 @@
       "ID": 249,
       "Title": "TINGGEN RAMGA I LUNG RABO LENG",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Tinggen ramga I lung rabo leng, \nKadenleng a Rapiu tad mide; \nJukhairabo ramgasi, \nMalumai lungsa maidung, \nTinggen masan mai nai chalui thiune.",
@@ -3594,7 +3594,7 @@
       "ID": 250,
       "Title": "WANGRA KHUANBAM ZION NAMDI",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Wangra khuanbam Zion namdi,\nMasan mainiu mathakbo ram, \nSibo ramwi wangtang raleng, \nKaden loimide, siboram.",
@@ -3608,7 +3608,7 @@
       "ID": 251,
       "Title": "HAI KADIH TU ARAMME",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Hai kadih tu aramme, tiu maning dulo, \nKakungmai Jordan genlam lungra tadmide.",
@@ -3623,7 +3623,7 @@
       "ID": 252,
       "Title": "TINGGEN RAMGA TINGTHENG",
       "Key": "A",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Tinggen ramga tingtheng lungne, \nJesu zan ga malum maidung; \nMatha chunwi n-man bamne, \nMalan hajiu matha bamne.",
@@ -3637,7 +3637,7 @@
       "ID": 253,
       "Title": "TINGGEN DIHWI CHAMUN NIU",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Tinggen dihwi chamun niu dinngam lakge, \nPhumling mai chalungsa maidung yo; \nRapiu niu panah dungtu nkhuan jiu bamme, \nMalumjiu lunglijiu wangsulo.",
@@ -3652,7 +3652,7 @@
       "ID": 254,
       "Title": "NAIMIK KIUMAKBO ZION RAM",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Naimik kiumakbo Zion ram wangtang sai, \nMatha malajiu lungsune. \nNaimik kiumakbo Zion ram wangtang sai, \nMatha mala matha malajiu lungsune.",
@@ -3666,7 +3666,7 @@
       "ID": 255,
       "Title": "JESU NIU CHAWANG THIUJIU LUNGSUNE",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Jesu niu chawang thiujiu lungsai, \nPhaimiu thiujiu patu lungchamne; \nTingkum sang patu chawang thiu chamne.",
@@ -3680,7 +3680,7 @@
       "ID": 256,
       "Title": "ZION KASAN GA",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Zion kasan ga lungra leng, \nDuidi gen I kenpad dasai; \nSibo ramga I lung sune.",
@@ -3695,7 +3695,7 @@
       "ID": 257,
       "Title": "NAIMIK KIUMAK ZION NAMDI",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Naimik kiumak zion namdi, \nKapjiu benthuibo tingmik machang jiu; \nKungbo phaiben jiu Chawang niu rankhai, \nAleng di chabam siram ga bamme.",
@@ -3709,7 +3709,7 @@
       "ID": 258,
       "Title": "WIBO RAMSI TINGGEN RAM",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Wibo ramsi, tinggen ram makma? (3x) I tadne;\n{Makhuidui nai kabuidui luangbam (2x)}\nSiram ga, siram ga I tadne.",
@@ -3724,7 +3724,7 @@
       "ID": 259,
       "Title": "PUM WIJIU LUNGBO RINGTING",
       "Key": "E",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Pum wijiu lungbo ringting hai hawangji sune, \nSingna dungniu 'ning khailo pawan hade; \nNalung lilo, Tinggen kadih nade.",
@@ -3738,7 +3738,7 @@
       "ID": 260,
       "Title": "AKHU WANGLO",
       "Key": "A",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Akhu wanglo Zion lam, (3x) Tinggen ga.\n{Akhu wanglo Zion lam, (3x)} Tinggen ga.",
@@ -3757,7 +3757,7 @@
       "ID": 261,
       "Title": "TINGKUM SANG SANG",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Tingkum sang sang tad mide, tadui luang kum, \nChakin chakindi loiwangde; \nPawan wihina chamang kum tad mide, \nWangrabo chakintu agunne.",
@@ -3771,7 +3771,7 @@
       "ID": 262,
       "Title": "NAIMIK KIUMAKBO RAMGA",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Naimik kiumakbo ramga, \nKisin kawibo gasi; \nPawansi tadlan lakge, \nWahina kuilan lakge.",
@@ -3785,7 +3785,7 @@
       "ID": 263,
       "Title": "MAISUANG HABO TINGGEN RAM",
       "Key": "E",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Maisuang habo tinggen ram gasi, \nMalum maidung leng kaden khai bam; \nNaliu bam leng chabam kadenra, \nI tad mine, chiu Jesu dinne.",
@@ -3800,7 +3800,7 @@
       "ID": 264,
       "Title": "TINGGEN RENGMUN",
       "Key": "A",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Tinggen rengmun lelujiu khuan bam, \nNatu kujiu bamme; \nNalung tanmai thiu theng bamtalo,\nMatha chunwibo daolulo.",
@@ -3815,7 +3815,7 @@
       "ID": 265,
       "Title": "EDEN RAM WIBO GA LUNGRA",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Eden ram wibo ga lungra, \nWangrabo tingmik namide; \nNaikhat tingmik loibo naisai, \nWangtang sune, tinggen ramga.",
@@ -3830,7 +3830,7 @@
       "ID": 266,
       "Title": "PAWAN HAI HAWANG MIDE",
       "Key": "G",
-      "Time signature": "3/4"
+      "Time": "3/4"
     },
     "Lyrics": {
       "V1": "1. Pawan hai hawang mide, kaden jiu khuan bamlo, \nKadih tinglang niu wangtang dasai. \nChamai zat hinaniu ngao jisune, Tinggen dihsi; \nNchun tamiubo bamlakge.",
@@ -3844,7 +3844,7 @@
       "ID": 267,
       "Title": "KADIH GU WIBOSI PHUTMI SUKHE",
       "Key": "G",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Kadih gu wibosi phutmi sukhe, \nJerusalem san ga tingtheng lungra, \nRapiu niu aliu tu kujiu bamme, \nKalang jiu wangsulo, nuan phung maidung.",
@@ -3858,7 +3858,7 @@
       "ID": 268,
       "Title": "TINGGEN CHAWANG DIH WANG TANG",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Tinggen chawang dih wang tangbo nai sai, \nKachariubo mangai mine, \nKadih ramtu maning lanlak, \nJerusalem namsan gasi.",
@@ -3872,7 +3872,7 @@
       "ID": 269,
       "Title": "PHUILO TINGGEN AKI SI",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Phuilo, Tinggen aki si, kadih mai niu sitang mak, \nMagenthiu chariubo, bam lanlak tinggen ramga, \nTinggen mathabo tu I niu thuanjiu bam mine, \nTinggen aki watsi kadihwat niu kadalak.",
@@ -3886,7 +3886,7 @@
       "ID": 270,
       "Title": "LUNGCHUN NIU MANING",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Lungchun niu maning silakbo tinggen, \nMalum maidung leng-e; \nJesu niu patu malum maileng, \nKaden khaibo tinggen Jerusalem.",
@@ -3901,7 +3901,7 @@
       "ID": 271,
       "Title": "KULAM KACHIA TARA",
       "Key": "E",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Kulam kachia tara jujiu, \nChalui thiubam mai saolo; \nKinglo, Jehovah chawang lungsiat; \nPakendi tu thuan bamme.",
@@ -3915,7 +3915,7 @@
       "ID": 272,
       "Title": "EGYPT KADIHGA LUNGWANG KHAI",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Egypt kadihga lungwang khailu jiu, \nKabanggu potrit phungbambo Israel, \nMagen thiu lujiu lungliwang lanbo, \nRanpad khai raleng Moses tu lang khai.",
@@ -3930,7 +3930,7 @@
       "ID": 273,
       "Title": "KADIH RAM HAI NUAN MAI NIU",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Kadih ram hai nuan mainiu lungbo ramme; \nLungchun tamiubo ben khailo, kadih ga; \nKhrista ladzan wang makha ga, \nKadenjiu khuan bamlo. \nPah wang lanrabo pawan nawangde.",
@@ -3944,7 +3944,7 @@
       "ID": 274,
       "Title": "EDEN MATHABO ZION",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "CH-": "(Chorus)\nEden mathabo Zion, \nTingkum kahabo ram,\nI niu nkhuan bamne, a Rapiu tingmik; \nTingwang ladriat namdi ga,\nChahiu, naimik biu hane, \nMilypoi biu siniu, \nTingtheng jeng ben sune.",
@@ -3957,7 +3957,7 @@
       "ID": 275,
       "Title": "HE! MATHABO TINGGEN RAM",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. He! mathabo tinggen ram, \nDedao niu wang tang ralo? \nI machunne, nawangdih tinggen ramsi, \nNawangdih tinggen sira tingtheng jiu halan lakge, \nHe! I maning nge, mathabo tinggen ram.",
@@ -3971,7 +3971,7 @@
       "ID": 276,
       "Title": "PAWAN KHAD WANGBO RINGTING",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Pawan khad wangbo ringting, \nCharapen kumbo ringting tu, \nJesu niu pibo ringting si, \nNaikhat ra tadkam sune, \nJesu niu kaden khaibo ram.",
@@ -3985,7 +3985,7 @@
       "ID": 277,
       "Title": "TINGWANG KADIH NAI MAJIBO",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Tingwang kadih nai majibo, \nTu phiurai lulo, \nTiu lusai wahina khaisan bine, \nHellelu..... Halleluya,",
@@ -3999,7 +3999,7 @@
       "ID": 278,
       "Title": "CHABANG KARITBO PHUNGJIU",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "CH-": "(Chorus)\nChabang karitbo phungjiu, \nMagen thiujiu bammai.\nJesu khu wanglo, \nI pi mathak khaine, Jesu niu ku bamme.",
@@ -4013,7 +4013,7 @@
       "ID": 279,
       "Title": "CHAMAINA HINA HAI NUAN",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Chamaina hina hai nuan mai-e, \nJesu niu ku-e, akhu wanglo; \nAkhu wang maitu phutlan jat lakge, \nPihani makge, palungsa niu.",
@@ -4027,7 +4027,7 @@
       "ID": 280,
       "Title": "PHUILO KADIHGA HIAMBO NIU PHUI-E",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Phuilo, kadihga hiambo niu phui-e; \nAkhu naimachang hai tiu majeng; \nAkamai atu phutlu tad midi, \nAliu lung wadaodi agilak.",
@@ -4041,7 +4041,7 @@
       "ID": 281,
       "Title": "NUAN BANGRIT PHUNG JIU BAM",
       "Key": "D",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Nuan bangrit phung jiu bammai yo; \nKhrista luthuan khaine, chiu-e; \nTinggen kadih ngut lura leng, \nAliu tu kujiu bamme.",
@@ -4055,7 +4055,7 @@
       "ID": 282,
       "Title": "NUAN NIU SUANGHA BAMGA",
       "Key": "A",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Nuan niu suangha bam ga, \nNatu'na I phiu-e; \nAting langhai I silumak, \nGukhailo he! Rapiu.",
@@ -4069,7 +4069,7 @@
       "ID": 283,
       "Title": "NTHAI KADIH HARABO",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Nthai kadih hara bonai, \nKumme aliu ramnabo; \nTingwang niu kawi machangbo, \nPikhailo, aliu dung leng.",
@@ -4083,7 +4083,7 @@
       "ID": 284,
       "Title": "TINGKADIH DAMPOU JEHOVAH",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Tingkadih dampao, Jehovah, \nTingwang nalungsiat si diye, \nAruang khaidi ramna khailan, \nKapbo nuibo kadih chiang-e.",
@@ -4097,7 +4097,7 @@
       "ID": 285,
       "Title": "LUNG CHARIUBO WAN GA",
       "Key": "A",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Lung chariubo wan ga detiu ralo? \nTingmik kiuratu khuan lulak Rapiu; \nI ringrabo leng ha kadih gahai, \nSaokhai milo, kadih aringting hai.",
@@ -4111,7 +4111,7 @@
       "ID": 286,
       "Title": "RAMNABO TINGMIK PAD SUDE",
       "Key": "⚪",
-      "Time signature": "3/4"
+      "Time": "3/4"
     },
     "Lyrics": {
       "V1": "1. Ramnabo tingmik pad sude, \nApui apiu asingnah maidung; \nChunsa jiu phutpad khairade, \nBamdia sulo, kemsu mide.",
@@ -4126,7 +4126,7 @@
       "ID": 287,
       "Title": "APUI KUMBO HAH",
       "Key": "⚪",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Dejiu wilo, a Piu Tingwang niu kadambo, \nApui kura damkhai bamliubo hai; \nPapui panah khat khattu kungjin bambo hai, \nTasibo ngam niu chamai tu phuikhai.",
@@ -4141,7 +4141,7 @@
       "ID": 288,
       "Title": "ALIU TU DAMPAO NIU PACHUN MIJIU",
       "Key": "G",
-      "Time signature": "2/4"
+      "Time": "2/4"
     },
     "Lyrics": {
       "V1": "1. Aliu tu Dampao niu pachun mijiu, \nAliusai suijiu piubon niudi, \nKhaoring hina nchung mide, \nMangwi khe, mangwilo.",
@@ -4155,7 +4155,7 @@
       "ID": 289,
       "Title": "KADIHGA LUNGSA APHEN MAI",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Kadihga lungsa aphen mai, \nDiumibo kadih ram wiboga, \nN-man jiu lungrabo kadihga, \nRamnara nawang sude.",
@@ -4169,7 +4169,7 @@
       "ID": 290,
       "Title": "TINGWANG NIU DAMKHAIBO",
       "Key": "G",
-      "Time signature": "2/3"
+      "Time": "2/3"
     },
     "Lyrics": {
       "V1": "1. Tingwang niu damkhaibo mania ruang ga, \nApui apiu kumbo I niu ngao mak! \nAtu makot jiu bambo Tingwang ye, apui piu;",
@@ -4185,7 +4185,7 @@
       "ID": 291,
       "Title": "THAINAI APUI BAMSAI",
       "Key": "⚪",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Thainai apui bamsai akamai rong jaojiu, \nNatu ngaora kum alung chun ga; \nChunsa mikdui luang jiu bamdi, \nMalan wang lanlakde.",
@@ -4199,7 +4199,7 @@
       "ID": 292,
       "Title": "HAIBO DIH HAIRA",
       "Key": "⚪",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Haibo dih haira, naikhat hamisune, \nChaben niu thiubo hina hahmi rabo-e; \nChiudi malum lumai hah lanbo thiulakge, \nNingting mainiu, chaki thiubo kumjiu.",
@@ -4214,7 +4214,7 @@
       "ID": 293,
       "Title": "I WADAODI MANGAI LAK",
       "Key": "⚪",
-      "Time signature": "3/4"
+      "Time": "3/4"
     },
     "Lyrics": {
       "V1": "1. I wadaodi mangai lakge, \nApui niu kungjiu din khaibo; \nRamna khaide apam nahtu; \nManing tao-e apui singbo.",
@@ -4229,7 +4229,7 @@
       "ID": 294,
       "Title": "JUBILEE TINGMIK",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Jubilee tingmik thainai wangsude, \nTasibo mathabo wangsude; \nMaluang taning ga chunwibo phui-e, \nChunwibo Jubilee bang khuan.",
@@ -4244,7 +4244,7 @@
       "ID": 295,
       "Title": "TINGTHENG TUDI GA THIUKHAI",
       "Key": "G",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Tingtheng tudi ga thiukhaibo ki kum, \nRapiu nang niu kawi pikhailo; \nNang makendi dinjiu bammi raleng, \nHaibo ki hai kadpat khai mide.",
@@ -4258,7 +4258,7 @@
       "ID": 296,
       "Title": "KADIHGA APUI MAK KAKI HA",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. Kadihga apui mak kaki ha, \nAtu saodiak jiu tad raimi; \nChunsa jengsa jiu hui bamdi, \nTingwang niu majang khaine.",
@@ -4272,7 +4272,7 @@
       "ID": 297,
       "Title": "TINGWANG NIU ALIU CHAMAI TU",
       "Key": "A",
-      "Time signature": "6/8"
+      "Time": "6/8"
     },
     "Lyrics": {
       "V1": "1. Tingwang niu aliu chamai tu, \nPawan khat kadih ga pilung wangkhai; \nTaniang niu dambo chamai tu hai, \nKaringbo hiuna pikhai-e.",
@@ -4286,7 +4286,7 @@
       "ID": 298,
       "Title": "TINGWANG NIU CHAMAI TU",
       "Key": "⚪",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Tingwang niu chamai tu damkhai, \nRingbo Hiupuina si pikhai; \nKaringting hai mikha kumme. \nPawan haisi tadsao makjiu bam.",
@@ -4300,7 +4300,7 @@
       "ID": 299,
       "Title": "KADIH CHARIU RAMGA",
       "Key": "G",
-      "Time signature": "3/2"
+      "Time": "3/2"
     },
     "Lyrics": {
       "V1": "1. Kadih chariu ramga pui piu hajiu lungmai, \nNchungjiu, kapjiu, chunsabo niu phuibamdi, \nPui piu tiu kuraha sansa mai thiubamdi, \nA Piu Tingwang niu phui ngạo.",
@@ -4315,7 +4315,7 @@
       "ID": 300,
       "Title": "ALIUKHU WANGKHAILO RAPIU",
       "Key": "E",
-      "Time signature": "4/4"
+      "Time": "4/4"
     },
     "Lyrics": {
       "V1": "1. Aliukhu wangkhailo, Rapiu; \nKaraidao kumjiu; \nKadihri chiabo Revival,\nPikiura kheng-e.",
@@ -4330,7 +4330,7 @@
       "ID": 301,
       "Title": "HE! SHINGNA APUI PIU",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. He! shingna apui piu maidung yo, \nNang dega bamlo? \nNaikhat nadi a Rapiu leng, \nTadpad lujiu changam kamkhai bamma?",
@@ -4344,7 +4344,7 @@
       "ID": 302,
       "Title": "PAKENDIBO",
       "Key": "⚪",
-      "Time signature": "⚪"
+      "Time": "⚪"
     },
     "Lyrics": {
       "V1": "1. He! Rapiu nazan kendibo siniu, \nJuken khaide shaibo ganiu ringra, \nAgu nuan niu achun sajiu bamdi, \nMajang khailo, He! Jehovah Jereh.",

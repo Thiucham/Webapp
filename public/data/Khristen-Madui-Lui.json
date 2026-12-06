@@ -4,7 +4,7 @@
       "ID": 1,
       "Title": "CHALUNGSABO KHUANSE",
       "Key": "D",
-      "Time signature": "3/2",
+      "Time": "3/2",
       "Translation": "(Grace! it's a Charming Sound)"
     },
     "Lyrics": {
@@ -22,7 +22,7 @@
       "ID": 2,
       "Title": "RANPADBO RACHAM",
       "Key": "E",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Redemption)"
     },
     "Lyrics": {
@@ -39,7 +39,7 @@
       "ID": 3,
       "Title": "PHUILO HAIJIU LUNGSABO",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Behold, What Love?)"
     },
     "Lyrics": {
@@ -56,7 +56,7 @@
       "ID": 4,
       "Title": "TINGWANG KEN DIBAMLO",
       "Key": "A",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(To God be the Glory)"
     },
     "Lyrics": {
@@ -72,7 +72,7 @@
       "ID": 5,
       "Title": "TINGGEN LAM BAMBO APIU",
       "Key": "G",
-      "Time signature": "2/4",
+      "Time": "2/4",
       "Translation": "(My Heavenly Father)"
     },
     "Lyrics": {
@@ -86,7 +86,7 @@
       "ID": 6,
       "Title": "MASAN MASAN MASAN",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Holy, Holy, Holy)"
     },
     "Lyrics": {
@@ -102,7 +102,7 @@
       "ID": 7,
       "Title": "TINGTHENG RINGBAMBO TINGWANG ",
       "Key": "G",
-      "Time signature": "2/4",
+      "Time": "2/4",
       "Translation": "(God Eternal)"
     },
     "Lyrics": {
@@ -119,7 +119,7 @@
       "ID": 8,
       "Title": "A RAPIU NANG DEJIU DILO!",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(How Great Thou Art?)"
     },
     "Lyrics": {
@@ -136,7 +136,7 @@
       "ID": 9,
       "Title": "SHAIMAKBO NGAOMAKBO",
       "Key": "A",
-      "Time signature": "3/2",
+      "Time": "3/2",
       "Translation": "(Immortal Invisible)"
     },
     "Lyrics": {
@@ -152,7 +152,7 @@
       "ID": 10,
       "Title": "NAGU MADUI LONSU KHAILO",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Renew Thy Church)"
     },
     "Lyrics": {
@@ -168,7 +168,7 @@
       "ID": 11,
       "Title": "HE! DITHUBO RAPIU",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Oh! Great Jehovah)"
     },
     "Lyrics": {
@@ -184,7 +184,7 @@
       "ID": 12,
       "Title": "TINGWANG LU MADIA RIRI",
       "Key": "D",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(In God's Green Pastures)"
     },
     "Lyrics": {
@@ -200,7 +200,7 @@
       "ID": 13,
       "Title": "KACHANG-E APIU TINGWANG ",
       "Key": "A",
-      "Time signature": "6/3",
+      "Time": "6/3",
       "Translation": "(My God is Real)"
     },
     "Lyrics": {
@@ -216,7 +216,7 @@
       "ID": 14,
       "Title": "TINGWANG TINGTHENG ALIU RAPIU ",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Oh! God Our Help in Ages Past)"
     },
     "Lyrics": {
@@ -233,7 +233,7 @@
       "ID": 15,
       "Title": "BETHLEHEM NAMPOI GASE",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Oh! Little Town of Bethlehem)"
     },
     "Lyrics": {
@@ -249,7 +249,7 @@
       "ID": 16,
       "Title": "TINGGEN MAZA LUI",
       "Key": "A",
-      "Time signature": "12/8",
+      "Time": "12/8",
       "Translation": "(The Angel's Song)"
     },
     "Lyrics": {
@@ -265,7 +265,7 @@
       "ID": 17,
       "Title": "KINGLO TINGGEN KHOMMAI LUI",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Hark the Herald Angels)"
     },
     "Lyrics": {
@@ -281,7 +281,7 @@
       "ID": 18,
       "Title": "HE! MALUM BUIMAI HINA WANGLO ",
       "Key": "A",
-      "Time signature": "2/4",
+      "Time": "2/4",
       "Translation": "(Oh! Come All ye Faithful)"
     },
     "Lyrics": {
@@ -297,7 +297,7 @@
       "ID": 19,
       "Title": "DAA DAVID CHAWANG NAMGA ",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Once in Royal David's City)"
     },
     "Lyrics": {
@@ -315,7 +315,7 @@
       "ID": 20,
       "Title": "MILY KHUANMAI NIU CHUNDING GA",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(While Shepherds Watched)"
     },
     "Lyrics": {
@@ -334,7 +334,7 @@
       "ID": 21,
       "Title": "ALUNG GA NABAM LENG",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Room for Thee)"
     },
     "Lyrics": {
@@ -352,7 +352,7 @@
       "ID": 22,
       "Title": "SAOLO MATOMKY GA",
       "Key": "A",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Who is on the Yonder Stall)"
     },
     "Lyrics": {
@@ -375,7 +375,7 @@
       "ID": 23,
       "Title": "MATHALO A RAPIU WANG-E",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Joy to the World)"
     },
     "Lyrics": {
@@ -390,7 +390,7 @@
       "ID": 24,
       "Title": "SIGA PABAM HAYE",
       "Key": "G",
-      "Time signature": "6/9",
+      "Time": "6/9",
       "Translation": "(No Room in the Inn)"
     },
     "Lyrics": {
@@ -406,7 +406,7 @@
       "ID": 25,
       "Title": "KULAM MAZA DUNG KHUAN",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Angel We Have Heard)"
     },
     "Lyrics": {
@@ -423,7 +423,7 @@
       "ID": 26,
       "Title": "MASANBO CHUNDING GA",
       "Key": "B",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Silent Night)"
     },
     "Lyrics": {
@@ -439,7 +439,7 @@
       "ID": 27,
       "Title": "CHRISTMAS RAITHUBO CHUNDING WAN",
       "Key": "D",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(The First Noel, the Angel did say)"
     },
     "Lyrics": {
@@ -457,7 +457,7 @@
       "ID": 28,
       "Title": "MATOMKY GA NGENAH JIKHAI RADI HA",
       "Key": "F",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Away in a Manger, no Crib for His Bed)"
     },
     "Lyrics": {
@@ -472,7 +472,7 @@
       "ID": 29,
       "Title": "CHRISTMAS GA KILUANG MARONBO",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Christmas Carol)"
     },
     "Lyrics": {
@@ -489,7 +489,7 @@
       "ID": 30,
       "Title": "OH! CHRISTMAS SINGBANG",
       "Key": "G",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Oh! Christmas Tree)"
     },
     "Lyrics": {
@@ -504,7 +504,7 @@
       "ID": 31,
       "Title": "CHRISTMAS NAI NCHUN ",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(On the Christmas Night)"
     },
     "Lyrics": {
@@ -522,7 +522,7 @@
       "ID": 32,
       "Title": "JESU AKUMMAI TUDI LUNGSA",
       "Key": "G",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Jesus Loves Even Me)"
     },
     "Lyrics": {
@@ -541,7 +541,7 @@
       "ID": 33,
       "Title": "JESU LUNGSIAT ",
       "Key": "G",
-      "Time signature": "4/8",
+      "Time": "4/8",
       "Translation": "(Jesus Loves)"
     },
     "Lyrics": {
@@ -558,7 +558,7 @@
       "ID": 34,
       "Title": "JESU NIU ATU LUNGSA",
       "Key": "E",
-      "Time signature": "2/4",
+      "Time": "2/4",
       "Translation": "(Jesus Loves Me)"
     },
     "Lyrics": {
@@ -574,7 +574,7 @@
       "ID": 35,
       "Title": "JESU RACHAM AKHUDINLO",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Tell me the Story of Jesus)"
     },
     "Lyrics": {
@@ -590,7 +590,7 @@
       "ID": 36,
       "Title": "JESU RACHAM I DINNE-E",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(I Love to Tell the Story)"
     },
     "Lyrics": {
@@ -607,7 +607,7 @@
       "ID": 37,
       "Title": "I NIU PATU LUNGSA",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(I Love Him)"
     },
     "Lyrics": {
@@ -623,7 +623,7 @@
       "ID": 38,
       "Title": "ATU PHIU-E",
       "Key": "G",
-      "Time signature": "6/4",
+      "Time": "6/4",
       "Translation": "(Seeking for Me)"
     },
     "Lyrics": {
@@ -640,7 +640,7 @@
       "ID": 39,
       "Title": "AZENG GANIU CLAVARY LAM ZUANTAD",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(All the Way to Calvary)"
     },
     "Lyrics": {
@@ -656,7 +656,7 @@
       "ID": 40,
       "Title": "JESU BENNIU GUKHAI",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Safe in the Arms of Jesus)"
     },
     "Lyrics": {
@@ -671,7 +671,7 @@
       "ID": 41,
       "Title": "THAINAI AGU SUANNAI WANGMAK LUBUI",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Today is Mine Tomorrow May not Come)"
     },
     "Lyrics": {
@@ -686,7 +686,7 @@
       "ID": 42,
       "Title": "RANLUBO RIPHEN MAILUI",
       "Key": "G",
-      "Time signature": "6/9",
+      "Time": "6/9",
       "Translation": "(Salvation Army Song)"
     },
     "Lyrics": {
@@ -703,7 +703,7 @@
       "ID": 43,
       "Title": "LUNGSABO NIU ATU RANKHAI",
       "Key": "A",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Love Lifted Me)"
     },
     "Lyrics": {
@@ -719,7 +719,7 @@
       "ID": 44,
       "Title": "PAH DEGU KAMLO?",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(What did He Do?)"
     },
     "Lyrics": {
@@ -735,7 +735,7 @@
       "ID": 45,
       "Title": "CALVARY TU MANING TAO-E",
       "Key": "E",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(I Remember Calvary)"
     },
     "Lyrics": {
@@ -751,7 +751,7 @@
       "ID": 46,
       "Title": "DEJIU GA JESU TU I LUNGSALO",
       "Key": "A",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Oh! How I Love Jesus)"
     },
     "Lyrics": {
@@ -768,7 +768,7 @@
       "ID": 47,
       "Title": "JESU JENGNIU LADKENG KHAT",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Just a Word for Jesus)"
     },
     "Lyrics": {
@@ -786,7 +786,7 @@
       "ID": 48,
       "Title": "KATINGMAI RACHAMSI AKHU DINKHAILO ",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Tell Me the Old Old Story)"
     },
     "Lyrics": {
@@ -803,7 +803,7 @@
       "ID": 49,
       "Title": "TANING GU LILY RAPEN",
       "Key": "F",
-      "Time signature": "6/9",
+      "Time": "6/9",
       "Translation": "(The Lily of the Valley)"
     },
     "Lyrics": {
@@ -819,7 +819,7 @@
       "ID": 50,
       "Title": "PHAIMIU DIBO AKHUGA BAM",
       "Key": "E",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(The Greatest Physician)"
     },
     "Lyrics": {
@@ -836,7 +836,7 @@
       "ID": 51,
       "Title": "PAZAN MASAN BOSE",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(The Precious Name)"
     },
     "Lyrics": {
@@ -853,7 +853,7 @@
       "ID": 52,
       "Title": "KHRISTA ACHUNBO-E",
       "Key": "B",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Christ my All)"
     },
     "Lyrics": {
@@ -869,7 +869,7 @@
       "ID": 53,
       "Title": "NSUAN NAIMIK SUANG NANG BEN-E",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Fairer than the Morning)"
     },
     "Lyrics": {
@@ -886,7 +886,7 @@
       "ID": 54,
       "Title": "PABENNIU ATU PAMLU",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(His Loving Arms Around Me)"
     },
     "Lyrics": {
@@ -903,7 +903,7 @@
       "ID": 55,
       "Title": "SINGCHAI GA 'LUANG WANGLO",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Lead Me to Calvary)"
     },
     "Lyrics": {
@@ -920,7 +920,7 @@
       "ID": 56,
       "Title": "ATU MAIDI KUNGMAK",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(No One ever Cared for Me)"
     },
     "Lyrics": {
@@ -936,7 +936,7 @@
       "ID": 57,
       "Title": "MALUANG KAWIBO",
       "Key": "E",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(There is a Hill)"
     },
     "Lyrics": {
@@ -953,7 +953,7 @@
       "ID": 58,
       "Title": "DIHJU-E JESU ZAI LUANGBO",
       "Key": "A",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Alas! and did My Saviour Bleed)"
     },
     "Lyrics": {
@@ -971,7 +971,7 @@
       "ID": 59,
       "Title": "KHUDUNG KIULO CROSS GA",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Kneel at the Cross)"
     },
     "Lyrics": {
@@ -987,7 +987,7 @@
       "ID": 60,
       "Title": "NANG SIGA BAMMA?",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Were You There)"
     },
     "Lyrics": {
@@ -1003,7 +1003,7 @@
       "ID": 61,
       "Title": "CALVARY LUANGGA",
       "Key": "E",
-      "Time signature": "9/8",
+      "Time": "9/8",
       "Translation": "(Up Calvary's Mountain)"
     },
     "Lyrics": {
@@ -1019,7 +1019,7 @@
       "ID": 62,
       "Title": "KAKUGA PAH LUNGBAM",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(He Lives on High)"
     },
     "Lyrics": {
@@ -1035,7 +1035,7 @@
       "ID": 63,
       "Title": "ATU RANPAO RINGBAMBO I SE-E",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(I know that My Redeemer Liveth)"
     },
     "Lyrics": {
@@ -1051,7 +1051,7 @@
       "ID": 64,
       "Title": "MAISUANG HABO RANKHAIPIU ",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(What a Wonderful Saviour)"
     },
     "Lyrics": {
@@ -1070,7 +1070,7 @@
       "ID": 65,
       "Title": "PHUILO NANG RINGRA",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(There is a Life for a look)"
     },
     "Lyrics": {
@@ -1088,7 +1088,7 @@
       "ID": 66,
       "Title": "RUN KHAILO",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Crown Him)"
     },
     "Lyrics": {
@@ -1105,7 +1105,7 @@
       "ID": 67,
       "Title": "SUANG HABO SINGCHAI TU I PHUI",
       "Key": "E",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(When I Survey the Wondrous Cross)"
     },
     "Lyrics": {
@@ -1121,7 +1121,7 @@
       "ID": 68,
       "Title": "SINGCHAI GA",
       "Key": "F",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Near the Cross)"
     },
     "Lyrics": {
@@ -1138,7 +1138,7 @@
       "ID": 69,
       "Title": "TAZAI DUIPOK KHAT LUANG BAMME ",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(There is a Fountain)"
     },
     "Lyrics": {
@@ -1155,7 +1155,7 @@
       "ID": 70,
       "Title": "JESU CHAWANG BAMGA",
       "Key": "E",
-      "Time signature": "6/9",
+      "Time": "6/9",
       "Translation": "(Enthron is Jesus Now)"
     },
     "Lyrics": {
@@ -1172,7 +1172,7 @@
       "ID": 71,
       "Title": "JESU RINGSU MIDE",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Jesus is Risen)"
     },
     "Lyrics": {
@@ -1189,7 +1189,7 @@
       "ID": 72,
       "Title": "THOIKHAIBO ZAIPOK LUANG BAMME",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Blessed be the Fountain)"
     },
     "Lyrics": {
@@ -1205,7 +1205,7 @@
       "ID": 73,
       "Title": "KHRISTA SUMIDE!",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Christ Arose!)"
     },
     "Lyrics": {
@@ -1221,7 +1221,7 @@
       "ID": 74,
       "Title": "HALLELUYAH RINGSU MIDE",
       "Key": "G",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Halleluyah He is Risen)"
     },
     "Lyrics": {
@@ -1236,7 +1236,7 @@
       "ID": 75,
       "Title": "HALLELUYAH CROSS JENGNIU ",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Halleluyah for the Cross)"
     },
     "Lyrics": {
@@ -1252,7 +1252,7 @@
       "ID": 76,
       "Title": "SHAIKHAIBO HAI MATHA MAKGE",
       "Key": "E",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(He did not Die in Vain)"
     },
     "Lyrics": {
@@ -1268,7 +1268,7 @@
       "ID": 77,
       "Title": "TAZAI NIU GUKHAILO RAPIU",
       "Key": "B",
-      "Time signature": "6/4",
+      "Time": "6/4",
       "Translation": "(Keep Me Under the Blood)"
     },
     "Lyrics": {
@@ -1285,7 +1285,7 @@
       "ID": 78,
       "Title": "SINGCHAI RIGA MASENGSHAT MIDE",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Nailed to the Cross)"
     },
     "Lyrics": {
@@ -1301,7 +1301,7 @@
       "ID": 79,
       "Title": "TAZAI PUMTAN BAMME",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(There is Power in the Blood)"
     },
     "Lyrics": {
@@ -1318,7 +1318,7 @@
       "ID": 80,
       "Title": "THAINAI RAPIU KHRISTA SUDE",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Christ the Lord is Risen Today)"
     },
     "Lyrics": {
@@ -1335,7 +1335,7 @@
       "ID": 81,
       "Title": "CALVARY ",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Calvary)"
     },
     "Lyrics": {
@@ -1351,7 +1351,7 @@
       "ID": 82,
       "Title": "PAH RINGBAM",
       "Key": "B",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(He Lives)"
     },
     "Lyrics": {
@@ -1367,7 +1367,7 @@
       "ID": 83,
       "Title": "KHRISTA MALAN WANGNE",
       "Key": "D",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Christ Returneth)"
     },
     "Lyrics": {
@@ -1384,7 +1384,7 @@
       "ID": 84,
       "Title": "TINGWANG KADIH KIURA",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(The Coming of the Kingdom)"
     },
     "Lyrics": {
@@ -1401,7 +1401,7 @@
       "ID": 85,
       "Title": "NAOPAO WANG DASAI",
       "Key": "E",
-      "Time signature": "⚪",
+      "Time": "⚪",
       "Translation": "(When the Bridegroom Comes)"
     },
     "Lyrics": {
@@ -1419,7 +1419,7 @@
       "ID": 86,
       "Title": "HE! KADENLO ",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Oh! be Ready)"
     },
     "Lyrics": {
@@ -1438,7 +1438,7 @@
       "ID": 87,
       "Title": "PHUILO PAH WANGKIUBO",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Lo! He Comes)"
     },
     "Lyrics": {
@@ -1455,7 +1455,7 @@
       "ID": 88,
       "Title": "KADIBO TATHU TIABO NSUAN",
       "Key": "C",
-      "Time signature": "6/9",
+      "Time": "6/9",
       "Translation": "(The Great Judgement Morning)"
     },
     "Lyrics": {
@@ -1471,7 +1471,7 @@
       "ID": 89,
       "Title": "KIULO HIUPUINA MAKHAONA",
       "Key": "⚪",
-      "Time signature": "⚪",
+      "Time": "⚪",
       "Translation": "(Come Holy Spirit Heavenly Dove)"
     },
     "Lyrics": {
@@ -1487,7 +1487,7 @@
       "ID": 90,
       "Title": "GUKHAIBOPIU WANG-E",
       "Key": "C",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(The Comforter has Come)"
     },
     "Lyrics": {
@@ -1505,7 +1505,7 @@
       "ID": 91,
       "Title": "ATINGLANG HAI LUKHAILO",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Take My Life and Let it be)"
     },
     "Lyrics": {
@@ -1522,7 +1522,7 @@
       "ID": 92,
       "Title": "MAIHINA IMMANUEL TU THUANLO",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(All Hail Immanuel)"
     },
     "Lyrics": {
@@ -1538,7 +1538,7 @@
       "ID": 93,
       "Title": "AHIUNA KUNGBO JESU",
       "Key": "F",
-      "Time signature": "6/4",
+      "Time": "6/4",
       "Translation": "(Jesus Lover of My Soul)"
     },
     "Lyrics": {
@@ -1554,7 +1554,7 @@
       "ID": 94,
       "Title": "THUANLO ALIUTU DAMPAO TU",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Praise Our Creator)"
     },
     "Lyrics": {
@@ -1570,7 +1570,7 @@
       "ID": 95,
       "Title": "TINGWANG GU LUNGSABO ",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Love Divine)"
     },
     "Lyrics": {
@@ -1586,7 +1586,7 @@
       "ID": 96,
       "Title": "I MALUMJIU PHUI-E",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(My Faith Looks up to Thee)"
     },
     "Lyrics": {
@@ -1602,7 +1602,7 @@
       "ID": 97,
       "Title": "TINGTHENG TUDI",
       "Key": "B",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Rock of Ages)"
     },
     "Lyrics": {
@@ -1618,7 +1618,7 @@
       "ID": 98,
       "Title": "PATU THUANLO!",
       "Key": "A",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Praise Him)"
     },
     "Lyrics": {
@@ -1634,7 +1634,7 @@
       "ID": 99,
       "Title": "A RAPIU GA MATHA BAMLO",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Rejoice in the Lord)"
     },
     "Lyrics": {
@@ -1652,7 +1652,7 @@
       "ID": 100,
       "Title": "PAZANSE THUANLO",
       "Key": "E",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Praise His Name)"
     },
     "Lyrics": {
@@ -1668,7 +1668,7 @@
       "ID": 101,
       "Title": "ALIU TU PISU KHAILO ",
       "Key": "G",
-      "Time signature": "3/6",
+      "Time": "3/6",
       "Translation": "(Revive Us Again)"
     },
     "Lyrics": {
@@ -1686,7 +1686,7 @@
       "ID": 102,
       "Title": "THIULO JESU LUNGSIAT SE",
       "Key": "A",
-      "Time signature": "9/8",
+      "Time": "9/8",
       "Translation": "(Sing the Love of Jesus)"
     },
     "Lyrics": {
@@ -1702,7 +1702,7 @@
       "ID": 103,
       "Title": "TAD SUKHE ZION LAM",
       "Key": "G",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(we're Marching to Zion)"
     },
     "Lyrics": {
@@ -1719,7 +1719,7 @@
       "ID": 104,
       "Title": "MATHIU JESU ZANTU THUANLO ",
       "Key": "B",
-      "Time signature": "3/3",
+      "Time": "3/3",
       "Translation": "(All Hail the Power)"
     },
     "Lyrics": {
@@ -1738,7 +1738,7 @@
       "ID": 105,
       "Title": "SULO SULO AHIUPUINA",
       "Key": "E",
-      "Time signature": "9/3",
+      "Time": "9/3",
       "Translation": "(Awake, Awake Oh! Heart of Mine)"
     },
     "Lyrics": {
@@ -1754,7 +1754,7 @@
       "ID": 106,
       "Title": "THUANBO LUI",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(A Song of Praise)"
     },
     "Lyrics": {
@@ -1771,7 +1771,7 @@
       "ID": 107,
       "Title": "KINGLO KINGLO AHIUPUINA ",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Hark, Hark My Soul)"
     },
     "Lyrics": {
@@ -1787,7 +1787,7 @@
       "ID": 108,
       "Title": "THUANLO A RAPIU TU",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Praise Ye the Lord)"
     },
     "Lyrics": {
@@ -1802,7 +1802,7 @@
       "ID": 109,
       "Title": "PHUMLING GU PHIDUNG",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Church's One Foundation)"
     },
     "Lyrics": {
@@ -1819,7 +1819,7 @@
       "ID": 110,
       "Title": "WANGLO CHUNWI BAMMAI ",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Come Every Joyful Heart)"
     },
     "Lyrics": {
@@ -1835,7 +1835,7 @@
       "ID": 111,
       "Title": "ALIU WANGTU THUANLO ",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Praise and Magnify our King)"
     },
     "Lyrics": {
@@ -1852,7 +1852,7 @@
       "ID": 112,
       "Title": "NAWANGDIH TU I MASEN",
       "Key": "G",
-      "Time signature": "2/2",
+      "Time": "2/2",
       "Translation": "(I Love Thy Kingdom)"
     },
     "Lyrics": {
@@ -1869,7 +1869,7 @@
       "ID": 113,
       "Title": "THUANLO PAKEN DIBO WANGTU",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Praise the King of Glory)"
     },
     "Lyrics": {
@@ -1885,7 +1885,7 @@
       "ID": 114,
       "Title": "CHALUI KASANBO",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(The New Song)"
     },
     "Lyrics": {
@@ -1901,7 +1901,7 @@
       "ID": 115,
       "Title": "SULO SULO",
       "Key": "C",
-      "Time signature": "2/6",
+      "Time": "2/6",
       "Translation": "(Awakening Chorus)"
     },
     "Lyrics": {
@@ -1916,7 +1916,7 @@
       "ID": 116,
       "Title": "MALUM MAI WANGLO",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Come Ye Believers)"
     },
     "Lyrics": {
@@ -1932,7 +1932,7 @@
       "ID": 117,
       "Title": "PAJENGNIU CHALUI THIUBAM",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(He Keeps Me Singing)"
     },
     "Lyrics": {
@@ -1948,7 +1948,7 @@
       "ID": 118,
       "Title": "BIBLE HAI KADIHPIRI LENG-E",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(An Open Bible for the World)"
     },
     "Lyrics": {
@@ -1965,7 +1965,7 @@
       "ID": 119,
       "Title": "BIBLE PHUT MANE",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Cling to the Bible)"
     },
     "Lyrics": {
@@ -1981,7 +1981,7 @@
       "ID": 120,
       "Title": "HAISE KACHANGBO MA?",
       "Key": "G",
-      "Time signature": "6/4",
+      "Time": "6/4",
       "Translation": "(Is it True?)"
     },
     "Lyrics": {
@@ -1998,7 +1998,7 @@
       "ID": 121,
       "Title": "MAISUANG HABO RINGRABO CHAM ",
       "Key": "G",
-      "Time signature": "6/9",
+      "Time": "6/9",
       "Translation": "(Wonderful Words of Life)"
     },
     "Lyrics": {
@@ -2014,7 +2014,7 @@
       "ID": 122,
       "Title": "WANGLO NABANG SE SAOKHAIDIA LUJIU",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Come Ye Yourself Apart)"
     },
     "Lyrics": {
@@ -2031,7 +2031,7 @@
       "ID": 123,
       "Title": "NANG WANG DASAI",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Thou art Coming)"
     },
     "Lyrics": {
@@ -2047,7 +2047,7 @@
       "ID": 124,
       "Title": "RINGBO TARUAKSE THENPANG KHAILO",
       "Key": "E",
-      "Time signature": "2/4",
+      "Time": "2/4",
       "Translation": "(Break Thou the Bread of Life)"
     },
     "Lyrics": {
@@ -2063,7 +2063,7 @@
       "ID": 125,
       "Title": "RAPIU NAGU KATIU KAIGA",
       "Key": "A",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Here at Thy Table Lord We Meet)"
     },
     "Lyrics": {
@@ -2079,7 +2079,7 @@
       "ID": 126,
       "Title": "KACHIA RANGKANG NIU MAKGE",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(No Silver Nor Gold)"
     },
     "Lyrics": {
@@ -2096,7 +2096,7 @@
       "ID": 127,
       "Title": "JESU GU KANAMBO MALUAD",
       "Key": "C",
-      "Time signature": "⚪",
+      "Time": "⚪",
       "Translation": "(The Last Supper of Jesus)"
     },
     "Lyrics": {
@@ -2112,7 +2112,7 @@
       "ID": 128,
       "Title": "RANKHAIBOPIU NAZAN ALIU THUANNE",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Saviour Again to Thy Dear Name!)"
     },
     "Lyrics": {
@@ -2128,7 +2128,7 @@
       "ID": 129,
       "Title": "THOIKHAIJIU PI RAMNA KHAILO ",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Lord Dismiss Us With Thy Blessing)"
     },
     "Lyrics": {
@@ -2143,7 +2143,7 @@
       "ID": 130,
       "Title": "ATU MAJANG BAMLO",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Abide With Me)"
     },
     "Lyrics": {
@@ -2161,7 +2161,7 @@
       "ID": 131,
       "Title": "TINGWANG NIU MAJANG BAMLO",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(God Be With You)"
     },
     "Lyrics": {
@@ -2178,7 +2178,7 @@
       "ID": 132,
       "Title": "ALIU ADAO LANRA RAM GUN-E",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(I Hope to Meet You All)"
     },
     "Lyrics": {
@@ -2195,7 +2195,7 @@
       "ID": 133,
       "Title": "KAHUMRABO WAN WIBO",
       "Key": "E",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(It's the Blessed Hour of Prayer)"
     },
     "Lyrics": {
@@ -2212,7 +2212,7 @@
       "ID": 134,
       "Title": "DANAI THAINAI TINGTHENG DI",
       "Key": "B",
-      "Time signature": "6/6",
+      "Time": "6/6",
       "Translation": "(Yesterday, Today, Forever)"
     },
     "Lyrics": {
@@ -2230,7 +2230,7 @@
       "ID": 135,
       "Title": "NANG THAINAI TADPAD SURAGA",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Ere You Left Your Room)"
     },
     "Lyrics": {
@@ -2247,7 +2247,7 @@
       "ID": 136,
       "Title": "NGAMBO CHAWANG KIULO",
       "Key": "G",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Come Thou Almighty King)"
     },
     "Lyrics": {
@@ -2263,7 +2263,7 @@
       "ID": 137,
       "Title": "JESU NIU MANANG KHAI SUMA?",
       "Key": "D",
-      "Time signature": "6/2",
+      "Time": "6/2",
       "Translation": "(Does Jesus Care?)"
     },
     "Lyrics": {
@@ -2280,7 +2280,7 @@
       "ID": 138,
       "Title": "WITHUBO CHAKA SIRA JESU-E",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(The Best Friend is Jesus)"
     },
     "Lyrics": {
@@ -2297,7 +2297,7 @@
       "ID": 139,
       "Title": "WAHINAGA JESU AGU",
       "Key": "A",
-      "Time signature": "6/9",
+      "Time": "6/9",
       "Translation": "(Jesus is all the World to Me)"
     },
     "Lyrics": {
@@ -2313,7 +2313,7 @@
       "ID": 140,
       "Title": "AHIUNA KABENBO",
       "Key": "F",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Sun of My Soul)"
     },
     "Lyrics": {
@@ -2330,7 +2330,7 @@
       "ID": 141,
       "Title": "THUANKIU JIU KAHUM KHE",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Let Us Praise and Adore)"
     },
     "Lyrics": {
@@ -2346,7 +2346,7 @@
       "ID": 142,
       "Title": "TINGRIU KUMJIU THOIDAM KHAILO",
       "Key": "B",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(There Shall be Shower of blessing)"
     },
     "Lyrics": {
@@ -2363,7 +2363,7 @@
       "ID": 143,
       "Title": "NATEN PISU KHAILO",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Revive Thy Work Oh! Lord)"
     },
     "Lyrics": {
@@ -2380,7 +2380,7 @@
       "ID": 144,
       "Title": "KAHUMRABO WAN WIBOGA",
       "Key": "D",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Sweet Hour of Prayer)"
     },
     "Lyrics": {
@@ -2395,7 +2395,7 @@
       "ID": 145,
       "Title": "JESU ALIU KAA KACHANG-E",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(What a Friend We Have in Jesus)"
     },
     "Lyrics": {
@@ -2410,7 +2410,7 @@
       "ID": 146,
       "Title": "NUAN PHUNGMAI WANGLO",
       "Key": "F",
-      "Time signature": "6/4",
+      "Time": "6/4",
       "Translation": "(Come Sinner, Come)"
     },
     "Lyrics": {
@@ -2425,7 +2425,7 @@
       "ID": 147,
       "Title": "KAPBO NIU RING LAKGE",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Weeping Will Not Save)"
     },
     "Lyrics": {
@@ -2442,7 +2442,7 @@
       "ID": 148,
       "Title": "TINGWANG KU BAMME ",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(God is Calling Yet)"
     },
     "Lyrics": {
@@ -2460,7 +2460,7 @@
       "ID": 149,
       "Title": "I NALENG KHENG BAMME ",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(I am Praying for You)"
     },
     "Lyrics": {
@@ -2478,7 +2478,7 @@
       "ID": 150,
       "Title": "PALINGJIU PALINGJIU ",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Verily, Verily)"
     },
     "Lyrics": {
@@ -2495,7 +2495,7 @@
       "ID": 151,
       "Title": "RANKHAIPIU TU PI NGUTLO",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Let the Saviour In)"
     },
     "Lyrics": {
@@ -2511,7 +2511,7 @@
       "ID": 152,
       "Title": "DIBO REVIVAL LANG KHAILO ",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Send a Great Revival)"
     },
     "Lyrics": {
@@ -2528,7 +2528,7 @@
       "ID": 153,
       "Title": "OH! ZION MAI MAJATLO",
       "Key": "B",
-      "Time signature": "4/2",
+      "Time": "4/2",
       "Translation": "(Oh! Zion, Haste, Thy Mission High Fulfilling)"
     },
     "Lyrics": {
@@ -2544,7 +2544,7 @@
       "ID": 154,
       "Title": "ALIU NIU DINRABO RACHAM KHAT BAM",
       "Key": "E",
-      "Time signature": "4/3",
+      "Time": "4/3",
       "Translation": "(We've a Story to Tell)"
     },
     "Lyrics": {
@@ -2561,7 +2561,7 @@
       "ID": 155,
       "Title": "WIBO CHAM MAKMA?",
       "Key": "F",
-      "Time signature": "6/9",
+      "Time": "6/9",
       "Translation": "(The Good News)"
     },
     "Lyrics": {
@@ -2578,7 +2578,7 @@
       "ID": 156,
       "Title": "NANG MANA KASANLAN RABO-E",
       "Key": "E",
-      "Time signature": "6/9",
+      "Time": "6/9",
       "Translation": "(Ye Must be Born Again)"
     },
     "Lyrics": {
@@ -2595,7 +2595,7 @@
       "ID": 157,
       "Title": "NANG DETU KHUAN BAMLO?",
       "Key": "A",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Why do You Wait)"
     },
     "Lyrics": {
@@ -2612,7 +2612,7 @@
       "ID": 158,
       "Title": "KARINGBO BANG BIU BAMME",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(The Gospel Bells are Ringing)"
     },
     "Lyrics": {
@@ -2629,7 +2629,7 @@
       "ID": 159,
       "Title": "BIBLE MAJI-E",
       "Key": "C",
-      "Time signature": "6/9",
+      "Time": "6/9",
       "Translation": "(I Know the Bible is True)"
     },
     "Lyrics": {
@@ -2645,7 +2645,7 @@
       "ID": 160,
       "Title": "KHAM LE MANGALO",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Open Wide the Door)"
     },
     "Lyrics": {
@@ -2662,7 +2662,7 @@
       "ID": 161,
       "Title": "PATU ZUANMAI",
       "Key": "A",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Him that Cometh!)"
     },
     "Lyrics": {
@@ -2678,7 +2678,7 @@
       "ID": 162,
       "Title": "RENGMUN ALENG LEKHAI ",
       "Key": "C",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(The Gate Are for Me)"
     },
     "Lyrics": {
@@ -2695,7 +2695,7 @@
       "ID": 163,
       "Title": "JESU TADKIN WANG-E",
       "Key": "D",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Jesus is Passing By)"
     },
     "Lyrics": {
@@ -2712,7 +2712,7 @@
       "ID": 164,
       "Title": "WANGNI MAI HINA",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Whosoever Will)"
     },
     "Lyrics": {
@@ -2728,7 +2728,7 @@
       "ID": 165,
       "Title": "JESU ZAI NIU NATU KHIU LU DAMA?",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Have You Been to Jesus)"
     },
     "Lyrics": {
@@ -2745,7 +2745,7 @@
       "ID": 166,
       "Title": "KHRISTA NIU NUAN PHUNG MAITU",
       "Key": "D",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Christ Recieved Sinfulmen)"
     },
     "Lyrics": {
@@ -2762,7 +2762,7 @@
       "ID": 167,
       "Title": "PATU MALUMLO",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Only Trust Him)"
     },
     "Lyrics": {
@@ -2779,7 +2779,7 @@
       "ID": 168,
       "Title": "JESU NIU KU-E",
       "Key": "C",
-      "Time signature": "6/4",
+      "Time": "6/4",
       "Translation": "(Jesus is Calling)"
     },
     "Lyrics": {
@@ -2796,7 +2796,7 @@
       "ID": 169,
       "Title": "PHIULO RING NE",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Look and Live)"
     },
     "Lyrics": {
@@ -2812,7 +2812,7 @@
       "ID": 170,
       "Title": "NALENG ALENG ",
       "Key": "A",
-      "Time signature": "6/2",
+      "Time": "6/2",
       "Translation": "(For You and for Me)"
     },
     "Lyrics": {
@@ -2829,7 +2829,7 @@
       "ID": 171,
       "Title": "KADIH PIRI NBIU",
       "Key": "F",
-      "Time signature": "6/4",
+      "Time": "6/4",
       "Translation": "(The Light of the World)"
     },
     "Lyrics": {
@@ -2846,7 +2846,7 @@
       "ID": 172,
       "Title": "WANGLO RONMENG KINMAI",
       "Key": "A",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Come Wanderers Come)"
     },
     "Lyrics": {
@@ -2862,7 +2862,7 @@
       "ID": 173,
       "Title": "NANG DEGA TINGTHENG LUNGRALO?",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Where Will You Spend Eternity)"
     },
     "Lyrics": {
@@ -2879,7 +2879,7 @@
       "ID": 174,
       "Title": "LUNGSABO KHUANNIU KUBAM",
       "Key": "G",
-      "Time signature": "9/8",
+      "Time": "9/8",
       "Translation": "(Tenderly Pleading)"
     },
     "Lyrics": {
@@ -2896,7 +2896,7 @@
       "ID": 175,
       "Title": "KARINGBO BANG BIU-E",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Temperance Bell)"
     },
     "Lyrics": {
@@ -2912,7 +2912,7 @@
       "ID": 176,
       "Title": "A RAPIU NIU KU BAMME",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(The Master's Call)"
     },
     "Lyrics": {
@@ -2929,7 +2929,7 @@
       "ID": 177,
       "Title": "HAMI MAITU PHIU-E",
       "Key": "B",
-      "Time signature": "9/3",
+      "Time": "9/3",
       "Translation": "(Seeking the Lost)"
     },
     "Lyrics": {
@@ -2945,7 +2945,7 @@
       "ID": 178,
       "Title": "RANKHAIPIU KHUGA WANG MAJAT LO",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Come to the Saviour)"
     },
     "Lyrics": {
@@ -2961,7 +2961,7 @@
       "ID": 179,
       "Title": "CHAWANG GU TENTHIU",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(The King's Business)"
     },
     "Lyrics": {
@@ -2977,7 +2977,7 @@
       "ID": 180,
       "Title": "HAMIBO NAH YO WANGLO",
       "Key": "B",
-      "Time signature": "12/8",
+      "Time": "12/8",
       "Translation": "(Calling the Prodigal Son)"
     },
     "Lyrics": {
@@ -2993,7 +2993,7 @@
       "ID": 181,
       "Title": "WANGLO JESU KHU LAM",
       "Key": "G",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Come to Jesus)"
     },
     "Lyrics": {
@@ -3016,7 +3016,7 @@
       "ID": 182,
       "Title": "JESU TU NALUNGGA PI NGUT KHAILO ",
       "Key": "A",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Let Jesus Come into Your Heart)"
     },
     "Lyrics": {
@@ -3034,7 +3034,7 @@
       "ID": 183,
       "Title": "RANKHAIPIU TU PI NGUT KHAILO ",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Let the Blessed Saviour In)"
     },
     "Lyrics": {
@@ -3051,7 +3051,7 @@
       "ID": 184,
       "Title": "MATEN KUMJIU ",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Drifting Down)"
     },
     "Lyrics": {
@@ -3067,7 +3067,7 @@
       "ID": 185,
       "Title": "THAICHUN MALUMBO",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Oh! Why not Tonight)"
     },
     "Lyrics": {
@@ -3084,7 +3084,7 @@
       "ID": 186,
       "Title": "KARENGGA",
       "Key": "A",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(In the Garden)"
     },
     "Lyrics": {
@@ -3100,7 +3100,7 @@
       "ID": 187,
       "Title": "NAOPAOPIU NIU WANGLO CHIU KUBAM",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(The spirit and Bridegroom say Come)"
     },
     "Lyrics": {
@@ -3116,7 +3116,7 @@
       "ID": 188,
       "Title": "WIBO KARENG",
       "Key": "D",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(The Beautiful Garden)"
     },
     "Lyrics": {
@@ -3132,7 +3132,7 @@
       "ID": 189,
       "Title": "AKHUGA WANGNI HINA",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Whosoever Meaneth Me)"
     },
     "Lyrics": {
@@ -3148,7 +3148,7 @@
       "ID": 190,
       "Title": "PHUILO NANG RINGNE",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Look and Thou Shall Live!)"
     },
     "Lyrics": {
@@ -3165,7 +3165,7 @@
       "ID": 191,
       "Title": "RINGTING WIBO DUNJU-E",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Life at Best is Very Brief)"
     },
     "Lyrics": {
@@ -3182,7 +3182,7 @@
       "ID": 192,
       "Title": "SINGBENG GA RAOKHAI-E",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(The Handwriting on the Wall)"
     },
     "Lyrics": {
@@ -3199,7 +3199,7 @@
       "ID": 193,
       "Title": "NANGKHU JESU BAMLENG BAMMA?",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Have You any Room for Jesus)"
     },
     "Lyrics": {
@@ -3216,7 +3216,7 @@
       "ID": 194,
       "Title": "JESU KHU MAZUAN WANG",
       "Key": "A",
-      "Time signature": "6/9",
+      "Time": "6/9",
       "Translation": "(Only a Step to Jesus)"
     },
     "Lyrics": {
@@ -3233,7 +3233,7 @@
       "ID": 195,
       "Title": "NANG JESU NAI DEKAM RALO?",
       "Key": "E",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(What will you do with Jesus?)"
     },
     "Lyrics": {
@@ -3249,7 +3249,7 @@
       "ID": 196,
       "Title": "SUI MID MID WANG SUDE",
       "Key": "G",
-      "Time signature": "6/3",
+      "Time": "6/3",
       "Translation": "(Almost Persuaded)"
     },
     "Lyrics": {
@@ -3264,7 +3264,7 @@
       "ID": 197,
       "Title": "RANKHAIPIU WANGKHAILO",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Come Great Deliverer Come)"
     },
     "Lyrics": {
@@ -3280,7 +3280,7 @@
       "ID": 198,
       "Title": "WIJIU ATU ADAO-E",
       "Key": "B",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Welcome for Me)"
     },
     "Lyrics": {
@@ -3296,7 +3296,7 @@
       "ID": 199,
       "Title": "RAPIU I WANG-E",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Lord, I am Coming)"
     },
     "Lyrics": {
@@ -3313,7 +3313,7 @@
       "ID": 200,
       "Title": "I NIU CHAP NE",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(I Will)"
     },
     "Lyrics": {
@@ -3331,7 +3331,7 @@
       "ID": 201,
       "Title": "I KUMBO NIU",
       "Key": "E",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Just as I am)"
     },
     "Lyrics": {
@@ -3347,7 +3347,7 @@
       "ID": 202,
       "Title": "ATU NARA LULO",
       "Key": "E",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Take Me as I am)"
     },
     "Lyrics": {
@@ -3364,7 +3364,7 @@
       "ID": 203,
       "Title": "ATU KUBO CHIUYE",
       "Key": "E",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(I Hear Thy Welcome Voice)"
     },
     "Lyrics": {
@@ -3383,7 +3383,7 @@
       "ID": 204,
       "Title": "SINGCHAI TU I ZUAN WANG-E",
       "Key": "G",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(I am Coming to the Cross)"
     },
     "Lyrics": {
@@ -3400,7 +3400,7 @@
       "ID": 205,
       "Title": "ATU SAODIAK TULO",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Pass Me Not)"
     },
     "Lyrics": {
@@ -3417,7 +3417,7 @@
       "ID": 206,
       "Title": "JESU I ZUAN WANG-E",
       "Key": "A",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Jesus I Come to Thee)"
     },
     "Lyrics": {
@@ -3433,7 +3433,7 @@
       "ID": 207,
       "Title": "NAMDULO NACHUN",
       "Key": "A",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Close Thy Heart no More)"
     },
     "Lyrics": {
@@ -3450,7 +3450,7 @@
       "ID": 208,
       "Title": "DINKHAILO DINKHAILO",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Pass it On)"
     },
     "Lyrics": {
@@ -3467,7 +3467,7 @@
       "ID": 209,
       "Title": "I ZUAN WANG-E",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(I am Resolved)"
     },
     "Lyrics": {
@@ -3483,7 +3483,7 @@
       "ID": 210,
       "Title": "JESU WANGJIU",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Then Jesus Came)"
     },
     "Lyrics": {
@@ -3499,7 +3499,7 @@
       "ID": 211,
       "Title": "CHALUNGSABO RIANGNIU",
       "Key": "F",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Blest be the Tied that Binds)"
     },
     "Lyrics": {
@@ -3515,7 +3515,7 @@
       "ID": 212,
       "Title": "TINGWANG NIU ALIU LAM LIANG KHAISAI",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(If God be for Us)"
     },
     "Lyrics": {
@@ -3532,7 +3532,7 @@
       "ID": 213,
       "Title": "TINGMIK MACHANG WIBI BI",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Sweeter as Days Go By)"
     },
     "Lyrics": {
@@ -3549,7 +3549,7 @@
       "ID": 214,
       "Title": "NAGU MALUM BUIBO",
       "Key": "E",
-      "Time signature": "3/2",
+      "Time": "3/2",
       "Translation": "(Great is thy Faithfulness)"
     },
     "Lyrics": {
@@ -3565,7 +3565,7 @@
       "ID": 215,
       "Title": "THIUNIU MAKJIU TEN WANG-E",
       "Key": "G",
-      "Time signature": "3/2",
+      "Time": "3/2",
       "Translation": "(Safety Through Another Week)"
     },
     "Lyrics": {
@@ -3581,7 +3581,7 @@
       "ID": 216,
       "Title": "JESU TU MALUMBO WIDIANG",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(It's So Sweet to Trust in Jesus)"
     },
     "Lyrics": {
@@ -3598,7 +3598,7 @@
       "ID": 217,
       "Title": "TINGWANG NIU GUKHAINE",
       "Key": "D",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(God Will Take Care of You)"
     },
     "Lyrics": {
@@ -3614,7 +3614,7 @@
       "ID": 218,
       "Title": "AGU ALIAMSAO MATIP BAM",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(My Anchor Holds)"
     },
     "Lyrics": {
@@ -3630,7 +3630,7 @@
       "ID": 219,
       "Title": "JESU GU SINGCHAI HANGGA",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Beneath the Cross of Jesus)"
     },
     "Lyrics": {
@@ -3645,7 +3645,7 @@
       "ID": 220,
       "Title": "JEHOVAH ATU JULO",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Guide Me Oh! thou Great Jehovah)"
     },
     "Lyrics": {
@@ -3660,7 +3660,7 @@
       "ID": 221,
       "Title": "HE! MASANBO HIUPUINA",
       "Key": "G",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Holy Spirit Faithful Guide)"
     },
     "Lyrics": {
@@ -3675,7 +3675,7 @@
       "ID": 222,
       "Title": "NANG AGU TUDI-E",
       "Key": "B",
-      "Time signature": "9/8",
+      "Time": "9/8",
       "Translation": "(Thou Art My Rock)"
     },
     "Lyrics": {
@@ -3692,7 +3692,7 @@
       "ID": 223,
       "Title": "SUI TADNE",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Follow On)"
     },
     "Lyrics": {
@@ -3708,7 +3708,7 @@
       "ID": 224,
       "Title": "TINGWANG BEN PASHUNG GA",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(The Hollow of God's Hand)"
     },
     "Lyrics": {
@@ -3724,7 +3724,7 @@
       "ID": 225,
       "Title": "RANKHAIPIU A MPUI DINLO!",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Lead Me Saviour)"
     },
     "Lyrics": {
@@ -3740,7 +3740,7 @@
       "ID": 226,
       "Title": "ALIU BAIBAM TUDIH",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(A Shelter in the Time of Storm)"
     },
     "Lyrics": {
@@ -3757,7 +3757,7 @@
       "ID": 227,
       "Title": "ATU JUKHAI ",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(He Leadeth Me)"
     },
     "Lyrics": {
@@ -3774,7 +3774,7 @@
       "ID": 228,
       "Title": "RANKHAIPIU NIU JUKHAI GA",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Where My Saviour Leads)"
     },
     "Lyrics": {
@@ -3791,7 +3791,7 @@
       "ID": 229,
       "Title": "JESU ATU JUKHAILO",
       "Key": "B",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Jesus Saviour Pilot Me)"
     },
     "Lyrics": {
@@ -3806,7 +3806,7 @@
       "ID": 230,
       "Title": "KABENBO GA TADNE",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Walking in the Light)"
     },
     "Lyrics": {
@@ -3822,7 +3822,7 @@
       "ID": 231,
       "Title": "MILY KHUANPAO KUMJIU JULO",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Saviour Like a Shepherd Lead Us)"
     },
     "Lyrics": {
@@ -3838,7 +3838,7 @@
       "ID": 232,
       "Title": "PAKHULAM MANAHLO",
       "Key": "D",
-      "Time signature": "6/4",
+      "Time": "6/4",
       "Translation": "(Close to His Side)"
     },
     "Lyrics": {
@@ -3855,7 +3855,7 @@
       "ID": 233,
       "Title": "A MPUI SIOLO",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Lead Kindly Light)"
     },
     "Lyrics": {
@@ -3870,7 +3870,7 @@
       "ID": 234,
       "Title": "JESU ATU MAJANG BAMSAI",
       "Key": "C",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(If Jesus Goes With Me)"
     },
     "Lyrics": {
@@ -3886,7 +3886,7 @@
       "ID": 235,
       "Title": "RAPIU ATU GUKHAI PIU-E",
       "Key": "G",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(The Lord is My Shepherd)"
     },
     "Lyrics": {
@@ -3903,7 +3903,7 @@
       "ID": 236,
       "Title": "NAWANG-E A RAPIU ",
       "Key": "G",
-      "Time signature": "6/4",
+      "Time": "6/4",
       "Translation": "(Nearer My God to Thee)"
     },
     "Lyrics": {
@@ -3920,7 +3920,7 @@
       "ID": 237,
       "Title": "JESU RACHAM SISAN NI-E",
       "Key": "A",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(More About Jesus)"
     },
     "Lyrics": {
@@ -3937,7 +3937,7 @@
       "ID": 238,
       "Title": "NAKHU NAWANG-E",
       "Key": "G",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Close to Thee)"
     },
     "Lyrics": {
@@ -3953,7 +3953,7 @@
       "ID": 239,
       "Title": "I NATU LUNI PAWAN MACHANG ",
       "Key": "A",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(I Need Thee Every Hour)"
     },
     "Lyrics": {
@@ -3971,7 +3971,7 @@
       "ID": 240,
       "Title": "JESU TU I LUNI-E",
       "Key": "D",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(I'd Rather Have Jesus)"
     },
     "Lyrics": {
@@ -3988,7 +3988,7 @@
       "ID": 241,
       "Title": "I JESU KUM NI-E",
       "Key": "A",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(I would be Like Jesus)"
     },
     "Lyrics": {
@@ -4005,7 +4005,7 @@
       "ID": 242,
       "Title": "I PIKHAI KAMDE",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(I Surrender All)"
     },
     "Lyrics": {
@@ -4023,7 +4023,7 @@
       "ID": 243,
       "Title": "MAJIBO LUNG CHUN",
       "Key": "F",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(True Hearted)"
     },
     "Lyrics": {
@@ -4039,7 +4039,7 @@
       "ID": 244,
       "Title": "ATU JUWANG MANA KHAILO ",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Draw Me Nearer)"
     },
     "Lyrics": {
@@ -4056,7 +4056,7 @@
       "ID": 245,
       "Title": "HAIBO HINASE ALENG-E",
       "Key": "C",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(All This For Me)"
     },
     "Lyrics": {
@@ -4073,7 +4073,7 @@
       "ID": 246,
       "Title": "KHRISTEN WA PING SILO",
       "Key": "G",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Christian Walk Carefully)"
     },
     "Lyrics": {
@@ -4089,7 +4089,7 @@
       "ID": 247,
       "Title": "PABAM MACHANG JESU NAI",
       "Key": "D",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Anywhere With Jesus)"
     },
     "Lyrics": {
@@ -4105,7 +4105,7 @@
       "ID": 248,
       "Title": "KABEN GA TAD KHE",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Let Us Walk in the Light)"
     },
     "Lyrics": {
@@ -4122,7 +4122,7 @@
       "ID": 249,
       "Title": "KHRISTA TU KUNG SANNE",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(More Love to thee, Oh Christ!)"
     },
     "Lyrics": {
@@ -4139,7 +4139,7 @@
       "ID": 250,
       "Title": "NAWANG-E A RAPIU ",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Closer Lord to Thee)"
     },
     "Lyrics": {
@@ -4155,7 +4155,7 @@
       "ID": 251,
       "Title": "CHUNWIJIU PIMAITU",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(A Cheerful Giver)"
     },
     "Lyrics": {
@@ -4171,7 +4171,7 @@
       "ID": 252,
       "Title": "MALUMJIU PIULO",
       "Key": "F",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Trust and Obey)"
     },
     "Lyrics": {
@@ -4189,7 +4189,7 @@
       "ID": 253,
       "Title": "NACHUNBO THIULO RAPIU ",
       "Key": "F",
-      "Time signature": "9/4",
+      "Time": "9/4",
       "Translation": "(Have Time Own Way Lord)"
     },
     "Lyrics": {
@@ -4205,7 +4205,7 @@
       "ID": 254,
       "Title": "JESU KANSUNG WIBO GA",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(In the Shadow of His Wings)"
     },
     "Lyrics": {
@@ -4221,7 +4221,7 @@
       "ID": 255,
       "Title": "AHIUPUINA KUNGBO JESU ",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Jesus Beloved of My Heart)"
     },
     "Lyrics": {
@@ -4237,7 +4237,7 @@
       "ID": 256,
       "Title": "DINBO SUANG ATU LUNGSA",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(More Than Tongue Can Tell)"
     },
     "Lyrics": {
@@ -4254,7 +4254,7 @@
       "ID": 257,
       "Title": "I NATU KUNGDIANG-E RAPIU ",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(I know I Love Thee Better Lord)"
     },
     "Lyrics": {
@@ -4271,7 +4271,7 @@
       "ID": 258,
       "Title": "TINGGEN BANG SE BIULO",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Ring the Bell of Heaven)"
     },
     "Lyrics": {
@@ -4287,7 +4287,7 @@
       "ID": 259,
       "Title": "TINGWANG GU KUNGBO KALEN",
       "Key": "A",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Sweet Peace the Gift of God's Love)"
     },
     "Lyrics": {
@@ -4304,7 +4304,7 @@
       "ID": 260,
       "Title": "JESU I NATU LUNGSA",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(My Jesus I Love thee)"
     },
     "Lyrics": {
@@ -4320,7 +4320,7 @@
       "ID": 261,
       "Title": "SINGCHAI GU JUDENG PHAI",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(The Banner of the Cross)"
     },
     "Lyrics": {
@@ -4337,7 +4337,7 @@
       "ID": 262,
       "Title": "JESU ALUNGGA WANG GANIU",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Since Jesus Came Into My Heart)"
     },
     "Lyrics": {
@@ -4355,7 +4355,7 @@
       "ID": 263,
       "Title": "CHARI RENG KHUANLO",
       "Key": "D",
-      "Time signature": "2/4",
+      "Time": "2/4",
       "Translation": "(Hold the Fort)"
     },
     "Lyrics": {
@@ -4372,7 +4372,7 @@
       "ID": 264,
       "Title": "I SINGCHAI RIPHEN KHAT THIUJIU ",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(A Soldier of the Cross)"
     },
     "Lyrics": {
@@ -4389,7 +4389,7 @@
       "ID": 265,
       "Title": "CHAPLO CHAPLO JESU LENG",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Stand Up for Jesus)"
     },
     "Lyrics": {
@@ -4405,7 +4405,7 @@
       "ID": 266,
       "Title": "MALUMBO NIU NGAMNE",
       "Key": "F",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Faith is the Victory)"
     },
     "Lyrics": {
@@ -4422,7 +4422,7 @@
       "ID": 267,
       "Title": "ALIU CHAWANG RIPHEN ",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Soldiers of the King)"
     },
     "Lyrics": {
@@ -4438,7 +4438,7 @@
       "ID": 268,
       "Title": "MATIP JIU CHAP BAMLO A RAPIU GA",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Be Yet Strong in the Lord)"
     },
     "Lyrics": {
@@ -4454,7 +4454,7 @@
       "ID": 269,
       "Title": "KHRISTEN MAI KADEN BAMLO",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Christian Seek not Yet Repose)"
     },
     "Lyrics": {
@@ -4472,7 +4472,7 @@
       "ID": 270,
       "Title": "TINGWANG TADRON BAMME ",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Our God is Marching On)"
     },
     "Lyrics": {
@@ -4489,7 +4489,7 @@
       "ID": 271,
       "Title": "KAHIAMBO GA NGUT TULO",
       "Key": "B",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Yield Not to Temptation)"
     },
     "Lyrics": {
@@ -4505,7 +4505,7 @@
       "ID": 272,
       "Title": "SINGGIU KHUAN KUM",
       "Key": "G",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Murmuring Stream)"
     },
     "Lyrics": {
@@ -4522,7 +4522,7 @@
       "ID": 273,
       "Title": "TAMIUBO GANIU KABENBO ",
       "Key": "G",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Out of Darkness into the Light)"
     },
     "Lyrics": {
@@ -4540,7 +4540,7 @@
       "ID": 274,
       "Title": "CHAP BENLO",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Fall into Line)"
     },
     "Lyrics": {
@@ -4556,7 +4556,7 @@
       "ID": 275,
       "Title": "MAKE MUDSULO",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Sound the Battle Cry)"
     },
     "Lyrics": {
@@ -4572,7 +4572,7 @@
       "ID": 276,
       "Title": "KHRISTEN RIPHEN TADLO",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Christian Soldiers)"
     },
     "Lyrics": {
@@ -4589,7 +4589,7 @@
       "ID": 277,
       "Title": "DANIEL KANGMAI",
       "Key": "B",
-      "Time signature": "2/4",
+      "Time": "2/4",
       "Translation": "(Daniel's Band)"
     },
     "Lyrics": {
@@ -4606,7 +4606,7 @@
       "ID": 278,
       "Title": "MASUANG ZUANJIU TADLO",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Onward and Upward)"
     },
     "Lyrics": {
@@ -4622,7 +4622,7 @@
       "ID": 279,
       "Title": "CHARI THIU BAMME",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(The Fight is On)"
     },
     "Lyrics": {
@@ -4638,7 +4638,7 @@
       "ID": 280,
       "Title": "RENGMUN DIBOSE LEKHAILO ",
       "Key": "E",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Ye Gates Lift up Your Hands)"
     },
     "Lyrics": {
@@ -4653,7 +4653,7 @@
       "ID": 281,
       "Title": "RIPHEN MAI LUI",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(The Song of Soldier)"
     },
     "Lyrics": {
@@ -4670,7 +4670,7 @@
       "ID": 282,
       "Title": "RIPHENMAI THIURA",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(As a Volunteer)"
     },
     "Lyrics": {
@@ -4687,7 +4687,7 @@
       "ID": 283,
       "Title": "I SINGCHAI RIPHEN MA?",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Am I a Soldiers of the Cross?)"
     },
     "Lyrics": {
@@ -4704,7 +4704,7 @@
       "ID": 284,
       "Title": "LUNG CHARIUMAI KILENG BAMME",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(O Weary Heart there is a Home)"
     },
     "Lyrics": {
@@ -4721,7 +4721,7 @@
       "ID": 285,
       "Title": "JESU RONNA",
       "Key": "A",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Jesus Only)"
     },
     "Lyrics": {
@@ -4737,7 +4737,7 @@
       "ID": 286,
       "Title": "NSUAN BENBO GA WANGLO",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Joy Cometh in the Morning)"
     },
     "Lyrics": {
@@ -4754,7 +4754,7 @@
       "ID": 287,
       "Title": "LUNGMAGEN THIU BAMMAI WANGLO",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Come Ye Disconsolate)"
     },
     "Lyrics": {
@@ -4769,7 +4769,7 @@
       "ID": 288,
       "Title": "KHAT KHAT CHUN PHUI KHAILO ",
       "Key": "A",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Comfort Ye One Another)"
     },
     "Lyrics": {
@@ -4785,7 +4785,7 @@
       "ID": 289,
       "Title": "ALIU MIKNIU NGAOTANG MAKBO",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Beyond Our Sight)"
     },
     "Lyrics": {
@@ -4802,7 +4802,7 @@
       "ID": 290,
       "Title": "NAGU THOIDAM SE PARIAK CHAKLO ",
       "Key": "E",
-      "Time signature": "2/4",
+      "Time": "2/4",
       "Translation": "(Count Your Blessing)"
     },
     "Lyrics": {
@@ -4819,7 +4819,7 @@
       "ID": 291,
       "Title": "PALUNGSIAT HAI SINGCHAI SUANG DI-E",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(The Cross is not Greater Than His Grace)"
     },
     "Lyrics": {
@@ -4836,7 +4836,7 @@
       "ID": 292,
       "Title": "TADJIU TENLO",
       "Key": "G",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Go and Work)"
     },
     "Lyrics": {
@@ -4853,7 +4853,7 @@
       "ID": 293,
       "Title": "TEN SUKHE",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(To the Work)"
     },
     "Lyrics": {
@@ -4870,7 +4870,7 @@
       "ID": 294,
       "Title": "KHOMWANG MADUILO",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Blessing in the Sheaves)"
     },
     "Lyrics": {
@@ -4886,7 +4886,7 @@
       "ID": 295,
       "Title": "LADRIAT KHAIBO LIN",
       "Key": "A",
-      "Time signature": "9/8",
+      "Time": "9/8",
       "Translation": "(Seeds of Promise)"
     },
     "Lyrics": {
@@ -4902,7 +4902,7 @@
       "ID": 296,
       "Title": "MARUKLO HIUPUINA ",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Sowing to the Spirit)"
     },
     "Lyrics": {
@@ -4918,7 +4918,7 @@
       "ID": 297,
       "Title": "TENLO TING TAMIU WANGJIU SUNE",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Work for the Night is Coming)"
     },
     "Lyrics": {
@@ -4933,7 +4933,7 @@
       "ID": 298,
       "Title": "PALIUTU PUIWANGLO",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Gather them in)"
     },
     "Lyrics": {
@@ -4949,7 +4949,7 @@
       "ID": 299,
       "Title": "ANA YOH NANG DELAM BAMLO?",
       "Key": "G",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Where is My Boy Tonight?)"
     },
     "Lyrics": {
@@ -4966,7 +4966,7 @@
       "ID": 300,
       "Title": "KUAK KHAILO AGIMANAIBO ",
       "Key": "B",
-      "Time signature": "6/4",
+      "Time": "6/4",
       "Translation": "(Pardon Peace)"
     },
     "Lyrics": {
@@ -4984,7 +4984,7 @@
       "ID": 301,
       "Title": "APIRUN GA GANBIU BAM SUMA?",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Will there be Any Star?)"
     },
     "Lyrics": {
@@ -5000,7 +5000,7 @@
       "ID": 302,
       "Title": "CHABEN RUANG I TAD SURAMA?",
       "Key": "D",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Must I Go an Empty Handed)"
     },
     "Lyrics": {
@@ -5017,7 +5017,7 @@
       "ID": 303,
       "Title": "ALIU KADEN BAMGA JESU WANGSUMA?",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Will Jesus Find us Watching)"
     },
     "Lyrics": {
@@ -5034,7 +5034,7 @@
       "ID": 304,
       "Title": "SAONIU RAPIU LAM LIANGRALO?",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Who is on the Lord's Side)"
     },
     "Lyrics": {
@@ -5051,7 +5051,7 @@
       "ID": 305,
       "Title": "NAIMIK 'BIUSE THAO KHAILO ",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Let the Sunshine In)"
     },
     "Lyrics": {
@@ -5067,7 +5067,7 @@
       "ID": 306,
       "Title": "KARINGTING TAD BAMME ",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(While the Days are Going By)"
     },
     "Lyrics": {
@@ -5083,7 +5083,7 @@
       "ID": 307,
       "Title": "NABIUSE PI THAO KHAILO ",
       "Key": "B",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Let the Lower Light be Burning)"
     },
     "Lyrics": {
@@ -5099,7 +5099,7 @@
       "ID": 308,
       "Title": "SHAIRAMAI TU GUKHAILO ",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Rescue the Perishing)"
     },
     "Lyrics": {
@@ -5116,7 +5116,7 @@
       "ID": 309,
       "Title": "TEN SULO",
       "Key": "E",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Go Labour On)"
     },
     "Lyrics": {
@@ -5132,7 +5132,7 @@
       "ID": 310,
       "Title": "CHALU ATIAT SE DEKUM RALO?",
       "Key": "C",
-      "Time signature": "3/6",
+      "Time": "3/6",
       "Translation": "(What Shall be the Harvest Be?)"
     },
     "Lyrics": {
@@ -5149,7 +5149,7 @@
       "ID": 311,
       "Title": "PALIUTU KUWANGLO",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Bring Them In)"
     },
     "Lyrics": {
@@ -5165,7 +5165,7 @@
       "ID": 312,
       "Title": "PIPATLO",
       "Key": "F",
-      "Time signature": "2/4",
+      "Time": "2/4",
       "Translation": "(Give Oh! Give)"
     },
     "Lyrics": {
@@ -5181,7 +5181,7 @@
       "ID": 313,
       "Title": "WIBO CHAM THAOBEN KHAILO",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Let the Gospel Light Shine Out)"
     },
     "Lyrics": {
@@ -5198,7 +5198,7 @@
       "ID": 314,
       "Title": "ATU RANKHAI GANIU",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Since I Have Been Redeem)"
     },
     "Lyrics": {
@@ -5216,7 +5216,7 @@
       "ID": 315,
       "Title": "MALEE SE RANKHAI SULO",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Sail On Sail Home)"
     },
     "Lyrics": {
@@ -5234,7 +5234,7 @@
       "ID": 316,
       "Title": "NANGDI NAKHULAM BENSULO",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Brighten the Corner)"
     },
     "Lyrics": {
@@ -5250,7 +5250,7 @@
       "ID": 317,
       "Title": "JESU TEN CHUN WIJIU TENLO",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Joy in Serving Jesus)"
     },
     "Lyrics": {
@@ -5267,7 +5267,7 @@
       "ID": 318,
       "Title": "MALONG RIGA BAMBO SINGCHAI ",
       "Key": "B",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(The Old Rugged Cross)"
     },
     "Lyrics": {
@@ -5284,7 +5284,7 @@
       "ID": 319,
       "Title": "KHANGSIA MAI",
       "Key": "D",
-      "Time signature": "9/8",
+      "Time": "9/8",
       "Translation": "(Somebody)"
     },
     "Lyrics": {
@@ -5302,7 +5302,7 @@
       "ID": 320,
       "Title": "HAISE MALABO MPUIKI MAKGE",
       "Key": "E",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(It is not an Easy Road)"
     },
     "Lyrics": {
@@ -5318,7 +5318,7 @@
       "ID": 321,
       "Title": "JESU LENG LUNG NE",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Living for Jesus)"
     },
     "Lyrics": {
@@ -5335,7 +5335,7 @@
       "ID": 322,
       "Title": "JESU TU MALUMME",
       "Key": "A",
-      "Time signature": "6/4",
+      "Time": "6/4",
       "Translation": "(Trusting Jesus)"
     },
     "Lyrics": {
@@ -5352,7 +5352,7 @@
       "ID": 323,
       "Title": "TINGGEN WANG NAHMAI DUNG",
       "Key": "A",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Children of the Heavenly King)"
     },
     "Lyrics": {
@@ -5369,7 +5369,7 @@
       "ID": 324,
       "Title": "AKHUGA BENBO WANG-E",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Sunshine in My Soul)"
     },
     "Lyrics": {
@@ -5386,7 +5386,7 @@
       "ID": 325,
       "Title": "TINGWANG LADRIAT SE PACHANG-E",
       "Key": "B",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(I know God's Promise is True)"
     },
     "Lyrics": {
@@ -5403,7 +5403,7 @@
       "ID": 326,
       "Title": "I MALUMBO PIU TU SE-E",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(I know Whom I Have Believeth)"
     },
     "Lyrics": {
@@ -5421,7 +5421,7 @@
       "ID": 327,
       "Title": "APAO PHUNG HINA JESU NIU RUIKHAI",
       "Key": "E",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(All to Christ in Owe)"
     },
     "Lyrics": {
@@ -5439,7 +5439,7 @@
       "ID": 328,
       "Title": "I NIU SE-E A RAPIU KHUAN ",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(I know Hos Voice)"
     },
     "Lyrics": {
@@ -5455,7 +5455,7 @@
       "ID": 329,
       "Title": "NAIMIK BIUNIU ATU THAO BEN-E",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Sunshine in My Soul)"
     },
     "Lyrics": {
@@ -5473,7 +5473,7 @@
       "ID": 330,
       "Title": "MATHABO TINGMIK-E",
       "Key": "G",
-      "Time signature": "3/2",
+      "Time": "3/2",
       "Translation": "(Oh! Happy Day)"
     },
     "Lyrics": {
@@ -5490,7 +5490,7 @@
       "ID": 331,
       "Title": "MALUM MINE",
       "Key": "F",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Fully Trusting)"
     },
     "Lyrics": {
@@ -5508,7 +5508,7 @@
       "ID": 332,
       "Title": "I JESU TU CHAKA THIULU",
       "Key": "A",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(I Have Found a Friend)"
     },
     "Lyrics": {
@@ -5524,7 +5524,7 @@
       "ID": 333,
       "Title": "JESU ZAI MAKJIU KAKIHA",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Nothing But the Blood of Jesus)"
     },
     "Lyrics": {
@@ -5541,7 +5541,7 @@
       "ID": 334,
       "Title": "TASIBO RACHAM I THIUNE",
       "Key": "E",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(I Will Sing the Wondrous Story)"
     },
     "Lyrics": {
@@ -5559,7 +5559,7 @@
       "ID": 335,
       "Title": "RAPIU TINGWANG LAD GANIU CHAPLO ",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Standing on the Promises of God)"
     },
     "Lyrics": {
@@ -5577,7 +5577,7 @@
       "ID": 336,
       "Title": "NALUNG CHUN CHARIUBO HINA",
       "Key": "A",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Casting All Your Care upon Him)"
     },
     "Lyrics": {
@@ -5594,7 +5594,7 @@
       "ID": 337,
       "Title": "NAGU MALEE RAMJIU TAD BAMMA?",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Will Your Anchor Hold)"
     },
     "Lyrics": {
@@ -5611,7 +5611,7 @@
       "ID": 338,
       "Title": "DEJIU WILO JESU AGU-E",
       "Key": "D",
-      "Time signature": "9/8",
+      "Time": "9/8",
       "Translation": "(Blessed Assurance)"
     },
     "Lyrics": {
@@ -5627,7 +5627,7 @@
       "ID": 339,
       "Title": "SINGCHAI GA",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(At the Cross)"
     },
     "Lyrics": {
@@ -5644,7 +5644,7 @@
       "ID": 340,
       "Title": "ATU RANKHAIPIU ",
       "Key": "A",
-      "Time signature": "9/8",
+      "Time": "9/8",
       "Translation": "(My Redeemer)"
     },
     "Lyrics": {
@@ -5661,7 +5661,7 @@
       "ID": 341,
       "Title": "ANUAN HINA PANIU KUAK KHAI-E",
       "Key": "B",
-      "Time signature": "4/3",
+      "Time": "4/3",
       "Translation": "(He Has Taken My Sins Away)"
     },
     "Lyrics": {
@@ -5677,7 +5677,7 @@
       "ID": 342,
       "Title": "DEJIU WILO LUNGSABO KHUAN ",
       "Key": "G",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Amazing Grace How Sweet the Sweet)"
     },
     "Lyrics": {
@@ -5693,7 +5693,7 @@
       "ID": 343,
       "Title": "HAI WIBO ALENG-E",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(It is Well With My Soul)"
     },
     "Lyrics": {
@@ -5711,7 +5711,7 @@
       "ID": 344,
       "Title": "KHRISTA TUDI",
       "Key": "G",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(The Solid Rock)"
     },
     "Lyrics": {
@@ -5728,7 +5728,7 @@
       "ID": 345,
       "Title": "MAIDI HAH",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(No Not One)"
     },
     "Lyrics": {
@@ -5746,7 +5746,7 @@
       "ID": 346,
       "Title": "TINGWANG LUNGSABO BEN-E",
       "Key": "E",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(God is Love)"
     },
     "Lyrics": {
@@ -5762,7 +5762,7 @@
       "ID": 347,
       "Title": "ATU RANLUDE",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(I'm Redeemer)"
     },
     "Lyrics": {
@@ -5778,7 +5778,7 @@
       "ID": 348,
       "Title": "PALUNGSIAT SE ALENG BUIDE",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(His Grace is Sufficient for Me)"
     },
     "Lyrics": {
@@ -5795,7 +5795,7 @@
       "ID": 349,
       "Title": "MASUANG ZUANLO",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Onward Ever Onward)"
     },
     "Lyrics": {
@@ -5811,7 +5811,7 @@
       "ID": 350,
       "Title": "NUANMAI ATU RANLUDE ",
       "Key": "C",
-      "Time signature": "4/6",
+      "Time": "4/6",
       "Translation": "(Only a Sinner)"
     },
     "Lyrics": {
@@ -5828,7 +5828,7 @@
       "ID": 351,
       "Title": "I JESU TU LUNI",
       "Key": "E",
-      "Time signature": "2/2",
+      "Time": "2/2",
       "Translation": "(I need Jesus)"
     },
     "Lyrics": {
@@ -5844,7 +5844,7 @@
       "ID": 352,
       "Title": "I JESU KHU DINNE ",
       "Key": "E",
-      "Time signature": "2/2",
+      "Time": "2/2",
       "Translation": "(I must Tell Jesus)"
     },
     "Lyrics": {
@@ -5861,7 +5861,7 @@
       "ID": 353,
       "Title": "AZAN RAOKHAI BAMMA?",
       "Key": "B",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Is My Name Written There?)"
     },
     "Lyrics": {
@@ -5877,7 +5877,7 @@
       "ID": 354,
       "Title": "I CHAKY WANG-E",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Coming Home)"
     },
     "Lyrics": {
@@ -5895,7 +5895,7 @@
       "ID": 355,
       "Title": "I SUDASAI",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Where I shall Wake)"
     },
     "Lyrics": {
@@ -5912,7 +5912,7 @@
       "ID": 356,
       "Title": "KACHIA NAMDI",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(The City of Gold)"
     },
     "Lyrics": {
@@ -5928,7 +5928,7 @@
       "ID": 357,
       "Title": "DUIDISE MALAN MIDE",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(He Rolls the Sea Away)"
     },
     "Lyrics": {
@@ -5945,7 +5945,7 @@
       "ID": 358,
       "Title": "DUIDIH GENLAM SIRA",
       "Key": "G",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Beyond the Swelling Flood)"
     },
     "Lyrics": {
@@ -5962,7 +5962,7 @@
       "ID": 359,
       "Title": "PATEN TEN JIU BAMKHE",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(We'll Work Till Jesus Comes)"
     },
     "Lyrics": {
@@ -5979,7 +5979,7 @@
       "ID": 360,
       "Title": "DEJIU GA MATHA BAMRALO",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(What Must it be to be There)"
     },
     "Lyrics": {
@@ -5997,7 +5997,7 @@
       "ID": 361,
       "Title": "NAIKHAT TINGMIK WIBO THIUNE",
       "Key": "D",
-      "Time signature": "3/3",
+      "Time": "3/3",
       "Translation": "(Some Happy Day)"
     },
     "Lyrics": {
@@ -6014,7 +6014,7 @@
       "ID": 362,
       "Title": "ALIU ADAO LANNE",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(We'll Meet Each Other There)"
     },
     "Lyrics": {
@@ -6030,7 +6030,7 @@
       "ID": 363,
       "Title": "I MANING-E TINGGEN KYTU",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(The Home Over There)"
     },
     "Lyrics": {
@@ -6047,7 +6047,7 @@
       "ID": 364,
       "Title": "HE! WIBO RAM",
       "Key": "G",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Beulah Land)"
     },
     "Lyrics": {
@@ -6064,7 +6064,7 @@
       "ID": 365,
       "Title": "MAJATJIU TAD BAMME",
       "Key": "E",
-      "Time signature": "6/2",
+      "Time": "6/2",
       "Translation": "(Speeding Away)"
     },
     "Lyrics": {
@@ -6080,7 +6080,7 @@
       "ID": 366,
       "Title": "ALENG KENDIBO",
       "Key": "A",
-      "Time signature": "6/4",
+      "Time": "6/4",
       "Translation": "(Glory for Me)"
     },
     "Lyrics": {
@@ -6096,7 +6096,7 @@
       "ID": 367,
       "Title": "ALENG CHAKY",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(A Home on High)"
     },
     "Lyrics": {
@@ -6113,7 +6113,7 @@
       "ID": 368,
       "Title": "RAMNARABO CHAMDIN LAKGE",
       "Key": "B",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(We'll Never Say Goodbye)"
     },
     "Lyrics": {
@@ -6129,7 +6129,7 @@
       "ID": 369,
       "Title": "ADAONE NAIKHATRA",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(sweet By and By)"
     },
     "Lyrics": {
@@ -6145,7 +6145,7 @@
       "ID": 370,
       "Title": "CHAWANG SUANGGA WANG CHAPNE",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(We Shall Stand Before the King)"
     },
     "Lyrics": {
@@ -6161,7 +6161,7 @@
       "ID": 371,
       "Title": "I NIU PATU SINE",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(I Shall Know Him)"
     },
     "Lyrics": {
@@ -6178,7 +6178,7 @@
       "ID": 372,
       "Title": "WIJIU LUNGBAM MINE",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(The Home Land Shore)"
     },
     "Lyrics": {
@@ -6195,7 +6195,7 @@
       "ID": 373,
       "Title": "JORDAN GIUGEN GA I CHAP JIU",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(On Jordan's Stormy Bank)"
     },
     "Lyrics": {
@@ -6212,7 +6212,7 @@
       "ID": 374,
       "Title": "GUKHAIBO LUNGSIAT",
       "Key": "F",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Save By Grace)"
     },
     "Lyrics": {
@@ -6229,7 +6229,7 @@
       "ID": 375,
       "Title": "WIBIBO DIH",
       "Key": "F",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Better Land)"
     },
     "Lyrics": {
@@ -6246,7 +6246,7 @@
       "ID": 376,
       "Title": "TINGTHENG BENBO BAMME",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(The Bright for Evermore)"
     },
     "Lyrics": {
@@ -6263,7 +6263,7 @@
       "ID": 377,
       "Title": "MANING SURA GASUANG",
       "Key": "B",
-      "Time signature": "6/4",
+      "Time": "6/4",
       "Translation": "(One Sweetly Solemn Thought)"
     },
     "Lyrics": {
@@ -6280,7 +6280,7 @@
       "ID": 378,
       "Title": "MIKDUI LUANGBO SAI ARUANGBO",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Gathering After Tear)"
     },
     "Lyrics": {
@@ -6297,7 +6297,7 @@
       "ID": 379,
       "Title": "MATHAK BAM KADIH KHAT BAMME",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(There is a Paradise of Rest)"
     },
     "Lyrics": {
@@ -6314,7 +6314,7 @@
       "ID": 380,
       "Title": "ADAO SUMA SINGGIU GENLAM",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Shall We Gather at the River)"
     },
     "Lyrics": {
@@ -6332,7 +6332,7 @@
       "ID": 381,
       "Title": "CHARI NGAMNE",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Triumph By and By)"
     },
     "Lyrics": {
@@ -6348,7 +6348,7 @@
       "ID": 382,
       "Title": "TAMIUBO BAMLAKGE",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(There Will be no Dark Valley)"
     },
     "Lyrics": {
@@ -6365,7 +6365,7 @@
       "ID": 383,
       "Title": "MARI PHUILO ",
       "Key": "G",
-      "Time signature": "9/3",
+      "Time": "9/3",
       "Translation": "(Looking this Way)"
     },
     "Lyrics": {
@@ -6383,7 +6383,7 @@
       "ID": 384,
       "Title": "JORDAN GENLAM",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Over Jordan)"
     },
     "Lyrics": {
@@ -6400,7 +6400,7 @@
       "ID": 385,
       "Title": "KHRISTEN MAI MANGWI",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(The Christian Good Night)"
     },
     "Lyrics": {
@@ -6418,7 +6418,7 @@
       "ID": 386,
       "Title": "NANG AKA KUNGBO",
       "Key": "E",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(What a Friend Thou Art to Me)"
     },
     "Lyrics": {
@@ -6434,7 +6434,7 @@
       "ID": 387,
       "Title": "KARIAK TINGKAI WIBO RAMGA",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(The Summer Land)"
     },
     "Lyrics": {
@@ -6450,7 +6450,7 @@
       "ID": 388,
       "Title": "CHUNWIBO NAI CHUNSABO GENLAM",
       "Key": "A",
-      "Time signature": "2/3",
+      "Time": "2/3",
       "Translation": "(Beyond the Smiling and the Weeping)"
     },
     "Lyrics": {
@@ -6468,7 +6468,7 @@
       "ID": 389,
       "Title": "ALIU TINGGEN WANG TANG SAI",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(When We All Get to Heaven)"
     },
     "Lyrics": {
@@ -6485,7 +6485,7 @@
       "ID": 390,
       "Title": "AKY WANGTANG SAI",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(When I Get Home)"
     },
     "Lyrics": {
@@ -6501,7 +6501,7 @@
       "ID": 391,
       "Title": "JESU NIU SUNDAO SUNE",
       "Key": "F",
-      "Time signature": "6/4",
+      "Time": "6/4",
       "Translation": "(Jesus Will Welcome)"
     },
     "Lyrics": {
@@ -6517,7 +6517,7 @@
       "ID": 392,
       "Title": "WIBO RAM",
       "Key": "A",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Beautiful Isle)"
     },
     "Lyrics": {
@@ -6533,7 +6533,7 @@
       "ID": 393,
       "Title": "I CHAWANG GU THIUNE",
       "Key": "A",
-      "Time signature": "⚪",
+      "Time": "⚪",
       "Translation": "(I Belong to the King)"
     },
     "Lyrics": {
@@ -6549,7 +6549,7 @@
       "ID": 394,
       "Title": "PABAM KENGJIU BAMBO KYSE",
       "Key": "F",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(A House of Many Mansions)"
     },
     "Lyrics": {
@@ -6565,7 +6565,7 @@
       "ID": 395,
       "Title": "SINGCHAI MPUI NIU TINGGEN JUKHAI ",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(The Way of the Cross Leads Home)"
     },
     "Lyrics": {
@@ -6581,7 +6581,7 @@
       "ID": 396,
       "Title": "TINGGEN KYGA LUNGNE",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Home to the Land Above)"
     },
     "Lyrics": {
@@ -6597,7 +6597,7 @@
       "ID": 397,
       "Title": "SIGA RAMNA LANLAK SUMA?",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Will the circle be Unbroken)"
     },
     "Lyrics": {
@@ -6615,7 +6615,7 @@
       "ID": 398,
       "Title": "NAKHUGA NAH WANG",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Near to the Heart)"
     },
     "Lyrics": {
@@ -6631,7 +6631,7 @@
       "ID": 399,
       "Title": "TINGGEN KABENBO",
       "Key": "C",
-      "Time signature": "9/8",
+      "Time": "9/8",
       "Translation": "(Heavenly Sunlight)"
     },
     "Lyrics": {
@@ -6647,7 +6647,7 @@
       "ID": 400,
       "Title": "KHAM LE BAM GA",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Where the Gate Swings)"
     },
     "Lyrics": {
@@ -6664,7 +6664,7 @@
       "ID": 401,
       "Title": "CHAKY LAM WANGBO GA",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(When I Walk up the Street of Home)"
     },
     "Lyrics": {
@@ -6680,7 +6680,7 @@
       "ID": 402,
       "Title": "SIGA TAZAN KUBO RONGGA",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(When the Roll is Called up)"
     },
     "Lyrics": {
@@ -6696,7 +6696,7 @@
       "ID": 403,
       "Title": "DUIPUI BUINIANG SIKAM LAKBO KUM",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Numberless as the Stands of the Sea)"
     },
     "Lyrics": {
@@ -6713,7 +6713,7 @@
       "ID": 404,
       "Title": "ADAO JIU MATHAK NE",
       "Key": "G",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(We Shall Meet and Rest)"
     },
     "Lyrics": {
@@ -6729,7 +6729,7 @@
       "ID": 405,
       "Title": "JERUSALEM AKY WIBO",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Jerusalem My Happy Home)"
     },
     "Lyrics": {
@@ -6746,7 +6746,7 @@
       "ID": 406,
       "Title": "CHUN TAMIUBO HA-E",
       "Key": "E",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(No Night There)"
     },
     "Lyrics": {
@@ -6763,7 +6763,7 @@
       "ID": 407,
       "Title": "LUNGSAMAI BENJIA KUBAM",
       "Key": "D",
-      "Time signature": "6/4",
+      "Time": "6/4",
       "Translation": "(Beautiful Beckoning Hands)"
     },
     "Lyrics": {
@@ -6781,7 +6781,7 @@
       "ID": 408,
       "Title": "PALIU CHALUI KASAN THIU-E",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(They Sing a New Song)"
     },
     "Lyrics": {
@@ -6797,7 +6797,7 @@
       "ID": 409,
       "Title": "MILYPOI ZAI GA KHIULO",
       "Key": "E",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Washed in the Blood of the Lamb)"
     },
     "Lyrics": {
@@ -6815,7 +6815,7 @@
       "ID": 410,
       "Title": "SANG SANG MOI MOI",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Ten Thousand Times Ten Thousand)"
     },
     "Lyrics": {
@@ -6831,7 +6831,7 @@
       "ID": 411,
       "Title": "WIBO RAM GASE WANG BAM MINE",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Dwelling in Beulahland)"
     },
     "Lyrics": {
@@ -6848,7 +6848,7 @@
       "ID": 412,
       "Title": "TADUI MALIAM MINE",
       "Key": "E",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(The Tied is Flowing Out)"
     },
     "Lyrics": {
@@ -6865,7 +6865,7 @@
       "ID": 413,
       "Title": "TINGGEN KADIH KHUAN BAM BOSE",
       "Key": "G",
-      "Time signature": "9/8",
+      "Time": "9/8",
       "Translation": "(Only Waiting Till the Shadow)"
     },
     "Lyrics": {
@@ -6881,7 +6881,7 @@
       "ID": 414,
       "Title": "CHARIUMAI LENG MATHAK BAM",
       "Key": "C",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(There is a Rest for the Weary)"
     },
     "Lyrics": {
@@ -6897,7 +6897,7 @@
       "ID": 415,
       "Title": "KUNGBO KACHIA",
       "Key": "E",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Jewels)"
     },
     "Lyrics": {
@@ -6913,7 +6913,7 @@
       "ID": 416,
       "Title": "JESU AGU",
       "Key": "E",
-      "Time signature": "6/2",
+      "Time": "6/2",
       "Translation": "(Jesus is Mine)"
     },
     "Lyrics": {
@@ -6929,7 +6929,7 @@
       "ID": 417,
       "Title": "GREENLAND KABUN LUANG GANIU",
       "Key": "F",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(From Greenland Icy Mountain)"
     },
     "Lyrics": {
@@ -6945,7 +6945,7 @@
       "ID": 418,
       "Title": "JESU NIU KABENBO THAOLO CHIU DIN",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Jesus Bids us Shine)"
     },
     "Lyrics": {
@@ -6960,7 +6960,7 @@
       "ID": 419,
       "Title": "JESU NIU RANKHAI",
       "Key": "G",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Jesus Saves)"
     },
     "Lyrics": {
@@ -6976,7 +6976,7 @@
       "ID": 420,
       "Title": "KUNGBO LIN MARUK LO",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Sowing the Precious Seeds)"
     },
     "Lyrics": {
@@ -6992,7 +6992,7 @@
       "ID": 421,
       "Title": "THAOKHAILO KABENBO",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Send the Light)"
     },
     "Lyrics": {
@@ -7009,7 +7009,7 @@
       "ID": 422,
       "Title": "JESU NIU MAWANGNE",
       "Key": "E",
-      "Time signature": "2/4",
+      "Time": "2/4",
       "Translation": "(Jesus Shall Reign)"
     },
     "Lyrics": {
@@ -7025,7 +7025,7 @@
       "ID": 423,
       "Title": "KABENBO PIKIULO",
       "Key": "G",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Send the Gospel Light)"
     },
     "Lyrics": {
@@ -7041,7 +7041,7 @@
       "ID": 424,
       "Title": "CHALU GERA KU BAMME ",
       "Key": "A",
-      "Time signature": "3/2",
+      "Time": "3/2",
       "Translation": "(A Call for Reapers)"
     },
     "Lyrics": {
@@ -7057,7 +7057,7 @@
       "ID": 425,
       "Title": "KHRISTEN MAI ALIU MAI HINA",
       "Key": "c",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(The Endeavour Band)"
     },
     "Lyrics": {
@@ -7073,7 +7073,7 @@
       "ID": 426,
       "Title": "KHRISTA PHUMLING LENG",
       "Key": "D",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(For Christ and the Church)"
     },
     "Lyrics": {
@@ -7090,7 +7090,7 @@
       "ID": 427,
       "Title": "NAIMIK BIUNIU BENBOGA TADLO",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Walking in the Sunshine)"
     },
     "Lyrics": {
@@ -7106,7 +7106,7 @@
       "ID": 428,
       "Title": "MASUANG ZUANKHE CHARIPI LAD PHUNGJIU",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Endeavour's Marching Song)"
     },
     "Lyrics": {
@@ -7123,7 +7123,7 @@
       "ID": 429,
       "Title": "KHRISTA TU MANING MADIRA",
       "Key": "F",
-      "Time signature": "2/4",
+      "Time": "2/4",
       "Translation": "(Loyalty to Church)"
     },
     "Lyrics": {
@@ -7139,7 +7139,7 @@
       "ID": 430,
       "Title": "MASUANG ZUANLO CHABONKIN MAI",
       "Key": "D",
-      "Time signature": "6/4",
+      "Time": "6/4",
       "Translation": "(Onward Oh! Junior Endeavour)"
     },
     "Lyrics": {
@@ -7156,7 +7156,7 @@
       "ID": 431,
       "Title": "ALIU KHRISTEN MAI",
       "Key": "E",
-      "Time signature": "12/8",
+      "Time": "12/8",
       "Translation": "(Our Christian Bond)"
     },
     "Lyrics": {
@@ -7172,7 +7172,7 @@
       "ID": 432,
       "Title": "KABENBO NAH DUNG KUMJIU",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Children of the Light)"
     },
     "Lyrics": {
@@ -7188,7 +7188,7 @@
       "ID": 433,
       "Title": "APUI GU BIBLE ",
       "Key": "B",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(My Mother's Bible)"
     },
     "Lyrics": {
@@ -7204,7 +7204,7 @@
       "ID": 434,
       "Title": "APUI RATHOI",
       "Key": "D",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(My Mother's Prayer)"
     },
     "Lyrics": {
@@ -7221,7 +7221,7 @@
       "ID": 435,
       "Title": "APUI KHUGA PAOTANG KHAILO",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Tell Mother I Will be There)"
     },
     "Lyrics": {
@@ -7238,7 +7238,7 @@
       "ID": 436,
       "Title": "ALIU PUI PIU GU MALUMDI",
       "Key": "A",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Faith of Our Fathers)"
     },
     "Lyrics": {
@@ -7254,7 +7254,7 @@
       "ID": 437,
       "Title": "PAWAN TADBO KUM ALIU TAD",
       "Key": "A",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Rolling on the Wheels of Time)"
     },
     "Lyrics": {
@@ -7271,7 +7271,7 @@
       "ID": 438,
       "Title": "TAKUM KASAN",
       "Key": "A",
-      "Time signature": "⚪",
+      "Time": "⚪",
       "Translation": "(New Year)"
     },
     "Lyrics": {
@@ -7288,7 +7288,7 @@
       "ID": 439,
       "Title": "TINGWANG LUNGSA",
       "Key": "⚪",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(The Love of God)"
     },
     "Lyrics": {
@@ -7304,7 +7304,7 @@
       "ID": 440,
       "Title": "CHAKEN HINAGU AGUN KHRISTA ",
       "Key": "E",
-      "Time signature": "3/4",
+      "Time": "3/4",
       "Translation": "(Christ the Hope of Ages)"
     },
     "Lyrics": {
@@ -7320,7 +7320,7 @@
       "ID": 441,
       "Title": "RANKHAIBO MALEE SE JESU",
       "Key": "G",
-      "Time signature": "4/4",
+      "Time": "4/4",
       "Translation": "(Christ is the Pilot)"
     },
     "Lyrics": {
@@ -7337,7 +7337,7 @@
       "ID": 442,
       "Title": "MASANBO GA LUNGLO",
       "Key": "F",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Take Time to be Holy)"
     },
     "Lyrics": {
@@ -7353,7 +7353,7 @@
       "ID": 443,
       "Title": "MAJIJIU SAOMAILO",
       "Key": "C",
-      "Time signature": "6/8",
+      "Time": "6/8",
       "Translation": "(Peace be Still)"
     },
     "Lyrics": {
@@ -7369,7 +7369,7 @@
       "ID": 444,
       "Title": "CHAMAI SANG SANG",
       "Key": "G",
-      "Time signature": "2/2",
+      "Time": "2/2",
       "Translation": "(Oh! For a Thousand Tongues)"
     },
     "Lyrics": {
@@ -7385,7 +7385,7 @@
       "ID": 445,
       "Title": "PALIU NIU KACHIA BANG BIU DASAI",
       "Key": "F",
-      "Time signature": "⚪",
+      "Time": "⚪",
       "Translation": "(When they Ring the Golden Bells)"
     },
     "Lyrics": {
@@ -7401,7 +7401,7 @@
       "ID": 446,
       "Title": "KARINGBO KALEN",
       "Key": "⚪",
-      "Time signature": "⚪",
+      "Time": "⚪",
       "Translation": "(A Living Sacrifice)"
     },
     "Lyrics": {
@@ -7418,7 +7418,7 @@
       "ID": 447,
       "Title": "AGIMANAIBO KYKHUN",
       "Key": "⚪",
-      "Time signature": "⚪",
+      "Time": "⚪",
       "Translation": "(Family of Peace)"
     },
     "Lyrics": {
@@ -7435,7 +7435,7 @@
       "ID": 448,
       "Title": "JESU JERICHO KENNE",
       "Key": "E",
-      "Time signature": "⚪",
+      "Time": "⚪",
       "Translation": "(Jesus Passed Through Jericho)"
     },
     "Lyrics": {

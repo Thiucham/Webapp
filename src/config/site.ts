@@ -1,3 +1,4 @@
+
 export const SITE_CONFIG = {
   name: "Thiucham",
   description:
@@ -9,6 +10,7 @@ export const SITE_CONFIG = {
     "Liangmai Hymnal",
     "Liangmai Gospel Lyrics",
   ],
+  themeColor: "#ffffff",
   manifestPath: "/Webapp/manifest.webmanifest",
   icon192Path: "/Webapp/icons/icon-192.png",
 } as const;
