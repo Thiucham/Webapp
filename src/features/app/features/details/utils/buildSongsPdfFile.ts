@@ -1,4 +1,3 @@
-
 import { jsPDF } from "jspdf";
 
 function drawPageFooter(
@@ -17,12 +16,7 @@ function drawPageFooter(
   // Footer divider
   doc.setDrawColor(225);
   doc.setLineWidth(0.2);
-  doc.line(
-    margin,
-    footerY - 5,
-    pageWidth - margin,
-    footerY - 5,
-  );
+  doc.line(margin, footerY - 5, pageWidth - margin, footerY - 5);
 
   // Footer label
   doc.setFont("helvetica", "normal");
@@ -34,12 +28,7 @@ function drawPageFooter(
 
   // Footer link
   doc.setTextColor(37, 99, 235);
-  doc.textWithLink(
-    url,
-    margin + labelWidth,
-    footerY,
-    { url },
-  );
+  doc.textWithLink(url, margin + labelWidth, footerY, { url });
 }
 
 export function buildSongsPdfFile(
@@ -48,9 +37,7 @@ export function buildSongsPdfFile(
   groupName: string = "Shortlisted",
 ): File | null {
   if (!Array.isArray(songs) || songs.length === 0) {
-    console.warn(
-      "buildSongsPdfFile: Expected a non-empty array of songs.",
-    );
+    console.warn("buildSongsPdfFile: Expected a non-empty array of songs.");
     return null;
   }
 
@@ -107,19 +94,9 @@ export function buildSongsPdfFile(
 
     let y = topMargin;
 
-    const {
-      Header = {},
-      Lyrics = {},
-      Category = "",
-    } = song;
+    const { Header = {}, Lyrics = {}, Category = "" } = song;
 
-    const {
-      ID,
-      Title,
-      Key,
-      Time,
-      Translation,
-    } = Header;
+    const { ID, Title, Key, Time, Translation } = Header;
 
     // --------------------------------------------------
     // 1. Song ID and Category
@@ -176,19 +153,14 @@ export function buildSongsPdfFile(
 
       doc.text(translationLines, margin, y);
 
-      y +=
-        translationLines.length * translationLineHeight +
-        4;
+      y += translationLines.length * translationLineHeight + 4;
     }
 
     // --------------------------------------------------
     // 4. Key and Time Signature
     // --------------------------------------------------
 
-    const musicInfo = [
-      Time ? `Time: ${Time}` : "",
-      Key ? `Key: ${Key}` : "",
-    ]
+    const musicInfo = [Time ? `Time: ${Time}` : "", Key ? `Key: ${Key}` : ""]
       .filter(Boolean)
       .join("     •     ");
 
@@ -198,26 +170,14 @@ export function buildSongsPdfFile(
       // Soft background panel
       doc.setFillColor(245, 247, 250);
 
-      doc.roundedRect(
-        margin,
-        y - 5,
-        maxTextWidth,
-        stripHeight,
-        2,
-        2,
-        "F",
-      );
+      doc.roundedRect(margin, y - 5, maxTextWidth, stripHeight, 2, 2, "F");
 
       // Neutral text
       doc.setFont("helvetica", "bold");
       doc.setFontSize(musicFontSize);
       doc.setTextColor(55, 55, 55);
 
-      doc.text(
-        musicInfo,
-        margin + 4,
-        y + 2,
-      );
+      doc.text(musicInfo, margin + 4, y + 2);
 
       y += stripHeight + 6;
     }
@@ -229,12 +189,7 @@ export function buildSongsPdfFile(
     doc.setDrawColor(200, 205, 215);
     doc.setLineWidth(0.4);
 
-    doc.line(
-      margin,
-      y,
-      pageWidth - margin,
-      y,
-    );
+    doc.line(margin, y, pageWidth - margin, y);
 
     // Space before lyrics
     y += 11;
@@ -244,14 +199,7 @@ export function buildSongsPdfFile(
     // --------------------------------------------------
 
     const startNewLyricPage = () => {
-      drawPageFooter(
-        doc,
-        pageWidth,
-        pageHeight,
-        margin,
-        ID,
-        collection,
-      );
+      drawPageFooter(doc, pageWidth, pageHeight, margin, ID, collection);
 
       doc.addPage();
 
@@ -290,12 +238,10 @@ export function buildSongsPdfFile(
       const firstLine = verseParts[0]?.trim() || "";
 
       // Recognize verse headings
-      const isVerseHeading =
-        /^--\s*V\d+\s*--$/i.test(firstLine);
+      const isVerseHeading = /^--\s*V\d+\s*--$/i.test(firstLine);
 
       // Recognize chorus headings
-      const isChorusHeading =
-        /^\(?\s*chorus\s*\)?$/i.test(firstLine);
+      const isChorusHeading = /^\(?\s*chorus\s*\)?$/i.test(firstLine);
 
       let bodyText = verseText;
 
@@ -304,18 +250,13 @@ export function buildSongsPdfFile(
       // --------------------------------------------------
 
       if (isVerseHeading || isChorusHeading) {
-        if (
-          y + headingLineHeight + lyricLineHeight >
-          bottomLimit
-        ) {
+        if (y + headingLineHeight + lyricLineHeight > bottomLimit) {
           startNewLyricPage();
         }
 
         const cleanLabel = isChorusHeading
           ? "CHORUS"
-          : firstLine
-              .replace(/^--\s*|\s*--$/g, "")
-              .toUpperCase();
+          : firstLine.replace(/^--\s*|\s*--$/g, "").toUpperCase();
 
         doc.setFont("helvetica", "bold");
         doc.setFontSize(headingFontSize);
@@ -328,10 +269,7 @@ export function buildSongsPdfFile(
         // Space after heading
         y += headingLineHeight;
 
-        bodyText = verseParts
-          .slice(1)
-          .join("\n")
-          .trim();
+        bodyText = verseParts.slice(1).join("\n").trim();
       }
 
       if (!bodyText.trim()) {
@@ -347,10 +285,7 @@ export function buildSongsPdfFile(
       doc.setFontSize(lyricFontSize);
       doc.setTextColor(30, 30, 30);
 
-      const lines = doc.splitTextToSize(
-        bodyText,
-        maxTextWidth,
-      );
+      const lines = doc.splitTextToSize(bodyText, maxTextWidth);
 
       // Print line by line
       lines.forEach((line: string) => {
@@ -376,14 +311,7 @@ export function buildSongsPdfFile(
     // 7. Final footer
     // --------------------------------------------------
 
-    drawPageFooter(
-      doc,
-      pageWidth,
-      pageHeight,
-      margin,
-      ID,
-      collection,
-    );
+    drawPageFooter(doc, pageWidth, pageHeight, margin, ID, collection);
   });
 
   // --------------------------------------------------
@@ -392,14 +320,10 @@ export function buildSongsPdfFile(
 
   const fileName =
     songs.length === 1
-      ? `${songs[0].Header?.ID ?? "item"}.${(
-          songs[0].Header?.Title || "song"
-        )
+      ? `${songs[0].Header?.ID ?? "item"}.${(songs[0].Header?.Title || "song")
           .replace(/ /g, "_")
           .slice(0, 12)}${
-          songs[0].Header?.Title?.length > 12
-            ? "..."
-            : ""
+          songs[0].Header?.Title?.length > 12 ? "..." : ""
         } (${collection}).pdf`
       : `${songs.length}_${groupName} (${collection}).pdf`;
 
@@ -409,9 +333,5 @@ export function buildSongsPdfFile(
 
   const pdfBlob = doc.output("blob");
 
-  return new File(
-    [pdfBlob],
-    fileName,
-    { type: "application/pdf" },
-  );
+  return new File([pdfBlob], fileName, { type: "application/pdf" });
 }

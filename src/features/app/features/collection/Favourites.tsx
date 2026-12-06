@@ -16,12 +16,11 @@ export default function Favourites({ songs, collection }: FavouritesProps) {
   if (favouriteHeaders.length === 0) {
     return (
       <div className="py-8 text-center text-sm text-gray-500">
-          <h2>No favourites yet</h2>
-          <p>
-            You have no favourite songs in this{" "}
-            <strong>{collection}</strong>.
-          </p>
-        </div>
+        <h2>No favourites yet</h2>
+        <p>
+          You have no favourite songs in this <strong>{collection}</strong>.
+        </p>
+      </div>
     );
   }
 

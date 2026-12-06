@@ -63,11 +63,11 @@ const collections = [
 
 export default function PublisherPrefaces() {
   return (
-    <main className="min-h-screen bg-bg text-ink font-sans">
-      <div className="mx-auto max-w-reading px-4 py-10 sm:px-6 sm:py-14 space-y-10">
+    <main className="bg-bg text-ink min-h-screen font-sans">
+      <div className="max-w-reading mx-auto space-y-10 px-4 py-10 sm:px-6 sm:py-14">
         {/* Header & Quick-Jump Navigation */}
-        <header className="space-y-4 border-b border-border pb-6">
-          <span className="inline-block rounded-pill bg-accent/15 px-3 py-1 text-caption font-medium uppercase tracking-wider text-ink">
+        <header className="border-border space-y-4 border-b pb-6">
+          <span className="rounded-pill bg-accent/15 text-caption font-medium text-ink inline-block px-3 py-1 tracking-wider uppercase">
             Publisher Notes
           </span>
           <div className="space-y-1.5">
@@ -80,12 +80,15 @@ export default function PublisherPrefaces() {
             </p>
           </div>
 
-          <nav aria-label="Jump to collection preface" className="flex flex-wrap gap-2 pt-1">
+          <nav
+            aria-label="Jump to collection preface"
+            className="flex flex-wrap gap-2 pt-1"
+          >
             {collections.map((item) => (
               <a
                 key={item.id}
                 href={`#${item.id}`}
-                className="rounded-pill border border-border bg-surface px-3.5 py-1.5 text-small font-medium text-ink hover:bg-surface-hover transition-colors duration-150 ease-snappy"
+                className="rounded-pill border-border bg-surface text-small font-medium text-ink hover:bg-surface-hover ease-snappy border px-3.5 py-1.5 transition-colors duration-150"
               >
                 {item.title}
               </a>
@@ -99,31 +102,31 @@ export default function PublisherPrefaces() {
             <article
               key={item.id}
               id={item.id}
-              className="scroll-mt-6 rounded-card border border-border bg-surface p-6 sm:p-8 shadow-card space-y-5"
+              className="rounded-card border-border bg-surface shadow-card scroll-mt-6 space-y-5 border p-6 sm:p-8"
             >
               {/* Collection Title & Edition */}
-              <header className="flex flex-wrap items-baseline justify-between gap-2 border-b border-border pb-4">
+              <header className="border-border flex flex-wrap items-baseline justify-between gap-2 border-b pb-4">
                 <div>
                   <h2 className="text-h2 text-ink">{item.title}</h2>
-                  <p className="mt-1 text-caption font-semibold uppercase tracking-wider text-brand">
+                  <p className="text-caption text-brand mt-1 font-semibold tracking-wider uppercase">
                     {item.heading}
                   </p>
                 </div>
-                <span className="rounded-pill border border-border bg-bg px-3 py-1 text-caption font-medium text-ink-muted">
+                <span className="rounded-pill border-border bg-bg text-caption font-medium text-ink-muted border px-3 py-1">
                   {item.edition}
                 </span>
               </header>
 
               {/* Body Paragraphs */}
-              <div className="space-y-4 text-body leading-relaxed text-ink-muted">
+              <div className="text-body text-ink-muted space-y-4 leading-relaxed">
                 {item.paragraphs.map((paragraph, index) => (
                   <p key={index}>{paragraph}</p>
                 ))}
               </div>
 
               {/* Publisher Signatory Block */}
-              <footer className="border-l-2 border-accent pl-4 pt-1 text-small">
-                <p className="font-semibold text-ink">
+              <footer className="border-accent text-small border-l-2 pt-1 pl-4">
+                <p className="text-ink font-semibold">
                   — {item.signatory.name}
                 </p>
                 <p className="text-ink-muted">{item.signatory.role}</p>
@@ -136,7 +139,7 @@ export default function PublisherPrefaces() {
         </div>
 
         {/* Copyright & Links Footer */}
-        <footer className="rounded-card border border-border bg-surface p-6 text-center space-y-4">
+        <footer className="rounded-card border-border bg-surface space-y-4 border p-6 text-center">
           <p className="text-small text-ink-muted">
             © Liangmai Christian Literature Society (Manipur &amp; Nagaland)
           </p>
@@ -146,7 +149,7 @@ export default function PublisherPrefaces() {
               href="https://sites.google.com/view/thiucham/We-Love-Your-Review"
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center justify-center rounded-pill bg-brand px-5 py-2.5 text-h6 text-brand-ink hover:bg-brand-hover transition-colors duration-200 ease-snappy"
+              className="rounded-pill bg-brand text-h6 text-brand-ink hover:bg-brand-hover ease-snappy inline-flex items-center justify-center px-5 py-2.5 transition-colors duration-200"
             >
               Leave a Review
             </a>
@@ -155,7 +158,7 @@ export default function PublisherPrefaces() {
               href="https://raw.githubusercontent.com/"
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center justify-center rounded-pill border border-border bg-bg px-5 py-2.5 text-h6 text-ink hover:bg-surface-hover transition-colors duration-200 ease-snappy"
+              className="rounded-pill border-border bg-bg text-h6 text-ink hover:bg-surface-hover ease-snappy inline-flex items-center justify-center border px-5 py-2.5 transition-colors duration-200"
             >
               Technical Specs
             </a>

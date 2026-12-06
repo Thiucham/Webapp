@@ -18,17 +18,11 @@ export default function Tools() {
   }
 
   return (
-    <ScreenBackDrop onClose={() => navigate(-1)}
-    >
-      <div
-        className="absolute top-30 max-w-md max-h-[calc(100dvh-7.5rem)] flex-col gap-1 overflow-y-auto overscroll-contain border-y border-[#e6b048]/40 bg-[#f8f7f2] p-4"
-      >
-        <div className="flex items-start justify-between gap-3 pb-3"
-        >
+    <ScreenBackDrop onClose={() => navigate(-1)}>
+      <div className="absolute top-30 max-h-[calc(100dvh-7.5rem)] max-w-md flex-col gap-1 overflow-y-auto overscroll-contain border-y border-[#e6b048]/40 bg-[#f8f7f2] p-4">
+        <div className="flex items-start justify-between gap-3 pb-3">
           <div>
-            <p className="text-xs text-gray-500">
-            {collection}
-            </p>
+            <p className="text-xs text-gray-500">{collection}</p>
             <h2 className="text-2xl font-semibold">
               {songId}. {title}
             </h2>
@@ -38,19 +32,17 @@ export default function Tools() {
             type="button"
             onClick={() => navigate(-1)}
             aria-label="Close tools"
-            className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-pill border border-border bg-bg hover:bg-surface-hover transition-colors"
+            className="rounded-pill border-border bg-bg hover:bg-surface-hover flex h-8 w-8 cursor-pointer items-center justify-center border transition-colors"
           >
             ✕
           </button>
         </div>
 
         <div className="flex flex-col gap-2">
-
-
           <button
             type="button"
             onClick={() => goToTool("Presentation")}
-            className="flex w-full cursor-pointer items-center justify-between rounded-card border border-border bg-bg px-4 py-3 text-left text-body font-medium text-ink hover:bg-surface-hover transition-colors"
+            className="rounded-card border-border bg-bg text-body font-medium text-ink hover:bg-surface-hover flex w-full cursor-pointer items-center justify-between border px-4 py-3 text-left transition-colors"
           >
             <span>Presentation</span>
             <span className="text-gray-500">→</span>
@@ -61,7 +53,7 @@ export default function Tools() {
               type="button"
               aria-expanded={isShareOpen}
               onClick={() => setIsShareOpen((prev) => !prev)}
-              className="flex w-full cursor-pointer items-center justify-between rounded-card border border-border bg-bg px-4 py-3 text-left text-body font-medium text-ink hover:bg-surface-hover transition-colors"
+              className="rounded-card border-border bg-bg text-body font-medium text-ink hover:bg-surface-hover flex w-full cursor-pointer items-center justify-between border px-4 py-3 text-left transition-colors"
             >
               <span>Share</span>
               <span className="text-gray-500">{isShareOpen ? "−" : "+"}</span>

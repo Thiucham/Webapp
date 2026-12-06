@@ -14,30 +14,33 @@ export default function HeaderList({ groups = {} }: HeaderListProps) {
   }
 
   return (
-  <div className="mx-auto flex w-full flex-col gap-4 p-4">
-    {Object.entries(groups).map(([group, headers]) => {
-      const isOpen = openGroup === group;
+    <div className="mx-auto flex w-full flex-col gap-4 p-4">
+      {Object.entries(groups).map(([group, headers]) => {
+        const isOpen = openGroup === group;
 
-      return (
-        <section key={group}>
-          <button
-            type="button"
-            onClick={() => toggleGroup(group)}
-            className="flex w-full cursor-pointer  border-b border-gray-300 py-2 text-left hover:bg-gray-100"
-          >
-            <h3 className="text-lg font-semibold">
-              {group} <span className="text-sm text-gray-500">({headers.length})</span>
-            </h3>
-          </button>
+        return (
+          <section key={group}>
+            <button
+              type="button"
+              onClick={() => toggleGroup(group)}
+              className="flex w-full cursor-pointer border-b border-gray-200 py-2 text-left hover:bg-gray-100"
+            >
+              <h3 className="text-lg font-semibold">
+                {group}{" "}
+                <span className="text-sm text-gray-500">
+                  ({headers.length})
+                </span>
+              </h3>
+            </button>
 
-          {isOpen && (
-            <div className="pt-2">
-              <List headers={headers} />
-            </div>
-          )}
-        </section>
-      );
-    })}
-  </div>
-);
+            {isOpen && (
+              <div className="pt-2">
+                <List headers={headers} />
+              </div>
+            )}
+          </section>
+        );
+      })}
+    </div>
+  );
 }

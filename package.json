@@ -5,12 +5,12 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "react-router dev",
-    "build": "react-router build && cp build/client/index.html build/client/404.html",
-    "preview": "vite preview --outDir build/client --base /Webapp/",
-    "typecheck": "react-router typegen && tsc",
-    "format": "prettier --write src"
-  },
+  "dev": "react-router dev",
+  "build": "react-router build && cp build/client/index.html build/client/404.html",
+  "preview": "vite preview --base /Webapp/",
+  "typecheck": "react-router typegen && tsc",
+  "format": "prettier --write src"
+},
   "dependencies": {
     "@dnd-kit/react": "^0.5.0",
     "@react-router/serve": "8.5.1",

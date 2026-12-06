@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from "react";
 import { NavLink, useLocation, useNavigate } from "react-router";
 import ScreenBackDrop from "~/features/app/components/ui/ScreenBackDrop";
@@ -32,10 +31,8 @@ export default function TopBar() {
       <header className="fixed top-0 right-0 left-0 z-80 flex h-13 items-center border-b border-[#ddd] bg-white">
         <button
           type="button"
-          className="h-full min-w-[4.5rem] cursor-pointer border-0 bg-transparent text-[1.4rem] "
-          onClick={() =>
-            showMenu ? setIsMenuOpen(true) : navigate(-1)
-          }
+          className="h-full min-w-[4.5rem] cursor-pointer border-0 bg-transparent text-[1.4rem]"
+          onClick={() => (showMenu ? setIsMenuOpen(true) : navigate(-1))}
         >
           {showMenu ? "☰" : "〈"}
         </button>
@@ -48,9 +45,7 @@ export default function TopBar() {
           type="button"
           className="h-full min-w-[4.5rem] cursor-pointer border-0 bg-transparent text-[1.4rem]"
           onClick={() =>
-            isSearchPage
-              ? navigate(-1)
-              : navigate(`/app/${collection}/Search`)
+            isSearchPage ? navigate(-1) : navigate(`/app/${collection}/Search`)
           }
         >
           {isSearchPage ? "✕" : "🔍"}
@@ -59,9 +54,11 @@ export default function TopBar() {
 
       {isMenuOpen && (
         <ScreenBackDrop onClose={() => setIsMenuOpen(false)}>
-          <aside
-          className="absolute top-13 max-w-[75%] max-h-full flex-col gap-1 overflow-y-auto overscroll-contain border-r border-[#e6b048]/40 bg-[#f8f7f2] p-2">
-            <NavLink to="/app/Hiuna-Khomlui/AllList" className={getNavItemClass}>
+          <aside className="absolute top-13 max-h-full max-w-[75%] flex-col gap-1 overflow-y-auto overscroll-contain border-r border-[#e6b048]/40 bg-[#f8f7f2] p-2">
+            <NavLink
+              to="/app/Hiuna-Khomlui/AllList"
+              className={getNavItemClass}
+            >
               ⊞ Hiuna Khomlui
             </NavLink>
 
@@ -82,7 +79,7 @@ export default function TopBar() {
 
             <a
               className={navItemBase}
-              href="/Webapp/Publisher-prefaces"
+              href="https://sites.google.com/view/thiucham/content-info"
               target="_blank"
               rel="noopener noreferrer"
             >

@@ -1,18 +1,10 @@
-
-import {
-  Links,
-  Meta,
-  Outlet,
-  Scripts,
-  ScrollRestoration,
-} from "react-router";
+import { Links, Meta, Outlet, Scripts, ScrollRestoration } from "react-router";
 
 import { registerSW } from "virtual:pwa-register";
 import { useEffect } from "react";
 import { SITE_CONFIG } from "~/config/site";
 
 import "~/index.css";
-
 
 export function meta() {
   return [
@@ -60,10 +52,7 @@ export default function Root() {
     <html lang="en">
       <head>
         <meta charSet="UTF-8" />
-        <meta
-          name="viewport"
-          content="width=device-width, initial-scale=1.0"
-        />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <Meta />
         <Links />
 

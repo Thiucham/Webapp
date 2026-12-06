@@ -12,8 +12,8 @@ export default [
   route("Install-manual", "features/site/InstallManual.tsx"),
   route("Publisher-prefaces", "features/site/PublisherPrefaces.tsx"),
 
-   ...prefix("app",[
-  index("features/app/features/home/Home.tsx"),
+  ...prefix("app", [
+    index("features/app/features/home/Home.tsx"),
 
     layout(
       "features/app/components/layouts/AppLayout.tsx",

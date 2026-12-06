@@ -1,4 +1,3 @@
-
 import type { Config } from "@react-router/dev/config";
 
 export default {
@@ -13,46 +12,16 @@ export default {
       { name: "Khristen-Madui-Lui", count: 448 },
     ];
 
-    const views = [
-      "AllList",
-      "Search",
-      "Favourites",
-      "Categories",
-    ];
+    const staticRoutes = ["/", "/sign-in", "/app"];
 
-    const detailRoutes = [
-      "Editor",
-      "Presentation",
-      "Tools",
-    ];
+    const songRoutes = collections.flatMap(({ name, count }) => {
+      const base = `/app/${name}/AllList`;
+      return [
+        base,
+        ...Array.from({ length: count }, (_, i) => `${base}/${i + 1}`),
+      ];
+    });
 
-    const paths = [
-      "/",
-      "/sign-in",
-      "/Install-manual",
-      "/Publisher-prefaces",
-      "/app",
-    ];
-
-    for (const { name, count } of collections) {
-      for (const view of views) {
-        // Collection view
-        paths.push(`/app/${name}/${view}`);
-
-        // Song detail routes
-        for (let i = 1; i <= count; i++) {
-          const songPath = `/app/${name}/${view}/${i}`;
-
-          paths.push(songPath);
-
-          // Nested detail routes
-          for (const detail of detailRoutes) {
-            paths.push(`${songPath}/${detail}`);
-          }
-        }
-      }
-    }
-
-    return paths;
+    return [...staticRoutes, ...songRoutes];
   },
 } satisfies Config;

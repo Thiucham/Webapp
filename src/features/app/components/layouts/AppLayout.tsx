@@ -24,9 +24,6 @@ export async function clientLoader({
   params,
   serverLoader,
 }: Route.ClientLoaderArgs): Promise<AppLoaderData> {
-  if (params.view === "Categories" || params.view === "AllList")
-    return await serverLoader<AppLoaderData>();
-
   if (cachedSongsData) {
     return cachedSongsData;
   }
@@ -46,14 +43,14 @@ export default function AppLayout() {
   const data = useLoaderData() as AppLoaderData | undefined;
 
   return (
-  <FavouritesProvider>
-    <div className="flex min-h-dvh flex-col bg-white font-sans text-gray-900">
-      <TopBar />
+    <FavouritesProvider>
+      <div className="flex min-h-dvh flex-col bg-white font-sans text-gray-900">
+        <TopBar />
 
-      <main className="flex-1 pt-16">
-        <Outlet context={data} />
-      </main>
-    </div>
-  </FavouritesProvider>
-);
+        <main className="flex-1 pt-16">
+          <Outlet context={data} />
+        </main>
+      </div>
+    </FavouritesProvider>
+  );
 }

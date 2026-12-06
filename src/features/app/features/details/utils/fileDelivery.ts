@@ -12,10 +12,7 @@ export function downloadFile(file: File): void {
   }, 1000);
 }
 
-export async function sharePdfFile(
-  file: File,
-  title: string
-): Promise<string> {
+export async function sharePdfFile(file: File, title: string): Promise<string> {
   if (
     typeof navigator.share === "function" &&
     typeof navigator.canShare === "function" &&
@@ -43,11 +40,11 @@ export async function sharePdfFile(
 
 export async function shareTextOrCopy(
   url: string,
-  title: string
+  title: string,
 ): Promise<string> {
   if (typeof navigator.share === "function") {
     const text = `I'd like to share this song with you. Hope you enjoy it! 🎵\n\n${title}`;
-  try {
+    try {
       await navigator.share({ title, text, url });
       return "Share completed";
     } catch (err) {
@@ -56,7 +53,7 @@ export async function shareTextOrCopy(
       }
     }
   }
-const clipboardPayload = `${text}\n\n${url}`;
-await navigator.clipboard.writeText(clipboardPayload);
-return "Link copied to clipboard";
+  const clipboardPayload = `${text}\n\n${url}`;
+  await navigator.clipboard.writeText(clipboardPayload);
+  return "Link copied to clipboard";
 }

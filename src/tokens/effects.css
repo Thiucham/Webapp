@@ -1,6 +1,8 @@
 @theme {
-  --animate-slide-in-right: slide-in-right 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
-  --animate-slide-in-left: slide-in-left 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-slide-in-right: slide-in-right 0.24s cubic-bezier(0.22, 1, 0.36, 1)
+    both;
+  --animate-slide-in-left: slide-in-left 0.24s cubic-bezier(0.22, 1, 0.36, 1)
+    both;
 
   @keyframes slide-in-right {
     from {

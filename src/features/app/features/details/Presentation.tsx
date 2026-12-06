@@ -119,80 +119,79 @@ export default function Presentation() {
 
   if (!songLyrics) return null;
 
-
-return (
-  <div
-    role="dialog"
-    aria-modal="true"
-    aria-label="Song presentation"
-    className="fixed inset-0 z-[90] flex flex-col overflow-hidden bg-white font-sans"
-  >
-    {/* Swipeable Viewport */}
+  return (
     <div
-      className="relative flex-1 w-full overflow-hidden"
-      onTouchStart={onTouchStart}
-      onTouchMove={onTouchMove}
-      onTouchEnd={onTouchEnd}
+      role="dialog"
+      aria-modal="true"
+      aria-label="Song presentation"
+      className="fixed inset-0 z-[90] flex flex-col overflow-hidden bg-white font-sans"
     >
-      {/* Slide Track */}
+      {/* Swipeable Viewport */}
       <div
-        className="flex h-full w-full will-change-transform"
-        style={{
-          transform: `translateX(calc(-${currentSlide * 100}% + ${offsetX}px))`,
-          transition: isDragging
-            ? "none"
-            : "transform 350ms cubic-bezier(0.22, 1, 0.36, 1)",
-        }}
+        className="relative w-full flex-1 overflow-hidden"
+        onTouchStart={onTouchStart}
+        onTouchMove={onTouchMove}
+        onTouchEnd={onTouchEnd}
       >
-        {lyrics.map((lyric, index) => (
-          <div
-            key={index}
-            onClick={show}
-            className="flex h-full w-full shrink-0 items-center justify-center overflow-y-auto touch-pan-y overscroll-contain p-6"
-          >
-            <div className="my-auto whitespace-pre-line text-center text-4xl font-normal leading-[1.6]">
-              {lyric}
+        {/* Slide Track */}
+        <div
+          className="flex h-full w-full will-change-transform"
+          style={{
+            transform: `translateX(calc(-${currentSlide * 100}% + ${offsetX}px))`,
+            transition: isDragging
+              ? "none"
+              : "transform 350ms cubic-bezier(0.22, 1, 0.36, 1)",
+          }}
+        >
+          {lyrics.map((lyric, index) => (
+            <div
+              key={index}
+              onClick={show}
+              className="flex h-full w-full shrink-0 touch-pan-y items-center justify-center overflow-y-auto overscroll-contain p-6"
+            >
+              <div className="my-auto text-center text-4xl leading-[1.6] font-normal whitespace-pre-line">
+                {lyric}
+              </div>
             </div>
-          </div>
-        ))}
+          ))}
+        </div>
       </div>
+
+      {/* Show Controls — unchanged */}
+      {showControls && (
+        <div
+          role="toolbar"
+          aria-label="Presentation controls"
+          className="fixed bottom-6 left-1/2 z-50 flex -translate-x-1/2 items-center gap-3 rounded-full bg-[#1c1d7b] p-2 text-white shadow-xl"
+        >
+          <button
+            type="button"
+            onClick={closeProjection}
+            aria-label="Close presentation"
+            title="Close presentation"
+            className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full hover:bg-[#15165f]"
+          >
+            ✕
+          </button>
+
+          <div
+            aria-live="polite"
+            className="flex text-sm font-semibold text-white"
+          >
+            {currentSlide + 1} / {totalSlides}
+          </div>
+
+          <button
+            type="button"
+            onClick={toggleOrientation}
+            aria-label="Rotate screen orientation"
+            title="Rotate screen orientation"
+            className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full hover:bg-[#15165f]"
+          >
+            ↻
+          </button>
+        </div>
+      )}
     </div>
-
-    {/* Show Controls — unchanged */}
-    {showControls && (
-      <div
-  role="toolbar"
-  aria-label="Presentation controls"
-  className="fixed bottom-6 left-1/2 z-50 flex -translate-x-1/2 items-center gap-3 rounded-full bg-[#1c1d7b] p-2 text-white shadow-xl"
->
-  <button
-    type="button"
-    onClick={closeProjection}
-    aria-label="Close presentation"
-    title="Close presentation"
-    className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full hover:bg-[#15165f]"
-  >
-    ✕
-  </button>
-
-  <div
-    aria-live="polite"
-    className="flex text-sm font-semibold text-white"
-  >
-    {currentSlide + 1} / {totalSlides}
-  </div>
-
-  <button
-    type="button"
-    onClick={toggleOrientation}
-    aria-label="Rotate screen orientation"
-    title="Rotate screen orientation"
-    className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full hover:bg-[#15165f]"
-  >
-    ↻
-  </button>
-</div>
-    )}
-  </div>
-);
+  );
 }

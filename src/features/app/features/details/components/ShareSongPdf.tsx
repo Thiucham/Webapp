@@ -39,14 +39,14 @@ export function ShareSongPdf({ song, collection }: DetailOutletContext) {
     <div
       role="group"
       aria-label="Share options"
-      className="mt-2 flex flex-col gap-2 rounded-card border border-border bg-bg/60 p-3"
+      className="rounded-card border-border bg-bg/60 mt-2 flex flex-col gap-2 border p-3"
     >
       <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
         <button
           type="button"
           onClick={handleLinkOnly}
           disabled={isGenerating}
-          className="cursor-pointer rounded-pill border border-border bg-surface px-4 py-2 text-small font-medium text-ink hover:bg-surface-hover disabled:cursor-not-allowed disabled:opacity-50 transition-colors duration-150 ease-snappy"
+          className="rounded-pill border-border bg-surface text-small font-medium text-ink hover:bg-surface-hover ease-snappy cursor-pointer border px-4 py-2 transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-50"
         >
           Link only
         </button>
@@ -55,14 +55,14 @@ export function ShareSongPdf({ song, collection }: DetailOutletContext) {
           type="button"
           onClick={handlePdfAndLink}
           disabled={isGenerating}
-          className="cursor-pointer rounded-pill bg-brand px-4 py-2 text-small font-medium text-brand-ink shadow-card hover:bg-brand-hover disabled:cursor-not-allowed disabled:opacity-60 transition-colors duration-150 ease-snappy"
+          className="rounded-pill bg-brand text-small font-medium text-brand-ink shadow-card hover:bg-brand-hover ease-snappy cursor-pointer px-4 py-2 transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-60"
         >
           {isGenerating ? "Preparing PDF..." : "PDF and link"}
         </button>
       </div>
 
       {status && (
-        <p role="status" className="text-center text-caption text-ink-muted">
+        <p role="status" className="text-caption text-ink-muted text-center">
           {status}
         </p>
       )}
