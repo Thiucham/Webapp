@@ -2,8 +2,6 @@ import { useNavigate } from "react-router";
 import { useFavourites } from "~/features/app/contexts/FavouritesProvider";
 import useLyricsSections from "./hooks/useLyricsSections";
 
-import ProjectionIcon from "~/features/app/components/ui/icons/ProjectionIcon";
-
 type DetailsProps = {
   song: any;
 };
@@ -91,15 +89,6 @@ export default function Details({ song }: DetailsProps) {
 </section>
     </article>
 
-    {/* Presentation Button */}
-    <button
-      type="button"
-      className="fixed bottom-5 right-5 z-20 flex h-12 w-12 cursor-pointer items-center justify-center rounded-full bg-[#1c1d7b] text-white hover:bg-[#15165f]"
-      onClick={() => navigate("Presentation")}
-      aria-label="Open presentation"
-    >
-      <ProjectionIcon />
-    </button>
   </>
 );
 }

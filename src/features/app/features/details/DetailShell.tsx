@@ -6,6 +6,7 @@ import { Outlet, useNavigate, useOutletContext } from "react-router";
 import useSwipe from "~/features/app/hooks/useSwipe";
 import useKeyboardNavigation from "~/features/app/hooks/useKeyboardNavigation";
 import { getAdjacentSongId } from "./utils/getAdjacentSongId";
+import ProjectionIcon from "~/features/app/components/ui/icons/ProjectionIcon";
 
 export type DetailOutletContext = {
   song?: any;
@@ -106,12 +107,7 @@ export default function DetailShell() {
   onTouchStart={onTouchStart}
   onTouchMove={onTouchMove}
   onTouchEnd={onTouchEnd}
-  className={`flex-1 touch-pan-y transition-transform duration-200 ease-out ${
-    isDragging ? "!transition-none" : ""
-  }`}
-  style={{
-    transform: `translate3d(${offsetX}px, 0, 0)`,
-  }}
+  className={"flex-1 touch-pan-y transition-transform duration-200 ease-out"}
 >
           <div
             key={song.Header.ID}
@@ -120,6 +116,15 @@ export default function DetailShell() {
           >
             <Details song={song} />
           </div>
+          {/* Presentation Button */}
+    <button
+      type="button"
+      className="fixed bottom-5 right-5 z-20 flex h-12 w-12 cursor-pointer items-center justify-center rounded-full bg-[#1c1d7b] text-white hover:bg-[#15165f]"
+      onClick={() => navigate("Presentation")}
+      aria-label="Open presentation"
+    >
+      <ProjectionIcon />
+    </button>
         </div>
       </div>
 
