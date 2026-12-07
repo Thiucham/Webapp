@@ -17,54 +17,56 @@ export default function Tools() {
     navigate(`../${target}`);
   }
 
-  return (
-    <ScreenBackDrop onClose={() => navigate(-1)}>
-      <div className="absolute top-30 max-h-[calc(100dvh-7.5rem)] max-w-md flex-col gap-1 overflow-y-auto overscroll-contain border-y border-[#e6b048]/40 bg-[#f8f7f2] p-4">
-        <div className="flex items-start justify-between gap-3 pb-3">
-          <div>
-            <p className="text-xs text-gray-500">{collection}</p>
-            <h2 className="text-2xl font-semibold">
-              {songId}. {title}
-            </h2>
-          </div>
-
-          <button
-            type="button"
-            onClick={() => navigate(-1)}
-            aria-label="Close tools"
-            className="rounded-pill border-border bg-bg hover:bg-surface-hover flex h-8 w-8 cursor-pointer items-center justify-center border transition-colors"
-          >
-            ✕
-          </button>
+ return (
+  <ScreenBackDrop onClose={() => navigate(-1)}>
+    <div className="absolute top-30 max-h-[calc(100dvh-7.5rem)] max-w-md flex-col gap-1 overflow-y-auto overscroll-contain border-y border-amber-500/40 bg-stone-50 p-4">
+      <div className="flex items-start justify-between gap-3 pb-3">
+        <div>
+          <p className="text-xs text-gray-500">{collection}</p>
+          <h2 className="text-2xl font-semibold">
+            {songId}. {title}
+          </h2>
         </div>
 
-        <div className="flex flex-col gap-2">
+        <button
+          type="button"
+          onClick={() => navigate(-1)}
+          aria-label="Close tools"
+          className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-3xl border border-gray-200 bg-white hover:bg-gray-100"
+        >
+          ✕
+        </button>
+      </div>
+
+      <div className="flex flex-col gap-2">
+        <button
+          type="button"
+          onClick={() => goToTool("Presentation")}
+          className="flex w-full cursor-pointer items-center justify-between rounded-3xl border border-gray-200 px-4 py-3 text-left font-medium hover:bg-gray-100"
+        >
+          <span>Presentation</span>
+          <span className="text-gray-500">→</span>
+        </button>
+
+        <div>
           <button
             type="button"
-            onClick={() => goToTool("Presentation")}
-            className="rounded-card border-border bg-bg text-body font-medium text-ink hover:bg-surface-hover flex w-full cursor-pointer items-center justify-between border px-4 py-3 text-left transition-colors"
+            aria-expanded={isShareOpen}
+            onClick={() => setIsShareOpen((prev) => !prev)}
+            className="flex w-full cursor-pointer items-center justify-between rounded-3xl border border-gray-200 px-4 py-3 text-left font-medium hover:bg-gray-100"
           >
-            <span>Presentation</span>
-            <span className="text-gray-500">→</span>
+            <span>Share</span>
+            <span className="text-gray-500">
+              {isShareOpen ? "−" : "+"}
+            </span>
           </button>
 
-          <div>
-            <button
-              type="button"
-              aria-expanded={isShareOpen}
-              onClick={() => setIsShareOpen((prev) => !prev)}
-              className="rounded-card border-border bg-bg text-body font-medium text-ink hover:bg-surface-hover flex w-full cursor-pointer items-center justify-between border px-4 py-3 text-left transition-colors"
-            >
-              <span>Share</span>
-              <span className="text-gray-500">{isShareOpen ? "−" : "+"}</span>
-            </button>
-
-            {isShareOpen && (
-              <ShareSongPdf song={song} collection={collection} />
-            )}
-          </div>
+          {isShareOpen && (
+            <ShareSongPdf song={song} collection={collection} />
+          )}
         </div>
       </div>
-    </ScreenBackDrop>
-  );
+    </div>
+  </ScreenBackDrop>
+);
 }

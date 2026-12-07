@@ -1,6 +1,5 @@
-# Dependencies & Lockfile (kept distinct per OS/device)
+# Dependencies
 node_modules/
-package-lock.json
 
 # React Router & Vite build outputs
 build/

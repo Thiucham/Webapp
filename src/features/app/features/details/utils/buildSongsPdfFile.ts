@@ -1,4 +1,6 @@
+
 import { jsPDF } from "jspdf";
+import { PDF_LAYOUT } from "./pdfStyles.ts";
 
 function drawPageFooter(
   doc: jsPDF,
@@ -8,25 +10,28 @@ function drawPageFooter(
   ID: number | string,
   collection: string,
 ): void {
-  const footerY = pageHeight - 12;
+  const { footer, colors } = PDF_LAYOUT;
+  const footerY = pageHeight - footer.bottomOffset;
   const label = "For more songs: ";
 
   const url = `https://thiucham.github.io/Webapp/app/${collection}/AllList/${ID}/`;
 
-  // Footer divider
   doc.setDrawColor(225);
   doc.setLineWidth(0.2);
-  doc.line(margin, footerY - 5, pageWidth - margin, footerY - 5);
+  doc.line(
+    margin,
+    footerY - footer.dividerOffset,
+    pageWidth - margin,
+    footerY - footer.dividerOffset,
+  );
 
-  // Footer label
   doc.setFont("helvetica", "normal");
-  doc.setFontSize(9);
-  doc.setTextColor(130);
+  doc.setFontSize(PDF_LAYOUT.typography.footer.fontSize);
+  doc.setTextColor(...colors.footer);
   doc.text(label, margin, footerY);
 
   const labelWidth = doc.getTextWidth(label);
 
-  // Footer link
   doc.setTextColor(37, 99, 235);
   doc.textWithLink(url, margin + labelWidth, footerY, { url });
 }
@@ -48,46 +53,26 @@ export function buildSongsPdfFile(
   });
 
   // --------------------------------------------------
-  // Page dimensions
+  // Page dimensions and layout
   // --------------------------------------------------
 
-  const margin = 18;
+  const {
+    margin,
+    topMargin,
+    bottomMargin,
+    typography,
+    spacing,
+    colors,
+    musicPanel,
+  } = PDF_LAYOUT;
 
   const pageWidth = doc.internal.pageSize.getWidth();
   const pageHeight = doc.internal.pageSize.getHeight();
 
   const maxTextWidth = pageWidth - margin * 2;
+  const bottomLimit = pageHeight - bottomMargin;
 
-  const topMargin = 18;
-  const bottomLimit = pageHeight - 22;
-
-  // --------------------------------------------------
-  // Typography and spacing
-  // --------------------------------------------------
-
-  const titleFontSize = 24;
-  const titleLineHeight = 11;
-
-  const translationFontSize = 14;
-  const translationLineHeight = 7.5;
-
-  const musicFontSize = 12;
-
-  // Larger lyrics
-  const lyricFontSize = 20;
-
-  // Vertical distance between lyric baselines
-  const lyricLineHeight = 10;
-
-  // Verse heading
-  const headingFontSize = 14;
-  const headingLineHeight = 9;
-
-  // Space after each verse block
-  const verseGap = 7;
-
-  songs.forEach((song, songIndex) => {
-    // Start each song on a new page
+  songs.forEach((song: any, songIndex: number) => {
     if (songIndex > 0) {
       doc.addPage();
     }
@@ -95,28 +80,25 @@ export function buildSongsPdfFile(
     let y = topMargin;
 
     const { Header = {}, Lyrics = {}, Category = "" } = song;
-
     const { ID, Title, Key, Time, Translation } = Header;
 
     // --------------------------------------------------
     // 1. Song ID and Category
     // --------------------------------------------------
 
-    const metadata = [
+    const metadataText = [
       ID != null ? `#${ID}` : "",
       Category ? `Category: ${Category}` : "",
     ]
       .filter(Boolean)
       .join("   |   ");
 
-    if (metadata) {
+    if (metadataText) {
       doc.setFont("helvetica", "normal");
-      doc.setFontSize(10);
-      doc.setTextColor(35, 35, 35);
+      doc.setFontSize(typography.metadata.fontSize);
+      doc.setTextColor(...colors.metadata);
 
-      doc.text(metadata, margin, y);
-
-      // Breathing space before title
+      doc.text(metadataText, margin, y);
       y += 11;
     }
 
@@ -125,8 +107,8 @@ export function buildSongsPdfFile(
     // --------------------------------------------------
 
     doc.setFont("helvetica", "bold");
-    doc.setFontSize(titleFontSize);
-    doc.setTextColor(32, 32, 32);
+    doc.setFontSize(typography.title.fontSize);
+    doc.setTextColor(...colors.title);
 
     const titleLines = doc.splitTextToSize(
       String(Title || "Untitled Song"),
@@ -135,7 +117,7 @@ export function buildSongsPdfFile(
 
     doc.text(titleLines, margin, y);
 
-    y += titleLines.length * titleLineHeight + 3;
+    y += titleLines.length * typography.title.lineHeight + spacing.titleBottom;
 
     // --------------------------------------------------
     // 3. Translation
@@ -143,8 +125,8 @@ export function buildSongsPdfFile(
 
     if (Translation) {
       doc.setFont("helvetica", "italic");
-      doc.setFontSize(translationFontSize);
-      doc.setTextColor(115, 115, 115);
+      doc.setFontSize(typography.translation.fontSize);
+      doc.setTextColor(...colors.translation);
 
       const translationLines = doc.splitTextToSize(
         String(Translation),
@@ -153,46 +135,57 @@ export function buildSongsPdfFile(
 
       doc.text(translationLines, margin, y);
 
-      y += translationLines.length * translationLineHeight + 4;
+      y +=
+        translationLines.length * typography.translation.lineHeight +
+        spacing.translationBottom;
     }
 
     // --------------------------------------------------
     // 4. Key and Time Signature
     // --------------------------------------------------
 
-    const musicInfo = [Time ? `Time: ${Time}` : "", Key ? `Key: ${Key}` : ""]
+    const musicInfo = [
+      Time ? `Time: ${Time}` : "",
+      Key ? `Key: ${Key}` : "",
+    ]
       .filter(Boolean)
       .join("     •     ");
 
     if (musicInfo) {
-      const stripHeight = 11;
+      doc.setFillColor(...colors.musicBackground);
 
-      // Soft background panel
-      doc.setFillColor(245, 247, 250);
+      doc.roundedRect(
+        margin,
+        y - 5,
+        maxTextWidth,
+        musicPanel.height,
+        musicPanel.radius,
+        musicPanel.radius,
+        "F",
+      );
 
-      doc.roundedRect(margin, y - 5, maxTextWidth, stripHeight, 2, 2, "F");
-
-      // Neutral text
       doc.setFont("helvetica", "bold");
-      doc.setFontSize(musicFontSize);
+      doc.setFontSize(typography.music.fontSize);
       doc.setTextColor(55, 55, 55);
 
-      doc.text(musicInfo, margin + 4, y + 2);
+      doc.text(
+        musicInfo,
+        margin + musicPanel.textX,
+        y + musicPanel.textY,
+      );
 
-      y += stripHeight + 6;
+      y += musicPanel.height + spacing.musicBottom;
     }
 
     // --------------------------------------------------
     // 5. Divider
     // --------------------------------------------------
 
-    doc.setDrawColor(200, 205, 215);
+    doc.setDrawColor(...colors.divider);
     doc.setLineWidth(0.4);
-
     doc.line(margin, y, pageWidth - margin, y);
 
-    // Space before lyrics
-    y += 11;
+    y += spacing.lyricsTop;
 
     // --------------------------------------------------
     // Page break helper
@@ -202,13 +195,11 @@ export function buildSongsPdfFile(
       drawPageFooter(doc, pageWidth, pageHeight, margin, ID, collection);
 
       doc.addPage();
-
       y = topMargin;
 
-      // Continuation label
       doc.setFont("helvetica", "normal");
-      doc.setFontSize(10);
-      doc.setTextColor(115, 115, 115);
+      doc.setFontSize(typography.metadata.fontSize);
+      doc.setTextColor(...colors.translation);
 
       doc.text(
         `${ID != null ? `#${ID} ` : ""}${Title || "Untitled Song"} (continued)`,
@@ -216,8 +207,7 @@ export function buildSongsPdfFile(
         y,
       );
 
-      // Space after continuation label
-      y += 12;
+      y += spacing.continuationTop;
     };
 
     // --------------------------------------------------
@@ -229,28 +219,22 @@ export function buildSongsPdfFile(
     verses.forEach((verse) => {
       const verseText = String(verse ?? "").trim();
 
-      if (!verseText) {
-        return;
-      }
+      if (!verseText) return;
 
       const verseParts = verseText.split("\n");
-
       const firstLine = verseParts[0]?.trim() || "";
 
-      // Recognize verse headings
       const isVerseHeading = /^--\s*V\d+\s*--$/i.test(firstLine);
-
-      // Recognize chorus headings
       const isChorusHeading = /^\(?\s*chorus\s*\)?$/i.test(firstLine);
 
       let bodyText = verseText;
 
-      // --------------------------------------------------
       // Verse / Chorus heading
-      // --------------------------------------------------
-
       if (isVerseHeading || isChorusHeading) {
-        if (y + headingLineHeight + lyricLineHeight > bottomLimit) {
+        if (
+          y + typography.heading.lineHeight + typography.lyrics.lineHeight >
+          bottomLimit
+        ) {
           startNewLyricPage();
         }
 
@@ -259,52 +243,41 @@ export function buildSongsPdfFile(
           : firstLine.replace(/^--\s*|\s*--$/g, "").toUpperCase();
 
         doc.setFont("helvetica", "bold");
-        doc.setFontSize(headingFontSize);
-
-        // Neutral dark grey heading
-        doc.setTextColor(65, 65, 65);
+        doc.setFontSize(typography.heading.fontSize);
+        doc.setTextColor(...colors.heading);
 
         doc.text(cleanLabel, margin, y);
 
-        // Space after heading
-        y += headingLineHeight;
-
+        y += typography.heading.lineHeight;
         bodyText = verseParts.slice(1).join("\n").trim();
       }
 
       if (!bodyText.trim()) {
-        y += verseGap;
+        y += spacing.verseGap;
         return;
       }
 
-      // --------------------------------------------------
       // Main lyric text
-      // --------------------------------------------------
-
       doc.setFont("helvetica", "normal");
-      doc.setFontSize(lyricFontSize);
-      doc.setTextColor(30, 30, 30);
+      doc.setFontSize(typography.lyrics.fontSize);
+      doc.setTextColor(...colors.lyrics);
 
       const lines = doc.splitTextToSize(bodyText, maxTextWidth);
 
-      // Print line by line
       lines.forEach((line: string) => {
-        if (y + lyricLineHeight > bottomLimit) {
+        if (y + typography.lyrics.lineHeight > bottomLimit) {
           startNewLyricPage();
 
-          // Restore lyric font after page break
           doc.setFont("helvetica", "normal");
-          doc.setFontSize(lyricFontSize);
-          doc.setTextColor(30, 30, 30);
+          doc.setFontSize(typography.lyrics.fontSize);
+          doc.setTextColor(...colors.lyrics);
         }
 
         doc.text(line, margin, y);
-
-        y += lyricLineHeight;
+        y += typography.lyrics.lineHeight;
       });
 
-      // Space between verse blocks
-      y += verseGap;
+      y += spacing.verseGap;
     });
 
     // --------------------------------------------------
@@ -320,7 +293,9 @@ export function buildSongsPdfFile(
 
   const fileName =
     songs.length === 1
-      ? `${songs[0].Header?.ID ?? "item"}.${(songs[0].Header?.Title || "song")
+      ? `${songs[0].Header?.ID ?? "item"}.${(
+          songs[0].Header?.Title || "song"
+        )
           .replace(/ /g, "_")
           .slice(0, 12)}${
           songs[0].Header?.Title?.length > 12 ? "..." : ""
@@ -333,5 +308,7 @@ export function buildSongsPdfFile(
 
   const pdfBlob = doc.output("blob");
 
-  return new File([pdfBlob], fileName, { type: "application/pdf" });
+  return new File([pdfBlob], fileName, {
+    type: "application/pdf",
+  });
 }
