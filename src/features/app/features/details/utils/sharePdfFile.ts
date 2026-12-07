@@ -1,49 +1,28 @@
+export function downloadFile(file: File): void {
+  const url = URL.createObjectURL(file);
+
+  const anchor = document.createElement("a");
+  anchor.href = url;
+  anchor.download = file.name;
+
+  anchor.click();
+
+  setTimeout(() => {
+    URL.revokeObjectURL(url);
+  }, 1000);
+}
 
 import { jsPDF } from "jspdf";
 import { PDF_LAYOUT } from "./pdfStyles.ts";
 
-function drawPageFooter(
-  doc: jsPDF,
-  pageWidth: number,
-  pageHeight: number,
-  margin: number,
-  ID: number | string,
-  collection: string,
-): void {
-  const { footer, colors } = PDF_LAYOUT;
-  const footerY = pageHeight - footer.bottomOffset;
-  const label = "For more songs: ";
-
-  const url = `https://thiucham.github.io/Webapp/app/${collection}/AllList/${ID}/`;
-
-  doc.setDrawColor(225);
-  doc.setLineWidth(0.2);
-  doc.line(
-    margin,
-    footerY - footer.dividerOffset,
-    pageWidth - margin,
-    footerY - footer.dividerOffset,
-  );
-
-  doc.setFont("helvetica", "normal");
-  doc.setFontSize(PDF_LAYOUT.typography.footer.fontSize);
-  doc.setTextColor(...colors.footer);
-  doc.text(label, margin, footerY);
-
-  const labelWidth = doc.getTextWidth(label);
-
-  doc.setTextColor(37, 99, 235);
-  doc.textWithLink(url, margin + labelWidth, footerY, { url });
-}
-
-export function buildSongsPdfFile(
+export async function sharePdfFile(
   songs: any,
   collection: string,
   groupName: string = "Shortlisted",
-): File | null {
+): Promise<string> {
   if (!Array.isArray(songs) || songs.length === 0) {
-    console.warn("buildSongsPdfFile: Expected a non-empty array of songs.");
-    return null;
+    console.warn("sharePdfFile: Expected a non-empty array of songs.");
+    return "No songs to export";
   }
 
   const doc = new jsPDF({
@@ -51,10 +30,6 @@ export function buildSongsPdfFile(
     unit: "mm",
     format: "a4",
   });
-
-  // --------------------------------------------------
-  // Page dimensions and layout
-  // --------------------------------------------------
 
   const {
     margin,
@@ -64,6 +39,7 @@ export function buildSongsPdfFile(
     spacing,
     colors,
     musicPanel,
+    footer,
   } = PDF_LAYOUT;
 
   const pageWidth = doc.internal.pageSize.getWidth();
@@ -71,6 +47,41 @@ export function buildSongsPdfFile(
 
   const maxTextWidth = pageWidth - margin * 2;
   const bottomLimit = pageHeight - bottomMargin;
+
+  // --------------------------------------------------
+  // Footer
+  // --------------------------------------------------
+
+  const drawPageFooter = (ID: number | string) => {
+    const footerY = pageHeight - footer.bottomOffset;
+    const label = "For more songs: ";
+
+    const url = `https://thiucham.github.io/Webapp/app/${collection}/AllList/${ID}/`;
+
+    doc.setDrawColor(225);
+    doc.setLineWidth(0.2);
+
+    doc.line(
+      margin,
+      footerY - footer.dividerOffset,
+      pageWidth - margin,
+      footerY - footer.dividerOffset,
+    );
+
+    doc.setFont("helvetica", "normal");
+    doc.setFontSize(typography.footer.fontSize);
+    doc.setTextColor(...colors.footer);
+    doc.text(label, margin, footerY);
+
+    const labelWidth = doc.getTextWidth(label);
+
+    doc.setTextColor(37, 99, 235);
+    doc.textWithLink(url, margin + labelWidth, footerY, { url });
+  };
+
+  // --------------------------------------------------
+  // Generate PDF pages
+  // --------------------------------------------------
 
   songs.forEach((song: any, songIndex: number) => {
     if (songIndex > 0) {
@@ -82,9 +93,7 @@ export function buildSongsPdfFile(
     const { Header = {}, Lyrics = {}, Category = "" } = song;
     const { ID, Title, Key, Time, Translation } = Header;
 
-    // --------------------------------------------------
     // 1. Song ID and Category
-    // --------------------------------------------------
 
     const metadataText = [
       ID != null ? `#${ID}` : "",
@@ -102,9 +111,7 @@ export function buildSongsPdfFile(
       y += 11;
     }
 
-    // --------------------------------------------------
     // 2. Song Title
-    // --------------------------------------------------
 
     doc.setFont("helvetica", "bold");
     doc.setFontSize(typography.title.fontSize);
@@ -117,11 +124,11 @@ export function buildSongsPdfFile(
 
     doc.text(titleLines, margin, y);
 
-    y += titleLines.length * typography.title.lineHeight + spacing.titleBottom;
+    y +=
+      titleLines.length * typography.title.lineHeight +
+      spacing.titleBottom;
 
-    // --------------------------------------------------
     // 3. Translation
-    // --------------------------------------------------
 
     if (Translation) {
       doc.setFont("helvetica", "italic");
@@ -140,9 +147,7 @@ export function buildSongsPdfFile(
         spacing.translationBottom;
     }
 
-    // --------------------------------------------------
     // 4. Key and Time Signature
-    // --------------------------------------------------
 
     const musicInfo = [
       Time ? `Time: ${Time}` : "",
@@ -177,22 +182,19 @@ export function buildSongsPdfFile(
       y += musicPanel.height + spacing.musicBottom;
     }
 
-    // --------------------------------------------------
     // 5. Divider
-    // --------------------------------------------------
 
     doc.setDrawColor(...colors.divider);
     doc.setLineWidth(0.4);
+
     doc.line(margin, y, pageWidth - margin, y);
 
     y += spacing.lyricsTop;
 
-    // --------------------------------------------------
-    // Page break helper
-    // --------------------------------------------------
+    // 6. Page break helper
 
     const startNewLyricPage = () => {
-      drawPageFooter(doc, pageWidth, pageHeight, margin, ID, collection);
+      drawPageFooter(ID);
 
       doc.addPage();
       y = topMargin;
@@ -210,9 +212,7 @@ export function buildSongsPdfFile(
       y += spacing.continuationTop;
     };
 
-    // --------------------------------------------------
-    // 6. Lyrics
-    // --------------------------------------------------
+    // 7. Lyrics
 
     const verses = Object.values(Lyrics);
 
@@ -229,10 +229,10 @@ export function buildSongsPdfFile(
 
       let bodyText = verseText;
 
-      // Verse / Chorus heading
       if (isVerseHeading || isChorusHeading) {
         if (
-          y + typography.heading.lineHeight + typography.lyrics.lineHeight >
+          y + typography.heading.lineHeight +
+            typography.lyrics.lineHeight >
           bottomLimit
         ) {
           startNewLyricPage();
@@ -257,7 +257,6 @@ export function buildSongsPdfFile(
         return;
       }
 
-      // Main lyric text
       doc.setFont("helvetica", "normal");
       doc.setFontSize(typography.lyrics.fontSize);
       doc.setTextColor(...colors.lyrics);
@@ -280,15 +279,13 @@ export function buildSongsPdfFile(
       y += spacing.verseGap;
     });
 
-    // --------------------------------------------------
-    // 7. Final footer
-    // --------------------------------------------------
+    // 8. Final footer
 
-    drawPageFooter(doc, pageWidth, pageHeight, margin, ID, collection);
+    drawPageFooter(ID);
   });
 
   // --------------------------------------------------
-  // 8. Filename
+  // Generate filename
   // --------------------------------------------------
 
   const fileName =
@@ -303,12 +300,20 @@ export function buildSongsPdfFile(
       : `${songs.length}_${groupName} (${collection}).pdf`;
 
   // --------------------------------------------------
-  // 9. Generate PDF File
+  // Generate PDF File
   // --------------------------------------------------
 
   const pdfBlob = doc.output("blob");
 
-  return new File([pdfBlob], fileName, {
+  const file = new File([pdfBlob], fileName, {
     type: "application/pdf",
   });
+
+  // --------------------------------------------------
+  // Share or Download
+  // --------------------------------------------------
+
+  downloadFile(file);
+
+  return "Downloaded PDF file";
 }

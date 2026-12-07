@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { shareTextOrCopy, sharePdfFile } from "../utils/fileDelivery.ts";
+import { shareTextOrCopy } from "../utils/fileDelivery.ts";
+import { sharePdfFile } from "../utils/sharePdfFile.ts";
 import type { DetailOutletContext } from "~/features/app/features/details/DetailShell";
 
 export function ShareSongPdf({ song, collection }: DetailOutletContext) {
@@ -7,12 +8,11 @@ export function ShareSongPdf({ song, collection }: DetailOutletContext) {
   const [isGenerating, setIsGenerating] = useState(false);
 
   if (!song) return null;
-  const { Title, ID } = song.Header ?? {};
-
-  const shareTitle = `${Title} (${collection})`;
-
+  
   const handleLinkOnly = async () => {
     setIsGenerating(true);
+    const { Title, ID } = song.Header ?? {};
+    const shareTitle = `${Title} (${collection})`;
     const shareUrl = `https://thiucham.github.io/Webapp/app/${collection}/AllList/${ID}/`;
 
     try {
@@ -26,7 +26,7 @@ export function ShareSongPdf({ song, collection }: DetailOutletContext) {
   const handlePdfAndLink = async () => {
     setIsGenerating(true);
     try {
-      const result = await sharePdfFile([song], collection, shareTitle);
+      const result = await sharePdfFile([song], collection);
       setStatus(result);
     } finally {
       setIsGenerating(false);
@@ -44,7 +44,7 @@ export function ShareSongPdf({ song, collection }: DetailOutletContext) {
         type="button"
         onClick={handleLinkOnly}
         disabled={isGenerating}
-        className="cursor-pointer rounded-3xl border border-gray-200 px-4 py-2 text-sm font-medium hover:bg-gray-100 disabled:cursor-not-allowed disabled:opacity-50"
+        className="cursor-pointer rounded-3xl border border-gray-200 px-4 py-2 text-sm font-medium hover:bg-gray-100 disabled:cursor-not-allowed disabled:opacity-70"
       >
         Link only
       </button>
@@ -53,9 +53,9 @@ export function ShareSongPdf({ song, collection }: DetailOutletContext) {
         type="button"
         onClick={handlePdfAndLink}
         disabled={isGenerating}
-        className="cursor-pointer rounded-3xl bg-[#1c1d7b] px-4 py-2 text-white hover:bg-[#15165f] disabled:cursor-not-allowed disabled:opacity-50"
+        className="cursor-pointer rounded-3xl bg-[#1c1d7b] px-4 py-2 text-white hover:bg-[#15165f] disabled:cursor-not-allowed disabled:opacity-70"
       >
-        {isGenerating ? "Preparing PDF..." : "PDF and link"}
+        PDF and Link
       </button>
     </div>
 

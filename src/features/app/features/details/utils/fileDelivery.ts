@@ -1,4 +1,4 @@
-export function downloadFile(file: File): void {
+function downloadFile(file: File): void {
   const url = URL.createObjectURL(file);
 
   const anchor = document.createElement("a");
@@ -12,7 +12,7 @@ export function downloadFile(file: File): void {
   }, 1000);
 }
 
-export async function sharePdfFile(file: File, title: string): Promise<string> {
+ async function sharePdfFile(file: File, title: string): Promise<string> {
   if (
     typeof navigator.share === "function" &&
     typeof navigator.canShare === "function" &&
