@@ -22,7 +22,7 @@ export default defineConfig({
         short_name: "Thiucham",
         description: "Thiucham Web App",
         display: "standalone",
-        start_url: "./app/",
+        start_url: "./",
         scope: "./",
         theme_color: "#ffffff",
         background_color: "#ffffff",
