@@ -18,8 +18,8 @@ export default function TopBar() {
   const showMenu = path.length <= 3;
   const isSearchPage = path[2] === "Search";
 
-  const displayTitle = collection.replace(/-/g, " ");
-
+  const displayTitle = collection?.replace(/-/g, " ") ?? "";
+  
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const hasPreviousEntry = window.history.state?.idx > 0;
 
@@ -33,15 +33,13 @@ export default function TopBar() {
         <button
           type="button"
           className="h-full min-w-[4.5rem] cursor-pointer border-0 bg-transparent text-[1.4rem]"
-          onClick={() => {
-  if (showMenu) {
-    setIsMenuOpen(true);
-  } else if (hasPreviousEntry) {
-    navigate(-1);
-  } else {
-    navigate(`/app/${collection}/AllList`, { replace: true });
-  }
-}}
+          onClick={() =>
+  showMenu
+    ? setIsMenuOpen(true)
+    : hasPreviousEntry
+      ? navigate(-1)
+      : navigate(`/app/${collection}/AllList`, { replace: true })
+          }
         >
           {showMenu ? "☰" : "〈"}
         </button>
@@ -54,7 +52,11 @@ export default function TopBar() {
           type="button"
           className="h-full min-w-[4.5rem] cursor-pointer border-0 bg-transparent text-[1.4rem]"
           onClick={() =>
-            isSearchPage ? navigate(-1) : navigate(`/app/${collection}/Search`)
+  isSearchPage
+    ? hasPreviousEntry
+      ? navigate(-1)
+      : navigate(`/app/${collection}/Search`, { replace: true })
+    : navigate(`/app/${collection}/Search`)
           }
         >
           {isSearchPage ? "✕" : "🔍"}
