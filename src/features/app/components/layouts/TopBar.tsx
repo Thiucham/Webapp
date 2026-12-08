@@ -21,8 +21,7 @@ export default function TopBar() {
   const displayTitle = collection?.replace(/-/g, " ") ?? "";
   
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const hasPreviousEntry = window.history.state?.idx > 0;
-
+  
   useEffect(() => {
     setIsMenuOpen(false);
   }, [routerLocation.pathname]);
@@ -36,7 +35,7 @@ export default function TopBar() {
           onClick={() =>
   showMenu
     ? setIsMenuOpen(true)
-    : hasPreviousEntry
+    : window.history.state?.idx > 0
       ? navigate(-1)
       : navigate(`/app/${collection}/AllList`, { replace: true })
           }
@@ -53,7 +52,7 @@ export default function TopBar() {
           className="h-full min-w-[4.5rem] cursor-pointer border-0 bg-transparent text-[1.4rem]"
           onClick={() =>
   isSearchPage
-    ? hasPreviousEntry
+    ? window.history.state?.idx > 0
       ? navigate(-1)
       : navigate(`/app/${collection}/Search`, { replace: true })
     : navigate(`/app/${collection}/Search`)
