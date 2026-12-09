@@ -8,6 +8,7 @@ export const SITE_CONFIG = {
     "Luisan",
     "Liangmai Hymnal",
     "Liangmai Gospel Lyrics",
+    "Thiucham",
   ],
   themeColor: "#ffffff",
   manifestPath: "/Webapp/manifest.webmanifest",
