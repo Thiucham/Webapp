@@ -33,7 +33,7 @@ export function HydrateFallback() {
       </head>
       <body>
         <div id="root">
-          <div>Loading Collections...</div>
+          <h1>Loading Collections...</h1>
         </div>
         <Scripts />
       </body>
@@ -43,10 +43,10 @@ export function HydrateFallback() {
 
 export default function Root() {
   useEffect(() => {
-    if (import.meta.env.PROD) {
-      registerSW();
-    }
-  }, []);
+  registerSW({
+    immediate: true,
+  });
+}, []);
 
   return (
     <html lang="en">

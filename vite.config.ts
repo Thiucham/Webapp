@@ -12,11 +12,8 @@ export default defineConfig({
     reactRouter(),
     tsconfigPaths(),
     VitePWA({
+      outDir: "build/client",
       registerType: "autoUpdate",
-      devOptions: {
-        enabled: true,
-        type: "module",
-      },
       manifest: {
         name: "Thiucham",
         short_name: "Thiucham",
@@ -42,6 +39,9 @@ export default defineConfig({
       workbox: {
         globPatterns: ["**/*.{js,css,ico,png,svg,woff2}"],
       },
+      navigateFallback: null,
+
+      cleanupOutdatedCaches: true,
     }),
   ],
   server: {
